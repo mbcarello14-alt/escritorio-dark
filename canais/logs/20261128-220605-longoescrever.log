@@ -1,0 +1,257 @@
+comando: /longo-escrever canais/historia/longos/2026-11-26-segunda-guerra 3
+🔧 Bash {"command": "cd canais/historia/longos/2026-11-26-segunda-guerra && cat estado.json && ls blocos 2>/dev/null && head -c 3000 plano.json && grep -l '\"checado\": *true' blocos/*.json"}
+🔧 Bash {"command": "python3 -c \"\nimport json;p=json.load(open('plano.json'))\nfor c in p['capitulos'][12:]:print(json.dumps(c,ensure_ascii=False,indent=1))\nprint([k for k in p])\nb=json.load(open('blocos/
+💬 Blocos 1–12 já estão checados; faltam o 13, 14 e 15. Vou chamar o roteirista de longos do canal.
+🔧 Agent {"subagent_type": "roteirista-longo-historia", "description": "Escrever blocos 13 a 15", "prompt": "Etapa 2 (escrever). Pasta: /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/
+💬 O roteirista está escrevendo os blocos 13 a 15. Vou esperar ele terminar para começar a checagem.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/plano.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/estado.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_12.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_11.json"}
+🔧 WebFetch {"url": "https://www.nationalww2museum.org/war/articles/penicillin-wwii", "prompt": "Facts about penicillin mass production in WWII: Florey, Chain, Heatley, Peoria, cantaloupe, doses before D-Day, num
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Cavity_magnetron", "prompt": "Who invented the cavity magnetron, where, when; Tizard Mission 1940; MIT Radiation Laboratory; Percy Spencer microwave oven. Give d
+🔧 WebFetch {"url": "https://www.britannica.com/event/D-Day", "prompt": "D-Day facts: date, beaches names and countries, number of troops landed day one, ships, airborne drops, weather postponement, Eisenhower, l
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Liberation_of_Paris", "prompt": "Liberation of Paris: dates, Leclerc, von Choltitz, bells of Notre-Dame, de Gaulle's march on 26 August, Hôtel de Ville speech. D
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Normandy_landings", "prompt": "Normandy landings: beach code names and which nations, number of troops landed on 6 June (approx), number of ships, paratroop drop
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Penicillin", "prompt": "History of penicillin: Fleming 1928, Florey Chain Heatley Oxford, mass production in US (Peoria, 1941-43), amount produced by D-Day, Nobe
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Willys_MB", "prompt": "Jeep history: 1940 US Army request, Bantam, Willys, Ford, number produced, origin of name jeep, 1941 production start, civilian CJ after w
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Nylon", "prompt": "Nylon history: Carothers, DuPont, 1935, 1938 announcement, 1939 New York World's Fair, May 1940 stockings sales, WWII use in parachutes, postw
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Victory_in_Europe_Day", "prompt": "VE Day: surrender signing Reims 7 May, Berlin 8 May, Churchill broadcast, crowds in London, Princess Elizabeth and Margaret ou
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Surrender_of_Japan", "prompt": "Surrender of Japan: 15 August 1945 emperor broadcast, 2 September USS Missouri Tokyo Bay signing, details; V-J Day."}
+🔧 WebFetch {"url": "https://www.un.org/en/about-us/history-of-the-un", "prompt": "UN founding: San Francisco conference 1945, charter signed 26 June, in force 24 October 1945, number of founding members."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Elizabeth_II", "prompt": "VE Day 1945 Princess Elizabeth and Margaret outing: details, quote from Elizabeth, ATS uniform, officers escort, where they walked."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/United_Nations", "prompt": "UN founding: San Francisco Conference, Charter signed 26 June 1945, entered into force 24 October 1945, original members count, headq
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Marshall_Plan", "prompt": "Marshall Plan: announced June 1947, signed April 1948, amount, number of countries, years."}
+🔧 WebFetch {"url": "https://pt.wikipedia.org/wiki/For%C3%A7a_Expedicion%C3%A1ria_Brasileira", "prompt": "Retorno da FEB ao Brasil em 1945: datas, desfile no Rio de Janeiro, quantos soldados, mortos homenageados,
+🔧 WebSearch {"query": "blackout ended Britain 1945 lights switched on VE night floodlit Buckingham Palace St Paul's", "mode": "standard"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_13.json", "content": "{\n  \"n\": 13,\n  \"capitulo\": \"Invenções feitas
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_14.json", "content": "{\n  \"n\": 14,\n  \"capitulo\": \"O Dia D e a prim
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_15.json", "content": "{\n  \"n\": 15,\n  \"capitulo\": \"A noite em que a
+💬 Escrevi os blocos 13, 14 e 15, todos com `"checado": false`. Ainda não os li de volta nem contei as palavras. Pelo tamanho, estimo uns 1.100 a 1.400 por bloco, mas isso não foi medido. Os arquivos estão em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/`:
+
+- **`bloco_13.json`, "Invenções feitas às pressas":** cobre penicilina, magnetron e radar, jipe e náilon. Abre com as 2,3 milhões de doses de penicilina prontas para o Dia D.
+- **`bloco_14.json`, "O Dia D e a primavera em Paris":** cobre o Dia D e a libertação de Paris. Abre com o a
+💬 Os blocos 13 a 15 estão escritos. Agora o checador confere os três, em paralelo.
+🔧 Agent {"subagent_type": "checador", "description": "Checar bloco 13", "prompt": "Cheque os fatos do campo \"texto\" de /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-seg
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_13.json"}
+🔧 Agent {"subagent_type": "checador", "description": "Checar bloco 14", "prompt": "Cheque os fatos do campo \"texto\" de /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-seg
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_14.json"}
+🔧 Agent {"subagent_type": "checador", "description": "Checar bloco 15", "prompt": "Cheque os fatos do campo \"texto\" de /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-seg
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Penicillin", "prompt": "Find: Fleming 3 September 1928 discovery and 1929 publication; Oxford 1940 Florey Chain; Florey and Heatley travel to US June 1941; first
+💬 Os três checadores estão trabalhando nos blocos 13, 14 e 15. Espero as notificações antes de marcar `checado` ou rodar a validação.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_15.json"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Liberation_of_Paris", "prompt": "Details: Aug 19 uprising, Nordling truce, barricades number (600?), Dronne 9th company 160 men, arrival 21:22 at Hôtel de Ville,
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Percy_Spencer", "prompt": "What does it say about the chocolate bar melting story? Is it described as legend, or which food (peanut cluster bar, candy bar, popco
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Cavity_magnetron", "prompt": "Randall and Boot 1940 Birmingham: initial power (400 W?) and improved to 25 kW? Tizard Mission September 1940, demonstration in Was
+🔧 WebFetch {"url": "https://www.iwm.org.uk/history/what-you-need-to-know-about-ve-day", "prompt": "Reims surrender time and date, Karlshorst, Churchill speech, crowds in London, floodlights Buckingham Palace, St
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Normandy_landings", "prompt": "Details: postponement from 5 to 6 June and reason (weather), Stagg forecast, Eisenhower 'In case of failure' note (when written, d
+🔧 WebFetch {"url": "https://www.rct.uk/visit/buckingham-palace/ve-day-at-buckingham-palace-in-1945", "prompt": "Floodlights Buckingham Palace on VE Day? Princesses Elizabeth and Margaret in crowd, ATS, quotes"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Tizard_Mission", "prompt": "Dates: mission arrival in US, magnetron shown 19 September 1940 in Washington apartment? Bell Labs copy; Radiation Laboratory creatio
+🔧 WebFetch {"url": "https://www.discoveryuk.com/features/from-blackout-to-street-party-how-britain-celebrated-ve-day/", "prompt": "Floodlights Buckingham Palace, St Paul's Cathedral searchlights ATS girls, Cardi
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Willys_MB", "prompt": "11 July 1940 Army requirements sent to 135 manufacturers; Bantam prototype delivered 23 September 1940; Willys MB contract July 1941; Ford
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Victory_in_Europe_Day", "prompt": "Reims signing time 02:41 on 7 May; Karlshorst 8 May; Moscow 9 May reason; Churchill Whitehall; crowds in London; floodlights; 
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Nylon", "prompt": "Nylon synthesized 28 February 1935 Carothers; announced October 1938; stockings nationwide sale 15 May 1940; 64 million pairs first year; 1942
+🔧 WebFetch {"url": "https://www.nobelprize.org/prizes/medicine/1945/summary/", "prompt": "Who shared the 1945 Nobel Prize in Physiology or Medicine and for what?"}
+🔧 WebSearch {"query": "VE Day 1945 Buckingham Palace floodlit St Paul's Cathedral searchlights ATS girls Cardiff street lights", "mode": "standard"}
+🔧 WebSearch {"query": "penicillin 2.3 million doses D-Day stockpiled June 1944 Peoria cantaloupe Mary Hunt", "mode": "standard"}
+🔧 WebFetch {"url": "https://www.britannica.com/event/V-E-Day", "prompt": "Reims, Karlshorst, dates, times, London crowds, Churchill statements"}
+🔧 WebSearch {"query": "Percy Spencer chocolate bar melted legend peanut cluster bar Raytheon microwave oven history", "mode": "standard"}
+🔧 WebSearch {"query": "Eisenhower \"In case of failure\" note D-Day written June 5 1944 \"July 5\" National Archives", "mode": "standard"}
+🔧 WebSearch {"query": "Nobel Prize Physiology or Medicine 1945 Fleming Chain Florey penicillin", "mode": "standard", "allowed_domains": ["nobelprize.org"]}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Elizabeth_II", "prompt": "VE Day 1945 incognito with Margaret, ATS joined February 1945, 1985 interview quote about fear of being recognised, lines of unknown pe
+🔧 WebSearch {"query": "25 août 1944 Schaeffer cloches Notre-Dame Sacré-Cœur Savoyarde sonnent libération de Paris", "mode": "standard"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Surrender_of_Japan", "prompt": "Hirohito broadcast 15 August; signing aboard USS Missouri 2 September 1945; Missouri's class; whether 2 Sept is considered end of
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/United_Nations", "prompt": "San Francisco conference April 1945 number of nations; Charter signed 26 June; came into force 24 October 1945 after ratification; wo
+🔧 WebFetch {"url": "https://www.rct.uk/resources/ve-day-at-buckingham-palace", "prompt": "Floodlights on Buckingham Palace? ATS searchlights at St Paul's (who, time)? Princesses in crowd? Any crowd numbers?"}
+🔧 WebFetch {"url": "https://www.iwm.org.uk/history/second-world-war/victory/what-you-need-to-know-about-ve-day", "prompt": "One million people London? Churchill's words about Japan and brief period of rejoicing;
+🔧 WebFetch {"url": "https://www.londonmuseum.org.uk/collections/london-stories/how-did-london-celebrate-ve-day-8-may-1945/", "prompt": "crowd numbers in London VE Day, floodlights Buckingham Palace, St Paul's se
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Marshall_Plan", "prompt": "Harvard speech June 1947; Economic Cooperation Act signed April 1948; four years; billions amount"}
+🔧 WebFetch {"url": "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/seconde-guerre-mondiale/operations-militaires/1944-23", "prompt": "When did the bells ring in Paris (24 Au
+🔧 WebFetch {"url": "https://pt.wikipedia.org/wiki/For%C3%A7a_Expedicion%C3%A1ria_Brasileira", "prompt": "Número de homens enviados à Itália; retorno em 1945; Pistoia restos mortais 1960 Monumento Aterro do Flame
+🔧 WebFetch {"url": "https://www.archives.gov/exhibits/american_originals_iv/images/d_day/eisenhower_note.html", "prompt": "Full text of note and the date/circumstances (when written, who found, used or not)."}
+🔧 WebFetch {"url": "https://dioceseparis.fr/messe-de-fondation-pour-la-29371.html", "prompt": "When did bells ring in Paris in 1944 (date and time)? Notre-Dame bourdon?"}
+🔧 WebFetch {"url": "https://www.archives.gov/publications/prologue/2004/summer/ike-two-d-day-messages", "prompt": "When and how was the 'In case of failure' note written, its date, text, and was it used? Also th
+🔧 WebSearch {"query": "nylon production diverted to military February 11, 1942 War Production Board stockings", "mode": "standard"}
+🔧 WebSearch {"query": "first airborne microwave radar test March 1941 Radiation Laboratory B-18 AI-10 and British 10 cm AI Beaufighter early 1941", "mode": "standard"}
+🔧 WebSearch {"query": "VE Day 8 May 1945 London crowds \"million\" people Churchill Whitehall", "mode": "standard"}
+🔧 WebFetch {"url": "https://militaryhistorynow.com/2025/05/06/ve-day-in-britain-how-a-battered-nation-toasted-a-hard-won-victory/", "prompt": "Cardiff lights, Buckingham Palace floodlights, London crowd size, St
+🔧 WebSearch {"query": "Princess Elizabeth born 21 April 1926 aged 19 VE Day 1945 Royal Collection Trust floodlit Buckingham Palace first time since 1939", "mode": "standard"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/checagem_14.md", "content": "# Checagem do bloco 14 (O Dia D e a primavera em P
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/checagem_13.md", "content": "# Checagem do bloco 13 (Invenções feitas às pressa
+💬 **REPROVADO.** O bloco 14 tem um erro de data e três imprecisões. Salvei a checagem em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/checagem_14.md`. Não editei o bloco.
+
+**Os três pontos que você pediu:**
+- **Adiamento de 5 para 6 de junho:** confere. O motivo foi vento forte, mar agitado e nuvens baixas, e Stagg previu a melhora na noite de 4/06.
+- **Bilhete de Eisenhower:** confere. Os Arquivos Nacionais dos EUA guardam o bilhete, datado de 5/06/1944 e por engano de "5 de julho". Ele assume toda a culpa e nunca foi usado. Dá para 
+💬 O bloco 14 foi reprovado. Mando as correções ao roteirista (volta 1 de 2) enquanto os outros dois checadores terminam.
+💬 **Veredito: REPROVADO.** Nada no bloco 13 é falso, mas há trechos a reescrever e frases sem fonte. A checagem está em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/checagem_13.md`. Não editei o bloco.
+
+**Os três pontos que o roteirista marcou**
+- **2,3 milhões de doses de penicilina no Dia D:** confere. A Wikipedia e a National Geographic trazem o número, mas poucas fontes o repetem e um blog diz só "mais de 2 milhões". Sugiro "cerca de".
+- **Melão mofado de Peoria, 1943:** confere. É um fato documentado (Wikipedia, USDA, Smithsonian
+🔧 Agent {"subagent_type": "roteirista-longo-historia", "description": "Corrigir bloco 14", "prompt": "Corrija /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_14.json"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/checagem_15.md", "content": "# Checagem do bloco 15 (\"A noite em que as luzes 
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/checagem_14.md"}
+🔧 Agent {"subagent_type": "roteirista-longo-historia", "description": "Corrigir bloco 13", "prompt": "Corrija /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra
+💬 Os blocos 13 e 14 foram reprovados e voltaram ao roteirista para a primeira correção. Ainda falta o resultado do checador do bloco 15.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_13.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/checagem_13.md"}
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_14.json", "old_string": "Contam os relatos que ele 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_14.json", "old_string": "cerca de vinte e quatro mi
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_14.json", "old_string": "Em poucas horas, os morado
+💬 **Veredito: REPROVADO.** A checagem está salva em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/checagem_15.md`. Não editei o bloco.
+
+Correções exigidas:
+1. **Idade de Elizabeth.** O bloco diz dezoito anos, mas ela nasceu em 21/04/1926 e tinha 19 anos em 8/05/1945. Margaret, de catorze, está certa.
+2. **"Mais de um milhão de pessoas" em Londres.** Nenhuma fonte listada traz esse número. O London Museum fala em cerca de 100 mil diante de Buckingham e 50 mil em Piccadilly. O "milhão" só aparece em matérias secundárias (Time Out, The Ga
+🔧 WebSearch {"query": "War Production Board nylon order February 1942 parachutes DuPont Hagley", "mode": "standard"}
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_14.json", "old_string": "Conforme a notícia se espa
+🔧 Agent {"subagent_type": "roteirista-longo-historia", "description": "Corrigir bloco 15", "prompt": "Corrija /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra
+❌ <tool_use_error>String to replace not found in file.
+String: Conforme a notícia se espalhava, as pessoas foram para a rua cantando a Marselhesa.
+
+Na manhã seguinte, em vinte e cinco de agosto, a Quarta Divisão de Infantaria americana também entrou na cidade, e o grosso da Divisão Leclerc chegou. Nesse dia, o locutor Pierre Schaeffer, falando de um estúdio de rádio que tinha sido retomado, anunciou
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_15.json"}
+💬 Os três blocos (13, 14 e 15) foram reprovados na primeira checagem e voltaram ao roteirista com as correções. Quando as três correções chegarem, mando cada bloco de volta ao checador (volta 2 de 2). Só marco `"checado": true` e rodo `python -m pipeline.longo validar` depois de os três serem aprovados.
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_14.json", "old_string": "e discursou no Hôtel de Vi
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/checagem_15.md"}
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_14.json", "old_string": "    \"https://www.britanni
+💬 Agora aplico as edições.
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_13.json", "old_string": "já tinham produzido dois m
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_15.json", "old_string": "Em Londres, mais de um mil
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_15.json", "old_string": "Durante cinco anos, as jan
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_13.json", "old_string": "mostraram que o remédio fu
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_15.json", "old_string": "Agora, segundo os relatos,
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_13.json", "old_string": "Ele produzia cerca de quat
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_14.json", "old_string": "cantando a Marselhesa.\\n\
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_15.json", "old_string": "depois de cinco anos de bl
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_13.json", "old_string": "No começo de mil novecento
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_15.json", "old_string": "de dezoito anos, e a princ
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_15.json", "old_string": "e a guerra terminou formal
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_13.json", "old_string": "notou, depois da guerra, q
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_13.json", "old_string": " Os pracinhas brasileiros,
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_15.json", "old_string": "Em vinte e quatro de outub
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_13.json", "old_string": "a borracha sintética, os a
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_15.json", "old_string": "    \"https://www.britanni
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_13.json", "old_string": "    \"https://www.britanni
+💬 Apliquei as sete correções em `blocos/bloco_14.json` e mantive `"checado": false`. Não rodei a checagem de novo nem validei o JSON.
+
+1. **Sinos:** o trecho de Schaeffer saiu do dia 25 e foi para o parágrafo de 24/08, logo depois da chegada da coluna de Dronne. Ele começa com "Pouco antes, por volta das nove da noite de vinte e quatro de agosto". Citei o sinal vindo do bourdon de Notre-Dame, repetido por igrejas de toda a cidade, e o Sacré-Cœur. Cortei "depois de anos de silêncio". O parágrafo de 25/08 agora começa direto com a entrada da Quarta Divisão e de Leclerc.
+2. **Barricadas:** agora é 
+💬 Bloco 14 corrigido. Mando para a segunda checagem.
+🔧 Agent {"subagent_type": "checador", "description": "Rechecar bloco 14", "prompt": "Segunda checagem (última volta). Confira /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-2
+💬 O bloco 14 corrigido está na segunda checagem. Os blocos 13 e 15 ainda estão com o roteirista.
+💬 Apliquei as correções da checagem no `bloco_15.json` e mantive `"checado": false`. Não reli o JSON nem rodei validação depois das edições.
+
+- **Idade:** Elizabeth agora tem "dezenove anos". Margaret continua com catorze.
+- **Multidão:** troquei "mais de um milhão" por "multidões enormes saíram para as ruas, com cerca de cem mil pessoas só diante do Palácio de Buckingham". O número de cem mil vem do London Museum, que passei a listar em `fontes`.
+- **Refletores:** removi o "segundo os relatos". O texto diz que a fachada de Buckingham foi iluminada por refletores e que a catedral de São Paulo fo
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/checagem_14.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_14.json"}
+🔧 Agent {"subagent_type": "checador", "description": "Rechecar bloco 15", "prompt": "Segunda checagem (última volta). Confira /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-2
+💬 Os blocos 14 e 15 estão na segunda checagem. O bloco 13 ainda está com o roteirista.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_15.json"}
+💬 Apliquei as correções no `bloco_13.json` e mantive `"checado": false`. Não rodei validação nem reli o arquivo depois das edições.
+
+- **Penicilina:** a abertura agora diz "cerca de dois milhões e trezentas mil doses". Separei o estoque pequeno do primeiro paciente de Oxford e escrevi "No ano seguinte, o primeiro paciente tratado em Oxford melhorou…". O melão de Peoria continua com "Conta-se que" e sem nome de quem o levou.
+- **Magnetron:** tirei "em poucos meses". O texto agora diz que chegou a vinte e cinco mil watts "nas versões seguintes".
+- **Radar em aviões:** reescrevi como "Em mil novece
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/checagem_15.md"}
+🔧 WebFetch {"url": "https://www.rct.uk/resources/ve-day-at-buckingham-palace", "prompt": "Does this page exist? Summarize title and content."}
+🔧 Agent {"subagent_type": "checador", "description": "Rechecar bloco 13", "prompt": "Segunda checagem (última volta). Confira /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-2
+🔧 WebSearch {"query": "Royal Collection Trust VE Day at Buckingham Palace 1945 floodlights St Paul's ATS searchlights", "mode": "standard"}
+🔧 WebFetch {"url": "https://www.rct.uk/visit/buckingham-palace/ve-day-at-buckingham-palace-in-1945", "prompt": "Does this page exist? Mention floodlights at Buckingham Palace, St Paul's, ATS, crowd size."}
+💬 Os três blocos (13, 14 e 15) estão agora na segunda checagem, que é a última volta permitida. Espero os três vereditos antes de marcar `checado` ou rodar a validação.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_13.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/checagem_13.md"}
+🔧 WebFetch {"url": "https://www.londonmuseum.org.uk/collections/london-stories/how-did-london-celebrate-ve-day-8-may-1945/", "prompt": "Does this page exist? Crowd numbers at Buckingham Palace; floodlights; St P
+🔧 WebFetch {"url": "https://militaryhistorynow.com/2025/05/06/ve-day-in-britain-how-a-battered-nation-toasted-a-hard-won-victory/", "prompt": "Does this page exist? What does it say about Cardiff street lights?"
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Albert_Alexander_(policeman)", "prompt": "Does this page exist? Give the title and what it says about the first Oxford penicillin patient (year, outcome)."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/MIT_Radiation_Laboratory", "prompt": "Does this page exist? What does it say about founding date in 1940 and airborne microwave radar tests/service in 1941 (US a
+🔧 WebFetch {"url": "https://sciencehistory.org/distillations/synthetic-threads", "prompt": "Does this page exist? Does it mention nylon being diverted to military use in 1942, and any date such as February 11, 1
+🔧 WebFetch {"url": "https://hagley.org/node/3969", "prompt": "Does this page exist? What is it about? Does it mention nylon military use in 1942 and a date like February 11, 1942 (or 1942 War Production Board)?"
+🔧 WebSearch {"query": "VE Day 1945 St Paul's Cathedral two ATS girls searchlights switched on 10.15pm", "mode": "standard"}
+🔧 WebFetch {"url": "https://www.govinfo.gov/content/pkg/GOVPUB-P32_4800-088b03a699be3f11c42acab056dd6662/html/GOVPUB-P32_4800-088b03a699be3f11c42acab056dd6662.htm", "prompt": "Does this page exist? What document
+🔧 WebFetch {"url": "https://the-past.com/shorts/the-picture-desk/celebrations-at-st-pauls-ve-day-8-may-1945/", "prompt": "What does it say about searchlights at St Paul's, who operated them (ATS?), and when?"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Penicillin", "prompt": "Find the passage on the first patient treated at Oxford (Albert Alexander): year, improvement, supply running out, relapse. Quote it. Als
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/checagem_14.md", "content": "# Checagem do bloco 14 (O Dia D e a primavera em P
+💬 **Veredito da segunda checagem do bloco 14: APROVADO.** Atualizei `blocos/checagem_14.md` com a seção "Segunda checagem" e não editei o bloco.
+
+- **Correções aplicadas:** todas as quatro foram feitas.
+  - Os sinos de Paris passaram para a noite de 24/08, por volta das 21h, e "depois de anos de silêncio" saiu.
+  - As barricadas agora são "mais de seiscentas em cerca de um dia e meio", sem a lista de bondes e móveis.
+  - Os 24 mil viraram "soldados aerotransportados, entre paraquedistas e homens em planadores".
+  - A Savoyarde virou "um dos maiores sinos da França".
+- **Extras aplicados:** a Mar
+💬 Bloco 14 aprovado. Marco `checado` agora; os blocos 13 e 15 ainda estão em checagem.
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos && python3 - <<'E'\nimport json\nf='bloco_14.json';b=json.load(open(f));b['che
+💬 O bloco 14 está marcado como `"checado": true`. Falta a segunda checagem dos blocos 13 e 15.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/checagem_15.md", "content": "# Checagem do bloco 15 (\"A noite em que as luzes 
+💬 **Veredito da segunda checagem: APROVADO.** Acrescentei a seção "Segunda checagem" ao fim de `checagem_15.md`. Não editei o bloco.
+
+- **Correções aplicadas:** as quatro foram feitas.
+  - Elizabeth agora tem dezenove anos.
+  - O "mais de um milhão" virou "cerca de cem mil pessoas só diante do Palácio de Buckingham". Isso bate com o London Museum, que abri.
+  - O Royal Collection Trust (RCT) e o London Museum entraram em `fontes`.
+  - O Military History Now, fonte de Cardiff, também entrou em `fontes`. A página confirma "after five years of wartime blackout".
+- **A URL `rct.uk/resources/ve-day-a
+🔧 Bash {"command": "python3 - <<'E'\nimport json\nf='bloco_15.json';b=json.load(open(f));b['checado']=True\njson.dump(b,open(f,'w'),ensure_ascii=False,indent=2)\nE\ngrep -c '\"checado\": true' bloco_15.json"
+💬 O bloco 15 foi aprovado na segunda checagem e agora está com `"checado": true`. Falta só o veredito do bloco 13 para eu rodar a validação.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-segunda-guerra/blocos/checagem_13.md", "content": "# Checagem do bloco 13 (Invenções feitas às pressa
+💬 Veredito da segunda checagem: **REPROVADO**, só por causa da lista `fontes`. O texto falado está aprovado e não foi editado.
+
+**Correções do primeiro relatório**
+- O texto aplicou as correções 1 a 6: Spencer ("barra de doce", "por volta do fim da guerra" e a frase de incerteza), magnetron sem "poucos meses", radar sem "portáteis", Oxford com "No ano seguinte", pracinhas e "medicamentos em pó" cortados.
+- Não encontrei fato novo sem fonte. "A doença voltou" é compatível com a Wikipedia (Penicillin), que diz que a melhora foi seguida pelo fim do estoque e pela morte do paciente.
+- Não reverifiqu
+💬 O texto do bloco 13 está aprovado. Falta só tirar duas URLs ruins de `fontes`, e isso eu faço direto.
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && python3 - <<'E'\nimport json\nf='canais/historia/longos/2026-11-26-segunda-guerra/blocos/bloco_13.json';b=json.load(open(f))\nb['fo
+💬 Escrevi e chequei os blocos 13, 14 e 15 de `canais/historia/longos/2026-11-26-segunda-guerra`. Os três estão com `"checado": true`, e `python -m pipeline.longo validar` retornou OK. Com isso, os 15 blocos do plano estão prontos.
+
+- **Checagem:** os três foram reprovados na primeira rodada. Voltaram ao roteirista uma vez e foram aprovados na segunda. As observações estão em `blocos/checagem_13.md`, `checagem_14.md` e `checagem_15.md`.
+- **Bloco 13 (invenções feitas às pressas):** a segunda checagem reprovou só a lista `fontes`. Tirei de lá a URL da Wikipedia de Albert Alexander (dava 404) e a d
+
+=== resultado: success | turnos 4 | 8s | erro=False
+O roteirista está escrevendo os blocos 13 a 15. Vou esperar ele terminar para começar a checagem.
+
+=== resultado: success | turnos 4 | 7s | erro=False
+Os três checadores estão trabalhando nos blocos 13, 14 e 15. Espero as notificações antes de marcar `checado` ou rodar a validação.
+
+=== resultado: success | turnos 3 | 8s | erro=False
+Os blocos 13 e 14 foram reprovados e voltaram ao roteirista para a primeira correção. Ainda falta o resultado do checador do bloco 15.
+
+=== resultado: success | turnos 2 | 4s | erro=False
+Os três blocos (13, 14 e 15) foram reprovados na primeira checagem e voltaram ao roteirista com as correções. Quando as três correções chegarem, mando cada bloco de volta ao checador (volta 2 de 2). Só marco `"checado": true` e rodo `python -m pipeline.longo validar` depois de os três serem aprovados.
+
+=== resultado: success | turnos 2 | 3s | erro=False
+O bloco 14 corrigido está na segunda checagem. Os blocos 13 e 15 ainda estão com o roteirista.
+
+=== resultado: success | turnos 2 | 2s | erro=False
+Os blocos 14 e 15 estão na segunda checagem. O bloco 13 ainda está com o roteirista.
+
+=== resultado: success | turnos 2 | 3s | erro=False
+Os três blocos (13, 14 e 15) estão agora na segunda checagem, que é a última volta permitida. Espero os três vereditos antes de marcar `checado` ou rodar a validação.
+
+=== resultado: success | turnos 2 | 2s | erro=False
+O bloco 14 está marcado como `"checado": true`. Falta a segunda checagem dos blocos 13 e 15.
+
+=== resultado: success | turnos 2 | 2s | erro=False
+O bloco 15 foi aprovado na segunda checagem e agora está com `"checado": true`. Falta só o veredito do bloco 13 para eu rodar a validação.
+
+=== resultado: success | turnos 2 | 7s | erro=False
+Escrevi e chequei os blocos 13, 14 e 15 de `canais/historia/longos/2026-11-26-segunda-guerra`. Os três estão com `"checado": true`, e `python -m pipeline.longo validar` retornou OK. Com isso, os 15 blocos do plano estão prontos.
+
+- **Checagem:** os três foram reprovados na primeira rodada. Voltaram ao roteirista uma vez e foram aprovados na segunda. As observações estão em `blocos/checagem_13.md`, `checagem_14.md` e `checagem_15.md`.
+- **Bloco 13 (invenções feitas às pressas):** a segunda checagem reprovou só a lista `fontes`. Tirei de lá a URL da Wikipedia de Albert Alexander (dava 404) e a do govinfo (não trazia a data do náilon). Não mexi no `texto`.
+- **Bloco 14 (Dia D e Paris):** os sinos de Paris foram para a noite de 24/08, e saíram o número de paraquedistas e a Marselhesa sem fonte.
+- **Bloco 15 (fim da guerra):** Elizabeth tinha dezenove anos, e o "mais de um milhão" em Londres virou cerca de cem mil diante de Buckingham.
+
+Alguns pontos ficam em aberto:
+
+- **Fontes que não abri:** o Royal Collection Trust devolveu 403, então os detalhes dos refletores de Buckingham e de São Paulo vêm de resultados de busca. A Britannica também não foi checada.
+- **Fonte primária do náilon:** a data de 11/02/1942 está sustentada só por fontes secundárias (Wikipedia e Science History Institute). O texto usa voz passiva porque as fontes divergem sobre quem decidiu.
+- **Sugestões opcionais do checador:** no bloco 14, trocar "na manhã seguinte" por "no dia seguinte". No bloco 15, "quase cinco anos" por "cinco anos" para o blecaute de Londres.
+
+Os dois arquivos de log em `canais/logs/` continuam sem commit. Não fiz commit nem push.
+codigo de saida: 0
