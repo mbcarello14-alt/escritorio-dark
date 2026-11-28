@@ -96,6 +96,7 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 
 ### 2026-11-28
 - Short com citação forte de um personagem da Primeira Cruzada como gancho, no molde de "O imperador recusou fugir: é fogo de palha" (111 views contra 5 a 12 dos outros Shorts da série), apontando para o longo das Cruzadas; checar a fala nas fontes antes.
+- Short com um fato concreto da retirada de Napoleão (doença, cavalos, suprimentos) apontando para o longo, que já fez 274 views com o título de contradição; checar fontes antes.
 
 ## Padrões (após 6 longos com dados, 23/11)
 

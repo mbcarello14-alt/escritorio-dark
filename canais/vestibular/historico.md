@@ -75,6 +75,7 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 
 ### 2026-11-28
 - Série de Shorts sobre erros de redação que zeram a nota (Fuvest, Enem), no molde de "A caixinha que zera a redação da Fuvest" (220 views em 14 h), cada um apontando para o longo da redação; confirmar as regras da banca antes.
+- Short sobre os motivos de nota zero na redação do Enem, no molde da caixinha que zera a redação da Fuvest (241 views em 30 h), apontando para o longo da redação; confirmar as regras da banca antes.
 
 ## Padrões (após 5 longos com dados, 23/11)
 

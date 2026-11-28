@@ -62,6 +62,9 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 ### 2026-11-27
 - Short "o que todo mundo acha que sabe" sobre Dom Quixote (os moinhos de vento e o que o texto realmente descreve), no molde do Frankenstein (462 views), apontando para o longo do livro; checar o texto antes.
 
+### 2026-11-28
+- Short de bastidor sobre autor que pediu para destruir a própria obra (ex.: Kafka e o pedido a Max Brod), no molde de curiosidade do Frankenstein (462 views), apontando para o longo do livro; checar fontes antes.
+
 ## Padrões (após 5 longos com dados, 23/11)
 
 **Funcionando**
