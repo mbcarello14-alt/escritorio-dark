@@ -1,0 +1,164 @@
+comando: /producao canais/historia/videos/2026-12-02
+💬 Vou começar lendo o contrato e os arquivos do vídeo.
+🔧 Bash {"command": "cd canais/historia/videos/2026-12-02 && ls && cat estado.json && cat roteiro.json | head -c 6000 && wc -c roteiro.json && cat ../../../../pipeline/CONTRATO.md"}
+❌ This Bash command contains multiple operations. The following part requires approval: head -c 6000 && wc -c roteiro.json && cat ../../../../pipeline/CONTRATO.md
+🔧 Bash {"command": "ls canais/historia/videos/2026-12-02; cat canais/historia/videos/2026-12-02/estado.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/pipeline/CONTRATO.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-02/roteiro.json"}
+🔧 Bash {"command": "grep -n -i \"MIGUEL\\|\\[\" pipeline/validar.py | head -20; grep -rn \"MIGUEL:\" pipeline/*.py | head; ls .claude/agents; cat canais/historia/videos/2026-12-02/05-originalidade.md | head 
+🔧 Agent {"description": "Storyboard e cenas", "subagent_type": "diretor-visual", "prompt": "Pasta: canais/historia/videos/2026-12-02 (canal historia, Ouro & Império, animado). Leia roteiro.json, 02-dossie.md,
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-02/roteiro.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/pipeline/CONTRATO.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/pipeline/animacao/FORMATO.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/pipeline/config/historia.yaml"}
+🔧 Agent {"description": "SEO do vídeo", "subagent_type": "seo-embalagem", "prompt": "Pasta: canais/historia/videos/2026-12-02 (canal historia, Ouro & Império). Leia roteiro.json, 02-dossie.md, estado.json, pi
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-02/roteiro.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-02/02-dossie.md"}
+🔧 Agent {"description": "Thumbnail do vídeo", "subagent_type": "thumbnail", "prompt": "Pasta: canais/historia/videos/2026-12-02 (canal historia, Ouro & Império). Leia roteiro.json, pipeline/CONTRATO.md e pipe
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-02/estado.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/pipeline/CONTRATO.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-02/roteiro.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/historico.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/pipeline/CONTRATO.md"}
+💬 Os três agentes estão trabalhando em paralelo. Aguardo os resultados.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/historico.md"}
+🔧 ScheduleWakeup {"delaySeconds": 1200, "prompt": "continuar /producao", "reason": "fallback enquanto agentes rodam", "noop": true}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/pipeline/config/historia.yaml"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/pipeline/config/historia.yaml"}
+💬 Os três agentes (diretor-visual, seo-embalagem e thumbnail) ainda estão rodando. Quando terminarem, eu faço o seguinte:
+
+1. Junto os resultados em `producao.json`.
+2. Rodo o `clipador` para gerar o `cortes.json`.
+3. Valido com `python -m pipeline.validar`.
+4. Atualizo o `titulo` no `estado.json`.
+
+Uma coisa já aparece no roteiro. O bloco 11 ("Fé, bandeira ou boleto") ainda tem o marcador `[MIGUEL: sua opinião em primeira pessoa...]`, e a `nota_miguel` está vazia. Pedi ao diretor-visual que mantenha o marcador literal numa cena própria, para a narração continuar idêntica ao `roteiro.json`. Avis
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-02/thumb.json", "content": "{\n  \"texto\": \"NOVA HOLANDA\",\n  \"cena\": \"Seventeenth century Dutch c
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-02/09-thumbnail.md", "content": "# Thumbnail: E se os holandeses tivessem ficado com o Nordeste?\n\nEsti
+💬 Escrevi os dois arquivos. Não rodei `pipeline.validar`, porque o `producao.json` ainda não existe.
+
+**Conceito A (escolhido):** texto "NOVA HOLANDA". A cena é o Recife holandês visto do mar, com navios de bandeira laranja, branca e azul em primeiro plano. Ao fundo ficam a Cidade Maurícia e a fumaça dos engenhos. O céu fica aberto no terço de cima.
+
+**Conceito B (alternativa):** texto "GUARARAPES". A cena é a batalha, com soldados luso-brasileiros em menor número descendo o morro contra um exército holandês maior. Não há rosto em close.
+
+Os dois usam `layout: "topo"`, como o estilo documentário
+💬 Thumbnail pronta. Falta o layout `topo`: preciso conferir se o validador aceita. Os outros dois agentes ainda estão rodando.
+🔧 Bash {"command": "grep -n \"layout\\|topo\" pipeline/validar.py; cat canais/historia/videos/2026-12-02/thumb.json"}
+💬 O validador aceita `topo`. Agora espero o diretor-visual e o seo-embalagem terminarem.
+🔧 ScheduleWakeup {"delaySeconds": 600, "prompt": "continuar /producao", "reason": "aguardando diretor-visual e seo-embalagem", "noop": true}
+💬 A thumbnail está pronta e o validador aceita o layout `topo`. O diretor-visual e o seo-embalagem ainda estão rodando. Quando terminarem, eu monto o `producao.json` e sigo para o `clipador`, a validação e o `estado.json`.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-02/seo.json", "content": "{\n  \"titulo\": \"Brasil Holandês: e se os holandeses tivessem ficado?\",\n  
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-02/09-seo.md", "content": "# SEO e embalagem — Brasil Holandês: e se os holandeses tivessem ficado?\n\nC
+💬 Escrevi o `09-seo.md` e o `seo.json`. Não rodei o validador, porque ainda não existe `producao.json` nesta pasta. Conferi só por leitura que a descrição não tem `<` nem `>`.
+
+- **Título recomendado:** "Brasil Holandês: e se os holandeses tivessem ficado?" (52 caracteres, nota 9). Segue a regra do Miguel: o assunto conhecido vem primeiro, e o "e se" fecha o gancho.
+- **2ª colocada, para a reembalagem:** "E se os holandeses tivessem ficado com o Nordeste?" (50 caracteres, nota 8,5).
+- **Descrição:** as duas primeiras linhas trazem a pergunta e a promessa de separar fato de hipótese. Depois vêm o
+💬 SEO pronto. Falta só o diretor-visual.
+🔧 ScheduleWakeup {"delaySeconds": 600, "prompt": "continuar /producao", "reason": "aguardando diretor-visual", "noop": true}
+💬 O seo-embalagem terminou. Título escolhido: "Brasil Holandês: e se os holandeses tivessem ficado?", com a playlist "História do Brasil". Falta o diretor-visual. Quando ele terminar, eu junto as três partes no `producao.json`.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-02/blocos.json", "content": "{\"blocos\":[\n{\"capitulo\":\"A rendição\",\"cenas\":[\n{\"narracao\":\"Po
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-02/06-storyboard.md", "content": "# Storyboard — E se os holandeses tivessem ficado com o Nordeste? (Our
+💬 Escrevi o `blocos.json` e o `06-storyboard.md`, mas não rodei `pipeline.validar` (não tenho terminal aqui). Rode-o antes de usar.
+
+A divisão cobre os 11 blocos, na mesma ordem e com os mesmos capítulos. Transcrevi as narrações à mão, então vale conferir que a concatenação bate com o roteiro.
+
+**Mix de visuais:**
+- Cerca de 35% das cenas são `cena_animada`.
+- Cerca de 28% são `mapa_animado`.
+- Cerca de 22% são `ilustracao`, todas com movimento mais partículas, neblina ou luzes.
+- Cerca de 10% são `imagem` de domínio público: Post, Eckhout, Mauritshuis, Njinga, Vieira, Tratado de Breda, Calixto.
+💬 Vou montar o `producao.json` e conferir a narração contra o roteiro.
+🔧 Bash {"command": "cd canais/historia/videos/2026-12-02 && cat > /tmp/montar.py <<'EOF'\nimport json\nd='canais/historia/videos/2026-12-02/'\nL=lambda f:json.load(open(d+f,encoding='utf-8'))\nr,b,s,t=L('rot
+❌ Parser skipped input between top-level statements
+🔧 Write {"file_path": "/tmp/montar.py", "content": "import json\nd = 'canais/historia/videos/2026-12-02/'\nL = lambda f: json.load(open(d + f, encoding='utf-8'))\nr, b = L('roteiro.json'), L('blocos.json')\nb
+🔧 Bash {"command": "python3 /tmp/montar.py"}
+💬 Os 11 blocos batem com o roteiro. Agora monto o `producao.json`, troco o figurino anacrônico e valido.
+🔧 Write {"file_path": "/tmp/montar2.py", "content": "import json\nd = 'canais/historia/videos/2026-12-02/'\nL = lambda f: json.load(open(d + f, encoding='utf-8'))\nb, s, t, e = L('blocos.json'), L('seo.json')
+🔧 Bash {"command": "python3 /tmp/montar2.py && python -m pipeline.validar canais/historia/videos/2026-12-02"}
+💬 Validou. Agora o `clipador`.
+🔧 Agent {"description": "Cortes verticais", "subagent_type": "clipador", "prompt": "Pasta: canais/historia/videos/2026-12-02 (canal historia). O producao.json está pronto e validado. Leia-o, o formato de cort
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-02/producao.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/briefing.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-02/producao.json", "offset": 1853, "limit": 1100}
+💬 O `producao.json` está montado e validou: 95 cenas, 2.282 palavras, cerca de 15,2 min de narração. A narração de cada um dos 11 blocos é idêntica ao `roteiro.json`. O `titulo` do `estado.json` agora é "Brasil Holandês: e se os holandeses tivessem ficado?". Falta o `clipador` terminar o `cortes.json`. Quando ele terminar, confiro `de`/`ate` e a contagem de palavras de cada trecho.
+
+No bloco 11, a cena do marcador `[MIGUEL: sua opinião em primeira pessoa...]` segue literal. O Miguel precisa falar a opinião dele nessa cena ao gravar o áudio, porque a `nota_miguel` está vazia.
+
+Troquei o figurino 
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-02/cortes.json", "content": "{\n  \"cortes\": [\n    {\n      \"de\": [2, 1],\n      \"ate\": [2, 5],\n 
+💬 Escrevi `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-02/cortes.json` com 3 cortes. Não rodei `pipeline.validar`, nem conferi o `cortes.json` contra `pipeline/cortes.py` ou `CONTRATO.md`. Contei as palavras à mão a partir do `producao.json`, e a faixa aceita é de 60 a 140.
+
+1. **Bloco 2, cena 1 até bloco 2, cena 5: 122 palavras.** Abre com "Quem invadiu o Brasil não foi exatamente um país. Foi uma empresa." e vai até o assalto de Piet Heyn e "o alvo agora era o açúcar". O gancho na tela é "Quem invadiu o Brasil era uma empresa".
+2. **Bloco 3, cena 7 até bloc
+💬 Vou conferir os cortes por código, em vez de confiar na contagem à mão.
+🔧 Bash {"command": "cat canais/historia/videos/2026-12-02/cortes.json | head -40; grep -n \"de\\b\\|ate\\|bloco\\|cena\" pipeline/cortes.py | head -30"}
+🔧 Write {"file_path": "/tmp/cortes_check.py", "content": "import json\nd = 'canais/historia/videos/2026-12-02/'\np = json.load(open(d + 'producao.json', encoding='utf-8'))\nc = json.load(open(d + 'cortes.json
+🔧 Bash {"command": "python3 /tmp/cortes_check.py && python -m pipeline.validar canais/historia/videos/2026-12-02 && git status --short"}
+💬 A produção do vídeo "Brasil Holandês: e se os holandeses tivessem ficado?" está pronta. O `producao.json` e o `cortes.json` foram gerados e o `pipeline.validar` deu OK: 95 cenas, 2.282 palavras (cerca de 15,2 min de narração).
+
+- **Narração:** a concatenação das cenas de cada um dos 11 blocos é idêntica ao `texto` do `roteiro.json`. Conferi por código.
+- **Estado:** o `titulo` no `estado.json` agora é "Brasil Holandês: e se os holandeses tivessem ficado?". Só esse campo mudou.
+- **Cortes:** são 3 cortes verticais, com 122, 122 e 117 palavras. As cenas de `de`/`ate` existem e nenhum corte pega 
+
+=== resultado: success | turnos 10 | 20s | erro=False
+Os três agentes (diretor-visual, seo-embalagem e thumbnail) ainda estão rodando. Quando terminarem, eu faço o seguinte:
+
+1. Junto os resultados em `producao.json`.
+2. Rodo o `clipador` para gerar o `cortes.json`.
+3. Valido com `python -m pipeline.validar`.
+4. Atualizo o `titulo` no `estado.json`.
+
+Uma coisa já aparece no roteiro. O bloco 11 ("Fé, bandeira ou boleto") ainda tem o marcador `[MIGUEL: sua opinião em primeira pessoa...]`, e a `nota_miguel` está vazia. Pedi ao diretor-visual que mantenha o marcador literal numa cena própria, para a narração continuar idêntica ao `roteiro.json`. Avisarei de novo no resumo final: o Miguel precisa falar a opinião dele nessa cena na hora de gravar o áudio.
+
+=== resultado: success | turnos 3 | 4s | erro=False
+A thumbnail está pronta e o validador aceita o layout `topo`. O diretor-visual e o seo-embalagem ainda estão rodando. Quando terminarem, eu monto o `producao.json` e sigo para o `clipador`, a validação e o `estado.json`.
+
+=== resultado: success | turnos 2 | 2s | erro=False
+O seo-embalagem terminou. Título escolhido: "Brasil Holandês: e se os holandeses tivessem ficado?", com a playlist "História do Brasil". Falta o diretor-visual. Quando ele terminar, eu junto as três partes no `producao.json`.
+
+=== resultado: success | turnos 7 | 19s | erro=False
+O `producao.json` está montado e validou: 95 cenas, 2.282 palavras, cerca de 15,2 min de narração. A narração de cada um dos 11 blocos é idêntica ao `roteiro.json`. O `titulo` do `estado.json` agora é "Brasil Holandês: e se os holandeses tivessem ficado?". Falta o `clipador` terminar o `cortes.json`. Quando ele terminar, confiro `de`/`ate` e a contagem de palavras de cada trecho.
+
+No bloco 11, a cena do marcador `[MIGUEL: sua opinião em primeira pessoa...]` segue literal. O Miguel precisa falar a opinião dele nessa cena ao gravar o áudio, porque a `nota_miguel` está vazia.
+
+Troquei o figurino `soldado_1900` por `conquistador` na cena de Henrique Dias e Filipe Camarão, porque o primeiro é anacrônico para 1645. É uma escolha minha, o diretor-visual sugeriu `cavaleiro` ou `conquistador`.
+
+Dois mapas animados usam áreas aproximadas: "Nordeste?" no bloco 1 e "7 de 19 capitanias" no bloco 10.
+
+=== resultado: success | turnos 4 | 10s | erro=False
+A produção do vídeo "Brasil Holandês: e se os holandeses tivessem ficado?" está pronta. O `producao.json` e o `cortes.json` foram gerados e o `pipeline.validar` deu OK: 95 cenas, 2.282 palavras (cerca de 15,2 min de narração).
+
+- **Narração:** a concatenação das cenas de cada um dos 11 blocos é idêntica ao `texto` do `roteiro.json`. Conferi por código.
+- **Estado:** o `titulo` no `estado.json` agora é "Brasil Holandês: e se os holandeses tivessem ficado?". Só esse campo mudou.
+- **Cortes:** são 3 cortes verticais, com 122, 122 e 117 palavras. As cenas de `de`/`ate` existem e nenhum corte pega o marcador do Miguel.
+  - Bloco 2: "empresa com canhões".
+  - Blocos 3 e 4: "imagem encomendada" de Nassau.
+  - Bloco 10: "Nova York × Suriname".
+- **Arquivos auxiliares:** `blocos.json`, `seo.json` e `thumb.json` ficaram na pasta como arquivos intermediários. Eu não apaguei nem commitei nada.
+
+Antes de ele gravar, o Miguel precisa saber três coisas:
+- **Opinião do Miguel:** a cena 3 do bloco 11 ainda tem o marcador literal `[MIGUEL: sua opinião...]`, e a `nota_miguel` está vazia. Ele precisa falar a opinião dele ali na hora de gravar. A pergunta é qual das três portas mudaria o destino do Nordeste e se seríamos outro país.
+- **Figurino:** troquei `soldado_1900` por `conquistador` na cena de Henrique Dias e Filipe Camarão, porque o primeiro é anacrônico para 1645.
+- **Mapas:** as áreas dos mapas "Nordeste?" (bloco 1) e "7 de 19 capitanias" (bloco 10) são polígonos aproximados.
+
+Como a thumbnail e o título foram escolhidos por agentes, vale o Miguel dar uma olhada neles. A thumbnail principal é "NOVA HOLANDA", com a alternativa "GUARARAPES". Os dois usam layout `topo`, que o validador aceita. O título da reembalagem, caso o vídeo vá mal, é "E se os holandeses tivessem ficado com o Nordeste?".
+💬 Não há mais nada a fazer no `/producao` deste vídeo. Todas as etapas estão concluídas e validadas:
+
+- `producao.json` e `cortes.json` gerados. O `pipeline.validar` deu OK, com 95 cenas e cerca de 15,2 min de narração.
+- Os 3 cortes têm entre 117 e 122 palavras, e as cenas de `de`/`ate` existem.
+- O `titulo` do `estado.json` agora é "Brasil Holandês: e se os holandeses tivessem ficado?".
+
+Não fiz commit nem push, porque você não pediu. Os arquivos novos estão só na árvore de trabalho. O workflow do GitHub Actions normalmente commita esses arquivos, então confira se ele já fez isso antes de comm
+
+=== resultado: success | turnos 1 | 3s | erro=False
+Não há mais nada a fazer no `/producao` deste vídeo. Todas as etapas estão concluídas e validadas:
+
+- `producao.json` e `cortes.json` gerados. O `pipeline.validar` deu OK, com 95 cenas e cerca de 15,2 min de narração.
+- Os 3 cortes têm entre 117 e 122 palavras, e as cenas de `de`/`ate` existem.
+- O `titulo` do `estado.json` agora é "Brasil Holandês: e se os holandeses tivessem ficado?".
+
+Não fiz commit nem push, porque você não pediu. Os arquivos novos estão só na árvore de trabalho. O workflow do GitHub Actions normalmente commita esses arquivos, então confira se ele já fez isso antes de commitar à mão.
+
+A etapa seguinte é o Miguel gravar um áudio por bloco. Na cena 3 do bloco 11 ele precisa falar a opinião dele no lugar do marcador `[MIGUEL: ...]`.
+codigo de saida: 0
