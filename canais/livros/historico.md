@@ -65,6 +65,9 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 ### 2026-11-28
 - Short de bastidor sobre autor que pediu para destruir a própria obra (ex.: Kafka e o pedido a Max Brod), no molde de curiosidade do Frankenstein (462 views), apontando para o longo do livro; checar fontes antes.
 
+### 2026-11-29
+- Publicar, no mesmo dia de cada longo novo, um Short irmão sobre o clássico mais famoso do tema: os longos com relacionados (Frankenstein, Revolução dos Bichos) foram os que mais tiveram views.
+
 ## Padrões (após 5 longos com dados, 23/11)
 
 **Funcionando**

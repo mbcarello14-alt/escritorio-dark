@@ -98,6 +98,9 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 - Short com citação forte de um personagem da Primeira Cruzada como gancho, no molde de "O imperador recusou fugir: é fogo de palha" (111 views contra 5 a 12 dos outros Shorts da série), apontando para o longo das Cruzadas; checar a fala nas fontes antes.
 - Short com um fato concreto da retirada de Napoleão (doença, cavalos, suprimentos) apontando para o longo, que já fez 274 views com o título de contradição; checar fontes antes.
 
+### 2026-11-29
+- Conferir se o longo do Brasil Holandês (agendado para 02/12) abre o título com contradição ou comparação, no molde do longo de Napoleão (274 views), em vez de formato "e se...?" puro; o Short de Nova York x Suriname pode servir de ponte.
+
 ## Padrões (após 6 longos com dados, 23/11)
 
 **Funcionando**
