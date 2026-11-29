@@ -1,0 +1,163 @@
+comando: /longo-escrever canais/livros/longos/2026-11-26-odisseia-de-homero 3
+🔧 Bash {"command": "cd canais/livros/longos/2026-11-26-odisseia-de-homero && cat estado.json && ls blocos 2>/dev/null && python3 -c \"\nimport json;p=json.load(open('plano.json'));print(json.dumps(p,ensure_a
+❌ A variable in this command can't be checked before it runs
+🔧 Bash {"command": "cd canais/livros/longos/2026-11-26-odisseia-de-homero && cat estado.json; ls blocos; head -c 3500 plano.json"}
+🔧 Bash {"command": "grep -c '\"checado\": true' blocos/bloco_*.json; python3 -c \"\nimport json;p=json.load(open('plano.json'))\nfor c in p['capitulos']:print(c['n'],c['titulo'])\"; python3 -c \"\nimport jso
+🔧 Agent {"subagent_type": "roteirista-longo-livros", "description": "Escrever blocos 10-12", "prompt": "Etapa 2 do /longo-escrever. Pasta: canais/livros/longos/2026-11-26-odisseia-de-homero (a partir da raiz 
+💬 Os blocos 10 a 12 estão com o roteirista de longos do Marca-Página, que ainda está escrevendo. Depois disso vêm a checagem de cada bloco e a validação.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/estado.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/plano.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_09.json"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_10.json", "content": "{\n  \"n\": 10,\n  \"capitulo\": \"Eneida — Dido 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_10.json", "old_string": " Dizem que, quando Virgí
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_11.json", "content": "{\n  \"n\": 11,\n  \"capitulo\": \"Eneida — a gue
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_12.json", "content": "{\n  \"n\": 12,\n  \"capitulo\": \"Ulisses — um d
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_12.json", "old_string": "falador e bêmado", "new_
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_12.json", "old_string": "E Stephen, que paga a ma
+💬 Escrevi os blocos 10, 11 e 12 em `/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/`, cada um com `"checado": false`. Não conferi o limite de palavras nem rodei nenhuma validação.
+
+- **`bloco_10.json`, Eneida — Dido e o mundo dos mortos:** cobre os livros quatro a seis. Tem o amor com Dido, o suicídio dela e os jogos fúnebres na Sicília. Depois vêm Palinuro, a descida com a Sibila e o ramo de ouro, o encontro com Dido nos Campos do Luto e a profecia de Anquises sobre Roma. Termina com as duas portas dos sonhos e a observação sobre Dido
+💬 Agora chamo o checador para os três blocos, em paralelo.
+🔧 Agent {"subagent_type": "checador", "description": "Checar bloco 10", "prompt": "Confira os fatos do campo \"texto\" de canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_10.json contra as \"fo
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_10.json"}
+🔧 Agent {"subagent_type": "checador", "description": "Checar bloco 11", "prompt": "Confira os fatos do campo \"texto\" de canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_11.json contra as \"fo
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/checagem_09.md"}
+🔧 Agent {"subagent_type": "checador", "description": "Checar bloco 12", "prompt": "Confira os fatos do campo \"texto\" de canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_12.json contra as \"fo
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_11.json"}
+💬 Os três checadores estão trabalhando nos blocos 10, 11 e 12. Espero o retorno deles para aplicar as correções, marcar `checado` e validar.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/checagem_09.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_12.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/checagem_09.md"}
+🔧 WebSearch {"query": "Ulysses Stephen Dedalus mother died \"June 1903\" OR \"a year\" mourning Telemachus Martello tower stairhead Buck Mulligan", "mode": "standard"}
+🔧 WebSearch {"query": "Sylvia Beach first copy Ulysses delivered Joyce 2 February 1922 birthday Dijon train pages 732", "mode": "standard"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/checagem_11.md", "content": "# Checagem do bloco 11 (Eneida, livros 7 a 12)\n
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/checagem_12.md", "content": "# Checagem do bloco 12 (Ulisses, de James Joyce:
+💬 Escrevi a checagem do bloco 11 e o veredito é **CORREÇÕES NECESSÁRIAS**. Não editei o `bloco_11.json`. Também não abri as páginas citadas em "fontes". Conferi o texto contra o conteúdo da Eneida, de que tenho conhecimento direto.
+
+Há dois erros obrigatórios:
+1. **Latino "deixa que o povo decida".** No livro 7, Latino se recusa a conduzir a guerra e se tranca no palácio. Ele não entrega decisão nenhuma ao povo. Sugestão: "Latino, vendo que não consegue conter o povo, se recusa a participar e se tranca no palácio."
+2. **"As mães dos jovens, no acampamento, choram."** Só a mãe de Euríalo aparece 
+💬 Veredito: **CORREÇÕES NECESSÁRIAS**. Escrevi a checagem em `/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/checagem_12.md` e não editei o bloco JSON.
+
+**Os três pontos de atenção do roteirista conferem:**
+- **Aniversário:** os primeiros exemplares chegaram em 2 de fevereiro de 1922, quando Joyce fez 40 anos, e o "conta-se" cobre bem o relato. Isso vale pelas fontes da Morgan Library e de Oxford. O detalhe do trem de Dijon eu não consegui confirmar, e o texto não o usa.
+- **Páginas:** "mais de setecentas páginas em muitas edições" est
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/checagem_10.md", "content": "# Checagem do bloco 10 (Eneida, livros 4 a 6)\n\
+🔧 SendMessage {"to": "a4b66844a48f6306d", "summary": "Corrigir bloco 11 conforme checagem", "message": "O checador reprovou o bloco 11 (veja blocos/checagem_11.md). Corrija em bloco_11.json: (1) Latino não \"deixa 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_11.json", "old_string": "Latino, cansado, se reti
+🔧 SendMessage {"to": "a4b66844a48f6306d", "summary": "Corrigir bloco 12 conforme checagem", "message": "O checador pediu correções no bloco 12 (veja blocos/checagem_12.md). Aplique em bloco_12.json: (1) a frase \"a
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_11.json", "old_string": "As mães dos jovens, no a
+💬 Os blocos 11 e 12 voltaram ao roteirista com as correções. Falta o resultado da checagem do bloco 10.
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_11.json", "old_string": "Turno, enfraquecido, der
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_11.json", "old_string": "e chega a oferecer inimi
+💬 **Veredito: CORREÇÕES NECESSÁRIAS.** Escrevi a checagem em `/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/checagem_10.md`. Não editei o `bloco_10.json`.
+
+Conferi o texto contra o que sei do poema (Perseus, Britannica, Wikipédia). Não abri as páginas citadas ao vivo, como na checagem 09.
+
+**Correções obrigatórias**
+1. **Abraço de Anquises e Eneias.** O bloco diz que Anquises abraça o filho e tenta três vezes tocá-lo. No poema, quem tenta três vezes é Eneias, e a imagem do pai escapa (6.700-702). Sugestão: "Eneias tenta três vezes abr
+🔧 SendMessage {"to": "a4b66844a48f6306d", "summary": "Corrigir bloco 10 conforme checagem", "message": "O checador pediu correções no bloco 10 (veja blocos/checagem_10.md). Aplique em bloco_10.json: (1) abraço: \"E
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_12.json", "old_string": "Stephen, em pensamento, 
+💬 Os três blocos voltaram ao roteirista com as correções. Quando ele terminar, rodo uma segunda volta rápida do checador, marco `checado` e valido.
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_12.json", "old_string": "desce as escadas de uma 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_12.json", "old_string": "e depois ouve, com paciê
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_12.json", "old_string": "e o personagem que vai o
+❌ <tool_use_error>No changes to make: old_string and new_string are exactly the same.</tool_use_error>
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_12.json", "old_string": "que ainda não se conhece
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_12.json", "old_string": "Joyce chama isso de monó
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_10.json", "old_string": "Tenta três vezes tocar o
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_10.json", "old_string": "Quando o fogo sobe, a ci
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_10.json", "old_string": "que do seu sangue nasça"
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_10.json", "old_string": "e falem melhor.", "new_s
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_10.json", "old_string": "A peaceful meadow of sof
+💬 Apliquei as correções pedidas nos blocos 10, 11 e 12, e os três continuam com `"checado": false`. Não reli os arquivos depois das edições. Não consegui abrir os arquivos `checagem_NN.md`, então segui só o que a mensagem de cada correção listava.
+
+**Bloco 10**
+- Eneias agora tenta abraçar o pai três vezes, como tentou com Creúsa, e a imagem escapa.
+- A pira de Dido foi reescrita:
+  - Quando a notícia corre, a cidade chora.
+  - Do mar, Eneias vê as muralhas iluminadas pelas chamas e não sabe a causa.
+  - Os troianos pressentem o que uma grande dor de mulher pode fazer.
+- "Do seu sangue" virou "d
+🔧 Agent {"subagent_type": "checador", "description": "Rechecar bloco 10", "prompt": "Segunda volta. Releia canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_10.json e confirme que as correções d
+🔧 Agent {"subagent_type": "checador", "description": "Rechecar bloco 11", "prompt": "Segunda volta. Releia canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_11.json e confirme que as correções d
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/checagem_10.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_10.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_11.json"}
+🔧 Agent {"subagent_type": "checador", "description": "Rechecar bloco 12", "prompt": "Segunda volta. Releia canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_12.json e confirme que as correções d
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/checagem_11.md"}
+💬 A segunda volta do checador está rodando nos blocos 10, 11 e 12. Quando voltar aprovada, marco `checado: true` e rodo `python -m pipeline.longo validar`.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/checagem_12.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_12.json"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/checagem_10.md", "content": "# Checagem do bloco 10 (Eneida, livros 4 a 6)\n\
+💬 Veredito da segunda volta: **CORREÇÕES NECESSÁRIAS**. Acrescentei a seção "Segunda volta" ao final de `checagem_10.md` e não editei o JSON.
+
+Das seis correções, cinco foram aplicadas direito: "chamas" com o pressentimento atribuído aos troianos, "dos seus ossos", "defendam melhor as causas", "Quando a notícia corre" e o prompt da imagem 4.
+
+A correção 1 ficou pela metade. O bloco ainda tem "Anquises o espera, e o abraça." logo antes de "Eneias tenta três vezes abraçar o pai…". As duas frases se contradizem. No poema, Anquises só estende as mãos e chora (6.684-694), e o abraço nunca acontece.
+
+
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos && grep -c \"Anquises o espera, e o abraça\\.\" bloco_10.json"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/checagem_12.md", "content": "# Checagem do bloco 12 (Ulisses, de James Joyce:
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/checagem_11.md", "content": "# Checagem do bloco 11 (Eneida, livros 7 a 12)\n
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_10.json", "old_string": "Anquises o espera, e o a
+💬 Bloco 10 corrigido. Aguardo as segundas voltas dos blocos 11 e 12.
+💬 **Veredito da segunda volta: APROVADO.**
+
+Acrescentei a seção "Segunda volta" ao fim de `/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/checagem_12.md`. Não editei o `bloco_12.json`.
+
+- **Correções obrigatórias:** as duas foram aplicadas e estão certas. Stephen diz a frase da história como pesadelo "em voz alta". Mulligan "surge no alto da escada de uma torre".
+- **Ajustes recomendados:** os três foram aplicados. A charada agora é proposta por Stephen e ninguém a acerta. Bloom e Stephen "ainda não se encontraram nesse dia". O texto d
+💬 **Veredito da segunda volta: APROVADO.** Acrescentei a seção "Segunda volta" ao final de `checagem_11.md` e não editei o `bloco_11.json`.
+
+As quatro correções da primeira volta estão no bloco, com o texto sugerido:
+1. Latino, em "vendo que não consegue conter o povo, se recusa a participar e se tranca no palácio".
+2. A mãe de Euríalo, em "A mãe de Euríalo, que tinha seguido o filho até ali, chora no acampamento".
+3. Turno, em "ferido na coxa, cai de joelhos".
+4. O sacrifício no funeral de Palante, em "captura jovens inimigos vivos para sacrificá-los no funeral de Palante", com o paralelo com A
+💬 Bloco 12 aprovado. Marco os blocos 10 e 12 como checados. O 11 continua aguardando.
+🔧 Bash {"command": "sed -i 's/\"checado\": false/\"checado\": true/' bloco_10.json bloco_12.json && grep -n '\"checado\"' bloco_10.json bloco_11.json bloco_12.json"}
+🔧 Bash {"command": "sed -i 's/\"checado\": false/\"checado\": true/' bloco_11.json && sed -i 's/Júpiter, consolando o herói/Júpiter, consolando Hércules/' bloco_11.json && cd /home/runner/work/escritorio-dar
+❌ This Bash command contains multiple operations. The following part requires approval: sed -i 's/"checado": false/"checado": true/' bloco_11.json && sed -i 's/Júpiter, consolando o herói/Júpiter, consolando Hércules/' bloco_11.json && cd /home/runner/work/escritorio-dark/escritorio-dark && python -m pipeline.longo validar canais/livros/longos/2026-11-26-odisseia-de-homero 2>&1
+🔧 Bash {"command": "sed -i -e 's/\"checado\": false/\"checado\": true/' -e 's/Júpiter, consolando o herói/Júpiter, consolando Hércules/' /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos
+❌ sed command requires approval (contains potentially dangerous operations)
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && python -m pipeline.longo validar canais/livros/longos/2026-11-26-odisseia-de-homero 2>&1 | tail -20"}
+🔧 Grep {"pattern": "\"checado\"|consolando o herói", "path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_11.json", "output_mode": "conte
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_11.json", "offset": 16}
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_11.json", "old_string": "  \"checado\": false", "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/bloco_11.json", "old_string": "consolando o herói", "ne
+🔧 Bash {"command": "python -m pipeline.longo validar canais/livros/longos/2026-11-26-odisseia-de-homero 2>&1 | tail -20; grep -c '\"checado\": true' canais/livros/longos/2026-11-26-odisseia-de-homero/blocos/
+💬 Escrevi e chequei os blocos 10, 11 e 12 do vídeo "Odisseia, de Homero". Os três estão com `"checado": true`, e `python -m pipeline.longo validar` retornou OK.
+
+- **Bloco 10 (Eneida, Dido e o mundo dos mortos):** o checador pediu correções na primeira volta. Na segunda, ficou uma contradição sobre o abraço de Anquises, e eu a troquei por "de braços estendidos". Não rodei uma terceira volta, porque o checador disse que bastava conferir essa frase.
+- **Bloco 11 (Eneida, a guerra no Lácio):** corrigi Latino, a mãe de Euríalo, Turno e o sacrifício no funeral de Palante. A segunda volta aprovou. Dep
+
+=== resultado: success | turnos 5 | 9s | erro=False
+Os blocos 10 a 12 estão com o roteirista de longos do Marca-Página, que ainda está escrevendo. Depois disso vêm a checagem de cada bloco e a validação.
+
+=== resultado: success | turnos 4 | 6s | erro=False
+Os três checadores estão trabalhando nos blocos 10, 11 e 12. Espero o retorno deles para aplicar as correções, marcar `checado` e validar.
+
+=== resultado: success | turnos 3 | 7s | erro=False
+Os blocos 11 e 12 voltaram ao roteirista com as correções. Falta o resultado da checagem do bloco 10.
+
+=== resultado: success | turnos 2 | 3s | erro=False
+Os três blocos voltaram ao roteirista com as correções. Quando ele terminar, rodo uma segunda volta rápida do checador, marco `checado` e valido.
+
+=== resultado: success | turnos 4 | 5s | erro=False
+A segunda volta do checador está rodando nos blocos 10, 11 e 12. Quando voltar aprovada, marco `checado: true` e rodo `python -m pipeline.longo validar`.
+
+=== resultado: success | turnos 3 | 3s | erro=False
+Bloco 10 corrigido. Aguardo as segundas voltas dos blocos 11 e 12.
+
+=== resultado: success | turnos 10 | 15s | erro=False
+Escrevi e chequei os blocos 10, 11 e 12 do vídeo "Odisseia, de Homero". Os três estão com `"checado": true`, e `python -m pipeline.longo validar` retornou OK.
+
+- **Bloco 10 (Eneida, Dido e o mundo dos mortos):** o checador pediu correções na primeira volta. Na segunda, ficou uma contradição sobre o abraço de Anquises, e eu a troquei por "de braços estendidos". Não rodei uma terceira volta, porque o checador disse que bastava conferir essa frase.
+- **Bloco 11 (Eneida, a guerra no Lácio):** corrigi Latino, a mãe de Euríalo, Turno e o sacrifício no funeral de Palante. A segunda volta aprovou. Depois troquei "consolando o herói" por "consolando Hércules", como o checador sugeriu.
+- **Bloco 12 (Ulisses, um dia em Dublin):** corrigi a frase do pesadelo da história, a entrada de Mulligan, a charada e o encontro de Bloom e Stephen. A segunda volta aprovou.
+
+O checador não abriu ao vivo as páginas listadas em `fontes`. Ele conferiu o texto contra o conteúdo dos livros, e as referências de versos são aproximadas. Ficaram dois pontos opcionais no bloco 12 ("Nenhuma editora quis arriscar" e "Vai andando para a cidade"), que não bloqueiam.
+
+As observações estão em `blocos/checagem_10.md`, `checagem_11.md` e `checagem_12.md`. Dos 15 blocos do plano, 12 estão prontos. Faltam o 13, o 14 e o 15.
+codigo de saida: 0
