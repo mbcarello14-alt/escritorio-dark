@@ -101,6 +101,9 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 ### 2026-11-29
 - Conferir se o longo do Brasil Holandês (agendado para 02/12) abre o título com contradição ou comparação, no molde do longo de Napoleão (274 views), em vez de formato "e se...?" puro; o Short de Nova York x Suriname pode servir de ponte.
 
+### 2026-11-30
+- Série de Shorts "a frase famosa que talvez nunca tenha sido dita" em outros episódios (o das indulgências fez 105 views e o da Primeira Cruzada 89, acima da média dos Shorts do canal), apontando para o longo do tema; checar fontes antes.
+
 ## Padrões (após 6 longos com dados, 23/11)
 
 **Funcionando**
