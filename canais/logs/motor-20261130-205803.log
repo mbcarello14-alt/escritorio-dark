@@ -1,0 +1,41 @@
+20:58:04 INFO ilustrações: higgsfield desligado (sem chave)
+20:58:04 INFO HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+20:58:04 INFO HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+20:58:05 INFO Processing audio with duration 00:37.891
+[0;93m2026-11-30 20:58:05.921825348 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+20:58:05 INFO VAD filter removed 00:00.000 of audio
+20:58:17 INFO Processing audio with duration 00:59.832
+20:58:17 INFO VAD filter removed 00:00.000 of audio
+20:58:33 WARNING áudio do bloco 2 reprovado (13 de 142 palavras ouvidas não estão no roteiro) — narrando de novo
+20:58:46 INFO Processing audio with duration 00:53.521
+20:58:46 INFO VAD filter removed 00:00.000 of audio
+20:59:01 INFO Processing audio with duration 00:53.521
+20:59:01 INFO VAD filter removed 00:00.000 of audio
+20:59:15 WARNING narração REPROVADA (tentativa 1): 14 de 142 palavras ouvidas não estão no roteiro — refazendo
+20:59:29 INFO Processing audio with duration 00:54.131
+20:59:29 INFO VAD filter removed 00:00.000 of audio
+20:59:43 INFO Processing audio with duration 00:54.131
+20:59:43 INFO VAD filter removed 00:00.000 of audio
+20:59:58 INFO narração aprovada na tentativa 2
+20:59:58 INFO Processing audio with duration 01:25.791
+20:59:58 INFO VAD filter removed 00:00.000 of audio
+21:00:22 INFO Processing audio with duration 01:28.751
+21:00:22 INFO VAD filter removed 00:00.000 of audio
+21:00:50 INFO Processing audio with duration 01:37.071
+21:00:50 INFO VAD filter removed 00:00.000 of audio
+21:01:19 INFO Processing audio with duration 01:20.081
+21:01:19 INFO VAD filter removed 00:00.000 of audio
+21:01:42 INFO Processing audio with duration 01:37.491
+21:01:42 INFO VAD filter removed 00:00.000 of audio
+21:02:11 INFO Processing audio with duration 01:22.560
+21:02:11 INFO VAD filter removed 00:00.048 of audio
+21:02:31 INFO Processing audio with duration 01:37.560
+21:02:31 INFO VAD filter removed 00:00.272 of audio
+21:02:58 INFO gerando 128 ilustrações…
+21:03:11 WARNING Flux klein falhou (3030: Your output has been flagged. Please choose another prompt / input image combination) — usando o próximo modelo
+21:04:48 WARNING Flux falhou (502): 3030: Your output has been flagged. Please choose another prompt / input image combination
+21:06:24 WARNING flux falhou: HTTPSConnectionPool(host='escritorio-dark.mbcarello14.workers.dev', port=443): Read timed out. (read timeout=120)
+21:07:08 WARNING flux falhou: HTTPSConnectionPool(host='escritorio-dark.mbcarello14.workers.dev', port=443): Read timed out. (read timeout=120)
+21:10:34 WARNING ilustrações: teto do flux atingido
+21:11:27 INFO ilustrações prontas: 48 geradas (128 pedidas)
+21:11:27 WARNING cota de imagens: 47 de 127 desenhos prontos — montagem adiada
