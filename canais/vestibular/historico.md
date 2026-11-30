@@ -9,6 +9,8 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 | 2026-11-03 | 2026-11-03 | Ecologia no ENEM (Biologia) | Direção: energia desce, veneno sobe | Cadeias, ciclos e pegadinha | ver 09-thumbnail.md | n/d | 104% (2 views, 12m04; ruído) | Quem chega fica; gargalo é entrada de público: títulos com o erro da banca |
 | 2026-11-10 | 2026-11-10 | Conta de luz no ENEM (Física) | Gancho do banho | 6 ramos (potência a conferência), questão ENEM 2021 resolvida | ver 09-thumbnail.md | n/d | 47,0% (6 views, 4m55) | Título com "o erro que a banca deixa pronto" trouxe busca e relacionados e o gancho segurou; evitar 6 ramos no mesmo molde |
 | 2026-11-12 | 2026-11-12 | Escala no mapa (Geografia) | Questão em aberto, depois história do bairro | 5 ramos, questão Unicamp 2013 | ver 09-thumbnail.md | n/d | 8,8% (6 views, 1m00) | Título com número chegou, mas o público saiu em 1 min: dar a conta/primeiro passo até 0:30, historinha depois |
+| 2026-11-17 | 2026-11-17 | Soro ou vacina (Biologia) | n/d | Mapa mental | ver 09-thumbnail.md | n/d | 0% (2 views, provável atraso) | Dados insuficientes; reler em 28 dias |
+| 2026-11-19 | 2026-11-19 | Filosofia no ENEM: Sócrates, Platão, Aristóteles | n/d | Mapa mental | ver 09-thumbnail.md | n/d | 4,1% (2 views, 31 s) | Título de lista sem pegadinha, zero busca; abrir com a questão e a regra até 0:30 |
 
 ## Ideias vindas da audiência
 

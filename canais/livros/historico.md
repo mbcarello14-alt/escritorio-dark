@@ -9,6 +9,8 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 | 2026-11-07 | 2026-11-07 | Dom Casmurro: Capitu traiu? | Gancho do julgamento | Livro como tribunal, cinco "provas" | ver 09-thumbnail.md | n/d | 51,7% (6 views, 7m02) | Pergunta + veredito segura quem chega; só 1 view veio de busca |
 | 2026-11-11 | 2026-11-11 | Rápido e Devagar (Kahneman) | Confissão do autor | Não ficção: partes do livro, virada de 2012, placar do que ficou de pé | ver 09-thumbnail.md | n/d | 58,0% (4 views, 6m17) | Retenção alta, mas sem relacionados: ligar o Short ao longo no mesmo dia |
 | 2026-11-14 | 2026-11-14 | Quarto de Despejo (Carolina Maria de Jesus) | Primeira entrada do diário | Veredito só nos blocos 7 e 8; virada no bastidor da edição | ver 09-thumbnail.md | n/d | 24,3% (5 views, 2m47) | Título "resumo e análise" pegou busca (4 de 5) mas sem ângulo; pôr o ângulo no título e o veredito cedo |
+| 2026-11-18 | 2026-11-18 | Pai Rico, Pai Pobre | n/d | Resumo e crítica | ver 09-thumbnail.md | n/d | 48,1% (4 views, 5m46) | "O que ensina e o que não prova" trouxe 100% busca e boa retenção; faltou Short irmão ligando ao longo |
+| 2026-11-21 | 2026-11-21 | Vidas Secas (morte da Baleia) | Cena da Baleia | Análise emocional | ver 09-thumbnail.md | n/d | 2,1% (9 views, 14 s) | Título emocional pegou busca (8 de 9) mas o público saiu em 14 s: casar a abertura com a promessa e dizer "resumo" cedo |
 
 ## Ideias vindas da audiência
 
