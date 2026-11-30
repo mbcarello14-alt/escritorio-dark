@@ -1,46 +1,32 @@
-# Storyboard: O Pequeno Príncipe (Marca-Página, 2026-12-02)
+# Storyboard — O Pequeno Príncipe (Marca-Página, 2026-12-02)
 
-Sem desenhos originais do livro nem capas. Todas as ilustrações de IA têm `movimento` e um elemento vivo (partículas, neblina ou luzes).
+Regras seguidas: ilustrações próprias, sem desenhos nem capas do livro; sem cenas de filmes. Toda ilustração tem movimento e elemento vivo. Detalhe completo em `blocos.json`.
 
-## 1. O presente embrulhado (11 cenas, gancho em cortes de 2 a 5 s)
-1. cena_animada: criança ganha o livro na sala de Natal
-2. ilustracao: dedicatória a um adulto
-3. cena_animada: homem com fome e frio em Paris
-4. mapa_animado: França ocupada
-5. ilustracao: aviador diante de um ponto de interrogação
-6. cena_animada: aviador no deserto, miragem
-7. mapa_animado: Mediterrâneo, 1944 (título inferior Saint-Exupéry)
-8. citacao: a frase da raposa
-9. ilustracao: tradutor com a palavra
-10. ilustracao: desembrulhando o presente
-11. ilustracao: chamada de engajamento (laço dourado)
+## 1. O presente embrulhado (13 cenas, abertura de trailer)
+Abre com cena_animada (presente na sala), depois cortes de 1,5 a 3 s: dedicatória, Léon Werth (titulo_inferior na 3ª cena), aviador, deserto animado, calendário, mapa animado do Mediterrâneo (sumiço), cartão, frase "eternamente responsável", tradutor, desembrulhar, chamada de inscrição/like.
 
-## 2. Aviso e ficha num bilhete (7)
-Caneca e camiseta, botão de pausa, cartão da ficha, mapa Nova York 1943, linha do tempo (Brasil anos 1950), cena_animada de Dom Marcos Barbosa, leitura de tarde.
+## 2. Aviso e ficha num bilhete (13)
+Spoiler (fita de alerta, caneca/camiseta, relógio, pausa), mapa França/Lyon, mapa Nova York 1943, duas edições, mapa Brasil anos 1950, cena animada do tradutor Dom Marcos Barbosa, contador 96 páginas, leitura de tarde, cartão de Natal escurecendo.
 
-## 3. Um livro nascido no exílio (12)
-Cena do aeródromo, mapa da Líbia, dois aviadores no deserto, aviador sozinho, mapa atlântico (exílio), Elizabeth Reynal, dedicatória, Léon Werth, Werth com fome e frio, o menino que ele foi, linha do tempo (França 1945-46), críticos.
+## 3. Um livro nascido no exílio (17)
+Foto de Saint-Exupéry, mapa Líbia 1935, cena animada de alucinação, avião quebrado, linha do tempo (1935, 1942, 1943), Nova York, Elizabeth Reynal (cena animada), Léon Werth (foto de arquivo), dedicatória em cena animada e ilustrações, livro barrado na guerra, arquivo com historiadores divergindo, crítico.
 
-## 4. Livro de criança? E os adultos de papelão (12)
-Crítico e criança, comparação de vendas, contador de 328 mil avaliações, aviador e menino, asteroide, viagem pelos asteroides, seis adultos, empresário, adultos de papelão, palco de teatro, homem deixando brinquedos, rosa e raposa.
+## 4. Livro de criança? E os adultos de papelão (18)
+Crítico (cena animada), vendas tímidas x cinco meses, placar virou, contador 328 mil avaliações, resumo em ilustrações (aviador, menino, asteroide, adultos em cena animada), empresário (cena animada), adultos de papelão, crítica, rosa e raposa.
 
-## 5. A rosa, a raposa e o verbo do tradutor (12)
-Rosa vaidosa, jardim de rosas, raposa e menino, essencial invisível, citação, pegadinha, raposa arisca, Ferreira Gullar, comparação cativar x domesticar, calendário (para sempre), chamada de engajamento (raposa), cartões de frases.
+## 5. A rosa, a raposa e o verbo do tradutor (22)
+Rosa vaidosa, jardim de rosas iguais, raposa e tempo, citação da frase, pegadinha do verbo (cativar x domesticar), foto de Ferreira Gullar, tradutores em cena animada, pour toujours, chamadas de comentário e like.
 
-## 6. Frases que não são do livro (10)
-Fábrica de frases, casal olhando o horizonte, cartão Terra dos Homens, navio, linha do tempo (Cidadela), escultor, engenheiro com projeto de avião, caixa de correio, balança, deserto escuro.
+## 6. Frases que não são do livro (17)
+Fábrica de frases, três exemplos conferidos, linha do tempo 1939 / 1943 / 1944 / 1948 (foco subindo), escultor, projeto de avião, gaveta minimalista, o livro termina num lugar escuro.
 
-## 7. O final que não cabe no cartão (11)
-Cartão de spoiler, serpente, aviador assiste, pegadas na areia, presente com cobra, Silvia Hamilton, museu Morgan, mapa 31/07/1944, pescador e pulseira (1998), deserto e mar, rosa sob cúpula rachada.
+## 7. O final que não cabe no cartão (22)
+Aviso de spoiler, príncipe e serpente, cena animada da queda, bolo com cobra, vida do autor: Silvia Hamilton (cena animada), foto da Morgan Library, voo de 31/07/1944 (mapa animado), pulseira na rede de pescador, despedida, rosa com problema.
 
-## 8. A rosa sem voz (8)
-Rosa sem fala, moeda de um lado só, Consuelo, jardim de rosas e casal, linha do tempo (Mémoires de la rose), lupa na rosa, livro dando lição na colher, cartão na estante.
+## 8. A rosa sem voz (17)
+Rosa muda, gangorra, foto de Consuelo, jardim e casamento (cenas animadas), linha do tempo 1979 / 2000, painel de teorias, sentimentalismo, lição pronta virando cartão.
 
-## 9. Por que a gente dá, e o veredito (9)
-Estante de edições, lista de edições, livrinho e cartão gigante, temas do livro, planeta quintal, leitora satisfeita, pai e criança assustada, chamada final, próximo livro (A Revolução dos Bichos).
+## 9. Por que a gente dá, e o veredito (15)
+Fila de presentes, comparação Zahar x Companhia das Letrinhas, ilustrações do veredito, chamada final de inscrição, like e comentário, gancho para A Revolução dos Bichos.
 
-## Pontos de atenção
-- Mapas com `camera_para` em bbox e `cena_animada` com figurinos fora do exemplo (`cientista`, `monge`) precisam passar no `pipeline.validar`.
-- Cartões, comparações, listas e citações somam cerca de 10 cenas de aproximadamente 100.
-- Nenhum `sintetico_realista` necessário (tudo em estilo cartum). A cena do pescador e a de Saint-Exupéry são genéricas, sem rosto real.
-- Fatos do bloco 7 (rota do voo em 1944) não foram traçados no mapa; só o destaque da data.
+Imagens de arquivo (domínio público/livre): Saint-Exupéry, Léon Werth, Ferreira Gullar, Consuelo, Morgan Library. Contadores: 96 páginas, 328 mil avaliações. Mapas animados: Mediterrâneo, França/Lyon, Nova York, Brasil, Líbia.
