@@ -82,6 +82,10 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 ### 2026-11-29
 - Short de pegadinha com o erro no título sobre a redação do Enem (regras que zeram o texto), no molde da caixinha da Fuvest (269 views em 54 h), apontando para o longo da redação; confirmar as regras da banca antes.
 
+### 2026-12-01
+- Shorts de pegadinha com número ou erro no título em Física e Química (notação científica, unidades), no molde da regra de três (845 views) e da conta da Unicamp (251), apontando para o longo da matéria.
+- Short sobre o erro de redação que zera a nota no Enem, no molde da caixinha da Fuvest (272 views), apontando para o longo da redação; confirmar as regras da banca antes.
+
 ## Padrões (após 5 longos com dados, 23/11)
 
 **Funcionando**

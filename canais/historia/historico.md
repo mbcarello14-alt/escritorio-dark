@@ -106,6 +106,10 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 ### 2026-11-30
 - Série de Shorts "a frase famosa que talvez nunca tenha sido dita" em outros episódios (o das indulgências fez 105 views e o da Primeira Cruzada 89, acima da média dos Shorts do canal), apontando para o longo do tema; checar fontes antes.
 
+### 2026-12-01
+- Série de Shorts e longo sobre outro episódio famoso que a história atribui a um fator só (clima, azar, traição), no molde de Napoleão na Rússia (274 views), com a contradição no título; checar fontes antes.
+- Short de comparação com o presente (cheque, cartão, seguro) sobre outro instrumento financeiro antigo, no molde do Pix medieval dos Templários (1.260 views), apontando para o longo; checar fontes antes.
+
 ## Padrões (após 6 longos com dados, 23/11)
 
 **Funcionando**

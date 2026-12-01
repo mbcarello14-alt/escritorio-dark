@@ -70,6 +70,9 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 ### 2026-11-29
 - Publicar, no mesmo dia de cada longo novo, um Short irmão sobre o clássico mais famoso do tema: os longos com relacionados (Frankenstein, Revolução dos Bichos) foram os que mais tiveram views.
 
+### 2026-12-01
+- Short "o que todo mundo acha que sabe" sobre outro clássico muito conhecido (nome, autoria ou final confundidos), no molde do Frankenstein (463 views), publicado no mesmo dia do longo do livro; checar o texto antes.
+
 ## Padrões (após 5 longos com dados, 23/11)
 
 **Funcionando**
