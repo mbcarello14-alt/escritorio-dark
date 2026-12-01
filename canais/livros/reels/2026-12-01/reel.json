@@ -1,0 +1,57 @@
+{
+  "canal": "livros",
+  "formato": "explicacao",
+  "titulo": "Quarto de Despejo vendeu 10 mil em poucos dias",
+  "descricao": "Quarto de Despejo, de Carolina Maria de Jesus (1960): o diário escrito na favela do Canindé esgotou dez mil exemplares em poucos dias e foi traduzido para treze idiomas.",
+  "hashtags": ["#quartodedespejo", "#livros", "#carolinamariadejesus"],
+  "legenda_reels": "Quarto de Despejo, de Carolina Maria de Jesus: o diário de uma moradora do Canindé vendeu 10 mil exemplares em poucos dias, em 1960. Comenta CAROLINA #quartodedespejo #livros #booktok",
+  "isca": "Comenta CAROLINA",
+  "cenario": {"ceu": "#f2c9a0", "chao": "#a89a7a", "cidade": false, "arvores": 0, "nuvens": true, "sol": true},
+  "camera": {"pos": [0, 5, 15], "olha": [0, 3.2, 0]},
+  "objetos": [
+    {"id": "barraco", "tipo": "casa", "cor": "#b58b5a", "telhado": "#6b5a4a", "pos": [-1.8, 0, -1.5], "escala": 1.2, "oculto": true},
+    {"id": "carolina", "tipo": "boneco", "cor": "#c4553b", "pele": "#8a5a3c", "cabelo": "#1c1008", "calca": "#3a3a4a", "pos": [1.2, 0, 0.5], "oculto": true},
+    {"id": "livro", "tipo": "livro", "cor": "#8a3b2a", "titulo": "Quarto de Despejo", "pos": [0, 0.2, 3.0], "escala": 1.4, "oculto": true},
+    {"id": "vendas", "tipo": "numero", "valor": 0, "sufixo": " EXEMPLARES", "casas": 0, "cor": "#ffffff", "fundo": "#8a3b2a", "tam": 1.1, "pos": [0, 0.7], "oculto": true},
+    {"id": "info", "tipo": "texto", "texto": "QUARTO DE DESPEJO\nCarolina Maria de Jesus, 1960", "cor": "#ffffff", "fundo": "#8a3b2a", "tam": 0.95, "pos": [0, 0.7], "oculto": true}
+  ],
+  "falas": [
+    {"texto": "Um diário escrito num barraco vendeu dez mil exemplares em poucos dias.",
+     "acoes": [
+       {"t": 0.0, "alvo": "vendas", "acao": "aparecer", "som": "pop"},
+       {"t": 0.3, "alvo": "barraco", "acao": "aparecer", "som": "pop"},
+       {"t": 0.5, "alvo": "vendas", "acao": "contar", "para": 10000, "dur": 3.0},
+       {"t": 3.6, "acao": "tremer", "forca": 0.4, "som": "boom"}
+     ]},
+    {"texto": "É Quarto de Despejo, de Carolina Maria de Jesus, de mil novecentos e sessenta.",
+     "acoes": [
+       {"t": 0.0, "alvo": "vendas", "acao": "sumir"},
+       {"t": 0.2, "alvo": "livro", "acao": "aparecer", "som": "ding"},
+       {"t": 0.6, "alvo": "info", "acao": "aparecer", "som": "pop"},
+       {"t": 1.2, "alvo": "livro", "acao": "pular", "altura": 0.6}
+     ]},
+    {"texto": "Ela guardava uns vinte cadernos na favela do Canindé, em São Paulo.",
+     "acoes": [
+       {"t": 0.0, "alvo": "info", "acao": "sumir"},
+       {"t": 0.0, "acao": "camera", "pos": [0.5, 3.5, 10], "olha": [0.8, 2, 0]},
+       {"t": 0.3, "alvo": "carolina", "acao": "aparecer", "som": "pop"},
+       {"t": 1.0, "alvo": "carolina", "acao": "acenar"},
+       {"t": 2.2, "alvo": "info", "acao": "texto", "texto": "20 CADERNOS"},
+       {"t": 2.2, "alvo": "info", "acao": "aparecer", "som": "ding"}
+     ]},
+    {"texto": "Um repórter, Audálio Dantas, leu, organizou tudo, e o livro foi traduzido para treze idiomas.",
+     "acoes": [
+       {"t": 0.0, "acao": "camera", "pos": [0, 5, 15], "olha": [0, 3.2, 0]},
+       {"t": 0.4, "alvo": "info", "acao": "texto", "texto": "AUDÁLIO DANTAS"},
+       {"t": 2.8, "alvo": "info", "acao": "texto", "texto": "13 IDIOMAS", "som": "ding"},
+       {"t": 3.0, "alvo": "livro", "acao": "girar", "voltas": 1},
+       {"t": 3.2, "alvo": "carolina", "acao": "pular", "altura": 0.6}
+     ]},
+    {"texto": "Qual livro de gente de verdade merece o próximo vídeo? Comenta CAROLINA.",
+     "acoes": [
+       {"t": 0.0, "alvo": "info", "acao": "texto", "texto": "COMENTA CAROLINA"},
+       {"t": 0.2, "alvo": "livro", "acao": "escalar", "para": 1.3, "som": "pop"},
+       {"t": 1.5, "alvo": "carolina", "acao": "acenar"}
+     ]}
+  ]
+}

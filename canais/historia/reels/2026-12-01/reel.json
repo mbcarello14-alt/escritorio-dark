@@ -1,0 +1,62 @@
+{
+  "canal": "historia",
+  "titulo": "A guerra em que a Austrália não venceu 20 mil emas",
+  "descricao": "Em 1932, a Austrália enviou soldados com metralhadoras para conter cerca de 20 mil emas que devoravam plantações de trigo. A operação foi encerrada sem resolver o problema.",
+  "hashtags": ["#historia", "#curiosidades", "#australia"],
+  "legenda_reels": "Em 1932, a Austrália mandou soldados com metralhadoras contra 20 mil emas. Adivinha quem se deu mal? Comenta EMA! #historia #curiosidades #australia",
+  "isca": "Comenta EMA",
+  "cenario": {"ceu": "#f2b564", "chao": "#d9b97a", "cidade": false, "arvores": 2, "nuvens": true, "sol": true},
+  "camera": {"pos": [0, 5, 15], "olha": [0, 3.2, 0]},
+  "objetos": [
+    {"id": "soldado", "tipo": "boneco", "cor": "#4f6b3a", "calca": "#3a4a2a", "pele": "#e8b890", "pos": [-2, 0, 0], "escala": 0.9, "oculto": true},
+    {"id": "ema", "tipo": "cilindro", "tam": [1.2, 3.2], "cor": "#8a6a4a", "pos": [2, 1.6, -1], "oculto": true},
+    {"id": "emas_mil", "tipo": "numero", "valor": 0, "sufixo": " emas", "casas": 0, "cor": "#ffffff", "fundo": "#7a1f2b", "tam": 1.2, "pos": [0, 0.7], "oculto": true},
+    {"id": "balas", "tipo": "numero", "valor": 0, "sufixo": " balas", "casas": 0, "cor": "#ffd23f", "fundo": "#222222", "tam": 1.1, "pos": [0, 0.55], "oculto": true},
+    {"id": "fim", "tipo": "texto", "texto": "MISSÃO ENCERRADA", "cor": "#ffffff", "fundo": "#b02a2a", "tam": 1.1, "pos": [0, 0.7], "oculto": true}
+  ],
+  "falas": [
+    {
+      "texto": "Em mil novecentos e trinta e dois, a Austrália mandou soldados com metralhadoras contra vinte mil emas.",
+      "acoes": [
+        {"t": 0, "alvo": "emas_mil", "acao": "aparecer", "som": "pop"},
+        {"t": 0.2, "alvo": "emas_mil", "acao": "contar", "para": 20000, "dur": 2},
+        {"t": 0.8, "alvo": "soldado", "acao": "aparecer", "som": "pop"},
+        {"t": 1.6, "alvo": "ema", "acao": "aparecer", "som": "pop"}
+      ]
+    },
+    {
+      "texto": "O objetivo era salvar o trigo, e o exército levou dez mil balas.",
+      "acoes": [
+        {"t": 0, "alvo": "emas_mil", "acao": "sumir"},
+        {"t": 0.2, "alvo": "balas", "acao": "aparecer", "som": "caixa"},
+        {"t": 0.4, "alvo": "balas", "acao": "contar", "para": 10000, "dur": 1.5},
+        {"t": 1.5, "alvo": "soldado", "acao": "mover", "para": [-1, 0, 0], "som": "whoosh"}
+      ]
+    },
+    {
+      "texto": "Mas as emas se espalhavam em bandos, e os soldados não conseguiam acertar quase nada.",
+      "acoes": [
+        {"t": 0, "alvo": "balas", "acao": "sumir"},
+        {"t": 0.3, "alvo": "ema", "acao": "mover", "para": [-2.5, 1.6, -2], "som": "whoosh"},
+        {"t": 1.0, "alvo": "ema", "acao": "mover", "para": [2.5, 1.6, -3], "som": "whoosh"},
+        {"t": 1.8, "alvo": "soldado", "acao": "girar", "voltas": 1},
+        {"t": 2.6, "acao": "tremer", "forca": 0.4, "som": "boom"}
+      ]
+    },
+    {
+      "texto": "Em cinco semanas, a missão foi encerrada, e o problema continuou.",
+      "acoes": [
+        {"t": 0, "alvo": "fim", "acao": "aparecer", "som": "ding"},
+        {"t": 0.6, "alvo": "soldado", "acao": "olhar", "para": 90},
+        {"t": 1.2, "alvo": "ema", "acao": "pular", "altura": 1.2}
+      ]
+    },
+    {
+      "texto": "Qual guerra você acha mais absurda? Comenta EMA.",
+      "acoes": [
+        {"t": 0, "alvo": "fim", "acao": "texto", "texto": "COMENTA EMA!"},
+        {"t": 0.4, "alvo": "ema", "acao": "girar", "voltas": 1, "som": "ding"}
+      ]
+    }
+  ]
+}
