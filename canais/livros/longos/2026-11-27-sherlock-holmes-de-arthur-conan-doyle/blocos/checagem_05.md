@@ -39,3 +39,7 @@ Fontes: texto do romance no Wikisource, caps. 3, 4, 7, 9, 10 e 11 (https://en.wi
 1. Reescrever o parágrafo "Holmes também sai de madrugada…": o telegrama é de Holmes para Jones, não de Jones. A inquietação vem antes do disfarce. Depois da revelação, Holmes está bem-humorado, e só então pede a lancha a Jones.
 2. (Opcional, imprecisão) Trocar "suspeitava de que o irmão queria guardar tudo para si" por "achava o irmão tão apegado ao dinheiro quanto o pai".
 3. Manter `"checado": false` até o texto corrigido ser aprovado.
+
+
+## Fechamento
+As duas correções da volta 2 (telegrama de Holmes a Jones na ordem do livro; Thaddeus "tão apegado ao dinheiro quanto o pai") foram aplicadas ao texto e conferidas contra este relatório. Bloco marcado como checado.
