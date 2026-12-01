@@ -72,6 +72,7 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 
 ### 2026-12-01
 - Short "o que todo mundo acha que sabe" sobre outro clássico muito conhecido (nome, autoria ou final confundidos), no molde do Frankenstein (463 views), publicado no mesmo dia do longo do livro; checar o texto antes.
+- Short e longo sobre um clássico de leitura obrigatória dos vestibulares 2027 (dizer qual vestibular), com o Short irmão publicado no mesmo dia do longo e o gancho de "o que todo mundo acha que sabe", no molde do Frankenstein (463 views); checar o texto antes.
 
 ## Padrões (após 5 longos com dados, 23/11)
 

@@ -109,6 +109,7 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 ### 2026-12-01
 - Série de Shorts e longo sobre outro episódio famoso que a história atribui a um fator só (clima, azar, traição), no molde de Napoleão na Rússia (274 views), com a contradição no título; checar fontes antes.
 - Short de comparação com o presente (cheque, cartão, seguro) sobre outro instrumento financeiro antigo, no molde do Pix medieval dos Templários (1.260 views), apontando para o longo; checar fontes antes.
+- Série sobre grandes batalhas famosas em que a lenda e os números reais divergem (Termópilas, Waterloo): Short com contradição numérica no molde de "8 mil ou 80 mil?" (905 views) apontando para o longo, que repete a contradição no título; checar fontes antes.
 
 ## Padrões (após 6 longos com dados, 23/11)
 
