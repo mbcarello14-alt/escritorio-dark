@@ -111,6 +111,9 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 - Short de comparação com o presente (cheque, cartão, seguro) sobre outro instrumento financeiro antigo, no molde do Pix medieval dos Templários (1.260 views), apontando para o longo; checar fontes antes.
 - Série sobre grandes batalhas famosas em que a lenda e os números reais divergem (Termópilas, Waterloo): Short com contradição numérica no molde de "8 mil ou 80 mil?" (905 views) apontando para o longo, que repete a contradição no título; checar fontes antes.
 
+### 2026-12-02
+- Os Shorts de Napoleão (16 a 35 views) não levaram público ao longo (274 views): testar Short com frase falada de abertura em forma de contradição numérica e fechamento que cite o título exato do longo, como no molde de "8 mil ou 80 mil?" (905 views); checar fontes antes.
+
 ## Padrões (após 6 longos com dados, 23/11)
 
 **Funcionando**
