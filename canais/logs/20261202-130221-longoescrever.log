@@ -1,0 +1,233 @@
+comando: /longo-escrever canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle 3
+🔧 Bash {"command": "cd canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle && cat estado.json && head -c 3000 plano.json && ls blocos 2>/dev/null && grep -l '\"checado\": *true' blocos/*.js
+💬 Blocos 13–15 faltam. Vou ver o plano desses capítulos e o formato de um bloco existente.
+🔧 Bash {"command": "python3 -c \"\nimport json;p=json.load(open('plano.json'))\nfor c in p['capitulos'][12:]:print(json.dumps(c,ensure_ascii=False,indent=1))\nprint([k for k in p if k!='capitulos'])\"; pytho
+🔧 Agent {"subagent_type": "roteirista-longo-livros", "description": "Escrever blocos 13-15", "prompt": "Etapa 2 (escrever blocos). Pasta: /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos
+💬 O roteirista está escrevendo os blocos 13 a 15. Aguardo a conclusão para chamar o checador.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/estado.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/plano.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_12.json"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles", "prompt": "Give a detailed summary of: publication history (Strand dates, book date, Newnes), Fletcher Robinson role and Dartmoor
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Arthur_Conan_Doyle", "prompt": "Details on: knighthood in 1902 (date, reason, Boer War pamphlet), death date and age, Hound of the Baskervilles mention, number o
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_13.json", "content": "{\n  \"n\": 13,\n  \"capitulo\
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_13.json", "old_string": "E ago
+❌ <tool_use_error>No changes to make: old_string and new_string are exactly the same.</tool_use_error>
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_13.json", "offset": 3, "limit": 3, "allow_large": tr
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_13.json", "old_string": "E ago
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_13.json", "old_string": "Para 
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_14.json", "content": "{\n  \"n\": 14,\n  \"capitulo\
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_14.json", "old_string": "Isso 
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_15.json", "content": "{\n  \"n\": 15,\n  \"capitulo\
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_15.json", "old_string": "filho
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_15.json", "old_string": " Os i
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_15.json", "old_string": "numa 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_15.json", "old_string": "a sti
+💬 Escrevi os blocos 13, 14 e 15, todos com `"checado": false`, prontos para o `checador`. Não rodei validação de JSON nem contei as palavras. Os textos devem ficar entre 75% e 130% das 1250 palavras, mas isso é estimativa minha.
+
+- **Bloco 13, "a lenda da charneca":** cobre a publicação do livro, Fletcher Robinson e Dartmoor, o título de cavaleiro de Doyle, a lenda de Hugo Baskerville, a morte de Sir Charles e Sir Henry em Londres. Inclui o aviso de que o final será contado.
+- **Bloco 14, "Watson sozinho na charneca":** repete o aviso de spoiler e revela o culpado neste trecho. Traz os Barrymore
+💬 Agora o checador, nos três blocos em paralelo.
+🔧 Agent {"subagent_type": "checador", "description": "Checar bloco 13", "prompt": "Confira os fatos do `texto` de /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-hol
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_13.json"}
+🔧 Agent {"subagent_type": "checador", "description": "Checar bloco 14", "prompt": "Confira os fatos do `texto` de /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-hol
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_14.json"}
+🔧 Agent {"subagent_type": "checador", "description": "Checar bloco 15", "prompt": "Confira os fatos do `texto` de /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-hol
+💬 Os três checadores estão rodando. Aguardo os resultados.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_15.json"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles", "prompt": "Extract: serialization dates in Strand; book publication date and publishers (Newnes, McClure Phillips); Fletcher Robi
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Arthur_Conan_Doyle", "prompt": "Extract: Boer War volunteer doctor; knighthood date (24 October 1902, Buckingham Palace, Edward VII); Doyle's belief about reason
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles", "prompt": "Plot ending details: Sir Henry dinner at Stapletons and walk home on foot at night, fog, who waits (Lestrade? Inspecto
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Adventure_of_the_Empty_House", "prompt": "Publication date (1903), how Holmes explained faking his death, pressure from readers, role of Hound's success in r
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Arthur_Conan_Doyle", "prompt": "Death date and age; number of Holmes stories (56 short stories, 4 novels); last story year 1927; Hound and Holmes's return."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles", "prompt": "Plot section in detail: sobbing at night, Barrymore candle, Selden's clothes and boot and death, Beryl's warning (mist
+🔧 WebFetch {"url": "https://www.gutenberg.org/cache/epub/2852/pg2852.txt", "prompt": "Chapter 6 (Baskerville Hall): on which night does Watson hear sobbing? Chapter 7: what does Stapleton say about a pony in the
+🔧 WebFetch {"url": "https://www.gutenberg.org/files/2852/2852-h/2852-h.htm", "prompt": "Chapters XII-XIV. Who fired at the hound (Holmes, Watson, Lestrade?). Did Sir Henry know the plan? Did Sir Henry walk home 
+🔧 WebFetch {"url": "https://en.wikisource.org/wiki/The_Hound_of_the_Baskervilles/Chapter_14", "prompt": "Who fired at the hound (Holmes, Watson, Lestrade?). Where were they hiding, fog, did Sir Henry walk alone,
+🔧 WebSearch {"query": "Hound of the Baskervilles chapter 14 \"Lestrade\" \"Holmes fired\" hound \"five chambers\" Watson fired fog Merripit House", "mode": "standard"}
+🔧 WebFetch {"url": "https://www.gutenberg.org/files/2852/2852-h/2852-h.htm", "prompt": "Chapter 6 (Baskerville Hall): on which night does Watson hear sobbing? Chapter 7: what does Stapleton say about a pony in t
+🔧 WebSearch {"query": "Hound of the Baskervilles chapter 7 Stapleton pony Grimpen Mire \"Beryl\" \"Go back\" mistook Watson for Sir Henry; sobbing woman first night Baskerville Hall", "mode": "standard"}
+🔧 WebFetch {"url": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-hound-of-the-baskervilles/text/chapter-14", "prompt": "Quote exactly: who fires at the hound (Lestrade?), Lestrade's reaction, Sir Hen
+🔧 WebFetch {"url": "https://www.gutenberg.org/cache/epub/2852/pg2852.txt", "prompt": "Find in chapters 1-6: (1) who left the walking stick and its owner; (2) the exact order/instructions Holmes gives Watson abou
+🔧 WebFetch {"url": "https://en.wikisource.org/wiki/The_Hound_of_the_Baskervilles/Chapter_6", "prompt": "What exactly does Holmes instruct Watson regarding Sir Henry going out alone, after dark, on the moor, and 
+🔧 WebFetch {"url": "https://en.wikisource.org/wiki/The_Hound_of_the_Baskervilles/Chapter_4", "prompt": "Footprints location relative to Sir Charles's body (distance). Also the anonymous letter: which newspaper w
+🔧 WebFetch {"url": "https://www.gutenberg.org/files/2852/2852-h/2852-h.htm", "prompt": "In chapters 1-6: Holmes's instruction to Watson about Sir Henry alone / after dark; anonymous letter (newspaper, handwritte
+🔧 WebSearch {"query": "Hound of the Baskervilles chapter 6 Holmes Watson \"never leave him alone\" \"after dark\" moor Sir Henry text", "mode": "standard"}
+🔧 WebFetch {"url": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-hound-of-the-baskervilles/text/chapter-4", "prompt": "Footprints distance from body; Sir Charles; Mortimer arrival; boot, letter, news
+🔧 WebFetch {"url": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-hound-of-the-baskervilles/text/chapter-5", "prompt": "Holmes instructions to Watson about Sir Henry alone, after dark, on moor, and re
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_14.md", "content": "# Checagem do bloco 14 (Watso
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_15.md", "content": "# Checagem do bloco 15 — vere
+💬 **DEVOLVIDO**
+
+As observações estão em `/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_14.md`. Não editei o bloco. O Gutenberg retornou 503, então parte da checagem vem de resumos do romance (SparkNotes, LitCharts, Shmoop) e da Wikipédia, não do texto integral.
+
+**Os dois detalhes que você apontou**
+- **Soluço na primeira noite:** confere com o cap. 6. Watson ouve a mulher soluçar e pergunta de manhã, e Sir Henry também ouviu. A Wikipédia não traz isso, então a fonte listada não cobre o trecho.
+- **Pônei n
+💬 **DEVOLVIDO**
+
+Salvei as observações em `/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_15.md`. Não editei o bloco.
+
+Conferi o texto contra as três páginas da Wikipédia e contra o capítulo 14 do romance (Standard Ebooks). Não li o trecho final da página do Hound nem da de Doyle, porque o fetch só cobriu os primeiros 100.000 caracteres.
+
+**Sobre os pontos que você pediu:**
+- **Jantar e regresso a pé:** confere. Sir Henry janta em Merripit House e volta sozinho. O "sem saber de tudo" não tem fonte.
+- **Névoa
+💬 Bloco 14 devolvido. Envio as correções ao roteirista enquanto os outros checadores terminam.
+🔧 SendMessage {"to": "a12c185952b42f9be", "summary": "Correções do checador no bloco 14", "message": "Checador devolveu o bloco 14 (detalhes em blocos/checagem_14.md). Corrija blocos/bloco_14.json: 1) roupas: Sir H
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_14.md"}
+🔧 SendMessage {"to": "a12c185952b42f9be", "summary": "Correções do checador no bloco 15", "message": "Checador devolveu o bloco 15 (blocos/checagem_15.md). Corrija bloco_15.json: 1) \"Holmes e Watson atiram; Lestra
+💬 Aguardo o checador do bloco 13 e o roteirista terminarem as correções.
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_14.json", "old_string": "Segun
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_14.json", "old_string": "Segun
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_14.json", "old_string": "Em ce
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_14.json", "old_string": "Com e
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_14.json", "old_string": "Segun
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_14.json", "old_string": "Na pr
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_14.json", "old_string": "    \
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_13.md", "content": "# Checagem do bloco 13 (O Cão
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_15.json", "old_string": "Holme
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_15.json", "old_string": "O jov
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_15.json", "old_string": "esper
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_15.json", "old_string": "Holme
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_15.json", "old_string": "numa 
+💬 **DEVOLVIDO**
+
+As observações estão em `/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_13.md`. Não editei o bloco. O Gutenberg estava fora do ar (503). Usei os capítulos 4 e 5 do romance no Standard Ebooks e a Wikipédia (os dois artigos).
+
+**Detalhes de enredo que o roteirista não confirmou**
+- **Bengala:** confere. É do dr. Mortimer.
+- **Carta recortada:** confere. As palavras vêm do editorial do The Times, e só "moor" foi escrita à mão.
+- **Homem de barba:** confere. Ele vai num cabriolé (hansom) que seg
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_15.json", "old_string": "Segun
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_15.json", "old_string": "A Wik
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_15.json", "old_string": "da po
+🔧 SendMessage {"to": "a12c185952b42f9be", "summary": "Correções do checador no bloco 13", "message": "Checador devolveu o bloco 13 (blocos/checagem_13.md). Corrija bloco_13.json: 1) remova \"Cada capítulo terminava
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_15.json", "old_string": "como 
+💬 Aguardo o roteirista aplicar as correções dos três blocos.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_13.json", "offset": 4, "limit": 1}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_13.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_13.json", "offset": 5, "limit": 3}
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_13.json", "old_string": "herde
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_13.json", "old_string": " Cada
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_13.json", "old_string": "E é p
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_13.json", "old_string": "Mais 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_13.json", "old_string": "Os co
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_13.json", "old_string": "Perto
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_13.json", "old_string": "Logo,
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_13.json", "old_string": "Holme
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_13.json", "old_string": "sem n
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_13.json", "old_string": "A car
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_13.json", "old_string": "A his
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_13.json", "old_string": "deixe
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_13.json", "old_string": "a hor
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_14.json", "old_string": "Volta
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_15.json", "old_string": "a est
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_13.json", "offset": 4, "limit": 3}
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_13.json", "old_string": "Por i
+💬 Apliquei as correções dos três blocos, mas não consegui validar o JSON com Python: não tenho acesso a shell nesta sessão. Os três continuam com `"checado": false`.
+
+**Bloco 14**
+- Roupas: Sir Henry deu as roupas ao mordomo Barrymore, que as passou ao cunhado Selden.
+- Frase do cão e a "bota roubada": usei o texto exato que o checador pediu.
+- Beryl toma Watson por Sir Henry e pede que ele volte a Londres, depois parece se arrepender.
+- Uivo: só Watson ouve, e Stapleton dá uma explicação natural.
+- "Com essa pista e outras, Holmes chega à conclusão central."
+- Tirei o "Segundo a Wikipédia" de S
+💬 Valido o JSON primeiro, depois a segunda rodada do checador (volta 2 de 2).
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && for n in 13 14 15; do python3 -c \"import json;b=json.load(open('canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-do
+❌ A variable in this command can't be checked before it runs
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && python3 -c \"\nimport json\nd='canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/'\nfor n in (13,14,15):
+💬 JSON válido, tamanhos ok. Segunda checagem dos três.
+🔧 Agent {"subagent_type": "checador", "description": "Rechecar bloco 13", "prompt": "Segunda checagem (última volta). Reconfira /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-2
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_13.json"}
+🔧 Agent {"subagent_type": "checador", "description": "Rechecar bloco 14", "prompt": "Segunda checagem (última volta). Reconfira /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-2
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_13.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_14.json"}
+🔧 Agent {"subagent_type": "checador", "description": "Rechecar bloco 15", "prompt": "Segunda checagem (última volta). Reconfira /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-2
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_14.md"}
+💬 Aguardo as rechecagens dos blocos 13, 14 e 15.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_15.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_15.md"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles", "prompt": "Quote exactly what is said about Bertram Fletcher Robinson: his contribution, payment/third of royalties/£500, and any
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle"}
+❌ EISDIR: illegal operation on a directory, read '/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle'
+🔧 WebSearch {"query": "Hound of the Baskervilles hound painted phosphorus \"blue\" flame muzzle chapter 14 text", "mode": "standard"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles", "offset": 100000, "prompt": "Does this text say anything about the extent of Bertram Fletcher Robinson's contribution being dispu
+🔧 WebSearch {"query": "Bertram Fletcher Robinson Hound of the Baskervilles extent of contribution disputed", "mode": "standard"}
+🔧 WebFetch {"url": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-hound-of-the-baskervilles", "prompt": "Does this page exist? Give title, author and whether it is the Hound of the Baskervilles ebook 
+🔧 WebFetch {"url": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-hound-of-the-baskervilles/text/chapter-7", "prompt": "Who says the pony wandered into the Grimpen Mire and never came out? Quote the p
+🔧 WebFetch {"url": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-hound-of-the-baskervilles/text/chapter-14", "prompt": "Does the text describe the hound's fire/glow as blue? Quote the sentence descri
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/plano.md"}
+❌ File does not exist. Note: your current working directory is /home/runner/work/escritorio-dark/escritorio-dark. Did you mean plano.json?
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_14.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/plano.json"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_14.md", "content": "# Checagem do bloco 14 (Watso
+💬 **APROVADO**
+
+Reescrevi `/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_14.md` com o resultado final. Não editei o bloco.
+
+- **Correções da primeira volta:** as seis foram aplicadas. Isso inclui as roupas de Selden, o cheiro que guia o cão, Beryl tomando Watson por Sir Henry, o uivo ouvido só por Watson e "essa pista e outras". Também inclui a fonte do romance e a troca de "Segundo a Wikipédia" por "No romance" e "No livro".
+- **Pônei no pântano:** confere com o cap. 7. Stapleton diz a Watson: "Only yester
+💬 Bloco 14 aprovado. Marco como checado; aguardo os outros dois.
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos && python3 - <<'E'\nimport json\nf='bloco_14.json';b=json
+💬 Aguardo os checadores dos blocos 13 e 15.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_13.md", "content": "# Checagem do bloco 13 (O Cão
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_15.md", "content": "# Checagem do bloco 15 (segun
+💬 **APROVADO**
+
+Reescrevi `blocos/checagem_13.md` com o resultado final. Não editei o bloco.
+
+- **Correções anteriores:** as 11 foram aplicadas. Isso inclui o JSON, que agora só tem `\n\n` escapado, sem quebra de linha crua.
+- **Erros novos:** nenhum.
+- **Frase sobre Robinson ("é assunto debatido"):** é verdadeira. O History Today e o verbete de Robinson mostram que os estudiosos divergem sobre o alcance da ajuda dele. A página da Wikipédia do livro não menciona esse debate, e a frase vem logo depois de "A Wikipédia conta que…". Por isso pode soar como se fosse da Wikipédia, e ela não está em `f
+💬 **APROVADO**
+
+Reescrevi `blocos/checagem_15.md` com o resultado final. Não editei o bloco.
+
+- **Correções da primeira volta:** as 9 correções de texto foram aplicadas.
+  - Só Holmes e Watson atiram, e Lestrade se joga de bruços.
+  - "Sem saber de tudo" e "um relógio que não anda" saíram.
+  - A névoa agora é um banco que avança e ameaça o plano.
+  - Holmes diz que nunca caçaram "um homem mais perigoso".
+  - O texto fala em "sherlockianos, os fãs dedicados de Holmes".
+  - A leitura da estrutura Londres-charneca virou "há quem leia".
+  - A ligação com o retorno de Holmes ficou suave e atribuída à
+🔧 Bash {"command": "python3 - <<'E'\nimport json\nf='bloco_13.json';b=json.load(open(f))\nt=b['texto']\nfor a,c in [(\"Sir Charles Baskerville, o dono atual da propriedade\",\"Sir Charles Baskerville, o últi
+🔧 Bash {"command": "python3 - <<'E'\nimport json,re\nf='bloco_15.json';b=json.load(open(f));t=b['texto']\nm=re.search(r'Holmes diz[^.]*mais perigoso',t);print(m.group(0) if m else 'nf')\nif m: t=t.replace(m.
+💬 Escrevi os blocos 13, 14 e 15 de Sherlock Holmes, e os três foram checados e marcados `"checado": true`. `python -m pipeline.longo validar` deu OK. Com isso os 15 blocos do plano estão prontos.
+
+- **Checagem:** cada bloco passou por duas rodadas do `checador`. A primeira devolveu os três com correções, que o roteirista aplicou. A segunda aprovou todos. As observações estão em `blocos/checagem_13.md`, `checagem_14.md` e `checagem_15.md`.
+- **Ajustes meus:**
+  - No bloco 13, troquei "dono atual" por "o último dono da propriedade", escrevi "assunto debatido entre os estudiosos" e acrescentei a fo
+
+=== resultado: success | turnos 4 | 8s | erro=False
+O roteirista está escrevendo os blocos 13 a 15. Aguardo a conclusão para chamar o checador.
+
+=== resultado: success | turnos 4 | 6s | erro=False
+Os três checadores estão rodando. Aguardo os resultados.
+
+=== resultado: success | turnos 3 | 7s | erro=False
+Aguardo o checador do bloco 13 e o roteirista terminarem as correções.
+
+=== resultado: success | turnos 2 | 4s | erro=False
+Aguardo o roteirista aplicar as correções dos três blocos.
+
+=== resultado: success | turnos 6 | 8s | erro=False
+Aguardo as rechecagens dos blocos 13, 14 e 15.
+
+=== resultado: success | turnos 2 | 2s | erro=False
+Aguardo os checadores dos blocos 13 e 15.
+
+=== resultado: success | turnos 3 | 10s | erro=False
+Escrevi os blocos 13, 14 e 15 de Sherlock Holmes, e os três foram checados e marcados `"checado": true`. `python -m pipeline.longo validar` deu OK. Com isso os 15 blocos do plano estão prontos.
+
+- **Checagem:** cada bloco passou por duas rodadas do `checador`. A primeira devolveu os três com correções, que o roteirista aplicou. A segunda aprovou todos. As observações estão em `blocos/checagem_13.md`, `checagem_14.md` e `checagem_15.md`.
+- **Ajustes meus:**
+  - No bloco 13, troquei "dono atual" por "o último dono da propriedade", escrevi "assunto debatido entre os estudiosos" e acrescentei a fonte da History Today.
+  - No bloco 15, a frase de Holmes sobre "um homem mais perigoso" agora começa com "Na charneca,", como pediu a nota do checador.
+  - A segunda sugestão opcional do checador no bloco 13 (a frase dos direitos autorais de Robinson) eu não apliquei.
+- **Lacuna de fonte:** o checador não leu o trecho final das páginas da Wikipédia sobre o Hound e sobre Doyle, só os primeiros 100.000 caracteres. A checagem do bloco 15 usou também o capítulo 14 do romance.
+- **Pendente:** a checagem do bloco 14 não confirmou no texto integral o "volte a Londres" de Beryl nem o uivo ouvido por Watson. O Gutenberg estava fora do ar e ela se apoiou em resumos do romance.
+
+Não fiz commit. Os logs de `canais/logs/` continuam sem rastreio no git.
+codigo de saida: 0
