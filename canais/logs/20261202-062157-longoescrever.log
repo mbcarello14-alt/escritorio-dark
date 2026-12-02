@@ -1,0 +1,275 @@
+comando: /longo-escrever canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle 3
+🔧 Bash {"command": "cd canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle && cat estado.json && ls blocos 2>/dev/null && python -c \"\nimport json;p=json.load(open('plano.json'));print(jso
+❌ A variable in this command can't be checked before it runs
+🔧 Bash {"command": "cd canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle && cat estado.json; ls blocos; grep -l '\"checado\": *true' blocos/*.json; head -c 3000 plano.json"}
+🔧 Bash {"command": "python3 -c \"\nimport json;p=json.load(open('plano.json'))\nfor c in p['capitulos'][8:13]: print(json.dumps(c,ensure_ascii=False))\"; head -c 1500 blocos/bloco_09.json"}
+🔧 Bash {"command": "python3 -c \"\nimport json;d=json.load(open('blocos/bloco_09.json'));print({k:(v if k!='texto' else len(v)) for k,v in d.items()})\"; ls ..; cat checagem_09.md 2>/dev/null | head -5; head
+💬 Escrevo os blocos 10–12 com o roteirista de longos.
+🔧 Agent {"description": "Escrever blocos 10-12", "subagent_type": "roteirista-longo-livros", "prompt": "Etapa 2 do /longo-escrever. Pasta: /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longo
+💬 Aguardando o roteirista terminar os blocos 10–12.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/plano.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_09.json"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Memoirs_of_Sherlock_Holmes", "prompt": "List the 12 stories in order with publication dates in the Strand, publication dates of the book (UK and US), illustr
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Adventure_of_the_Final_Problem", "prompt": "Give detailed plot summary (Moriarty visit, three attempts, flight to Europe, Reichenbach, letter, note, Watson's
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Adventure_of_Silver_Blaze", "prompt": "Detailed plot summary including the dog that did nothing in the night-time, the horse, Straker, Fitzroy Simpson, Colon
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Adventure_of_the_Cardboard_Box", "prompt": "Plot summary, publication details, the controversy about omission from Memoirs, reason, and when it was restored.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_10.json", "content": "{\n  \"n\": 10,\n  \"capitulo\
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_11.json", "content": "{\n  \"n\": 11,\n  \"capitulo\
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_12.json", "content": "{\n  \"n\": 12,\n  \"capitulo\
+💬 Escrevi os blocos 10, 11 e 12 em `/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/`, todos com `checado: false`. Não rodei validação de JSON nem contei os caracteres.
+
+- **Bloco 10 (`bloco_10.json`):** monta o livro As Memórias de Sherlock Holmes, com a lista dos doze contos, as datas e Sidney Paget. Conta Silver Blaze inteiro (o cão que não latiu) e A Caixa de Papelão com a polêmica da exclusão. As fontes são as páginas da Wikipedia sobre o livro, sobre os dois contos e sobre O Problema Final.
+- **Bloco 11 (`bloco_
+💬 Agora chamo o checador para os três blocos em paralelo.
+🔧 Agent {"description": "Checar bloco 10", "subagent_type": "checador", "prompt": "Cheque os fatos do `texto` do bloco /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherloc
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_10.json"}
+🔧 Agent {"description": "Checar bloco 11", "subagent_type": "checador", "prompt": "Cheque os fatos do `texto` do bloco /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherloc
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/plano.json"}
+💬 Vou verificar as fontes.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_11.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/plano.json"}
+🔧 Agent {"description": "Checar bloco 12", "subagent_type": "checador", "prompt": "Cheque os fatos do `texto` do bloco /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherloc
+💬 Aguardando os três checadores terminarem.
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Memoirs_of_Sherlock_Holmes", "prompt": "Details: publication dates (Strand Dec 1892-Dec 1893, numbering of stories, Paget), Newnes edition date (1894 but pub
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_12.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/plano.json"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Adventure_of_Silver_Blaze", "prompt": "Plot details: Ned Hunter drugged with opium in curried mutton; Straker's knife, Derbyshire milliner bill, wound on thi
+🔧 WebFetch {"url": "https://en.wikisource.org/wiki/The_Memoirs_of_Sherlock_Holmes/The_Final_Problem", "prompt": "Give detailed summary with exact details: Watson's opening; Holmes's visit (what day/month, hands,
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Adventure_of_the_Cardboard_Box", "prompt": "Plot: Susan Cushing, Croydon, ears in salt, medical students, Lestrade, Belfast, sailor, Jim Browner, Mary, Sarah
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Adventure_of_the_Final_Problem", "prompt": "Publication date and magazines (Strand, McClure's), illustrator, year set, Doyle's motives, quote to mother, diar
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Adventure_of_the_Final_Problem", "prompt": "Extract: public reaction, Strand subscription cancellations exact wording and citation (Armstrong/BBC), black cre
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Memoirs_of_Sherlock_Holmes", "prompt": "Extract: publication dates of book (UK Dec 1893, US Feb 1894), illustrator, contents list, The Musgrave Ritual summar
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Adventure_of_the_Empty_House", "prompt": "Who knew Holmes was alive? Mycroft, Moriarty's gang (Colonel Moran), Holmes's explanation, publication date 1903, W
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Adventure_of_the_Musgrave_Ritual", "prompt": "Plot summary: what is it about (inheritance? titles?), setting, Musgrave family, Charles I crown. Is it about i
+🔧 WebFetch {"url": "https://en.wikisource.org/wiki/The_Memoirs_of_Sherlock_Holmes/Chapter_12", "prompt": "Detailed facts of The Final Problem: Watson's opening; Holmes's visit date and condition; three attempts;
+🔧 WebFetch {"url": "https://www.gutenberg.org/cache/epub/834/pg834.txt", "prompt": "Go to \"THE ADVENTURE OF THE FINAL PROBLEM\" at the end. Give detailed facts: Watson's opening; Holmes's visit (month, hands, t
+🔧 WebFetch {"url": "https://en.wikisource.org/wiki/The_Final_Problem", "prompt": "Detailed facts of The Final Problem: Watson's opening; Holmes's visit (month, hands, three attempts); Moriarty's visit and words;
+🔧 WebFetch {"url": "https://en.wikisource.org/wiki/The_Strand_Magazine/Volume_6/The_Adventure_of_the_Final_Problem", "prompt": "Detailed facts of the story: Watson's opening; Holmes's visit (month, hands, three 
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Adventure_of_the_Final_Problem", "prompt": "Is there a plaque at the funicular station calling Holmes the world's most famous detective? Quote the exact sent
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Adventure_of_the_Cardboard_Box", "prompt": "Plot summary: what arrives in the box, setting (Croydon), letters? corpses? Publication and placement in collecti
+🔧 WebFetch {"url": "https://en.wikisource.org/wiki/The_Adventure_of_the_Empty_House", "prompt": "Who did Holmes say knew he was alive? Quote what he says about Mycroft and about Colonel Moran and Moriarty's gang
+🔧 WebFetch {"url": "https://en.wikisource.org/wiki/The_Memoirs_of_Sherlock_Holmes/Silver_Blaze", "prompt": "Quote exactly: (1) Holmes's words about Gregory and imagination, and to whom said and where in the stor
+🔧 WebFetch {"url": "https://en.wikisource.org/wiki/The_Memoirs_of_Sherlock_Holmes/The_Cardboard_Box", "prompt": "Quote exactly the ending: how Holmes speaks (tone: low voice? solemnly?), his question about the c
+🔧 WebFetch {"url": "https://www.gutenberg.org/cache/epub/834/pg834.txt", "prompt": "Find in \"Silver Blaze\": Holmes's remarks about Gregory and imagination (who speaks, to whom, when); how Straker died; when Ho
+🔧 WebSearch {"query": "\"Silver Blaze\" Holmes \"Gregory\" \"extremely capable officer\" \"imagination\" \"Cardboard Box\" \"circle of misery\" text", "mode": "standard"}
+🔧 WebFetch {"url": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-memoirs-of-sherlock-holmes/text/silver-blaze", "prompt": "Quote exactly: Holmes's words about Gregory and imagination and to whom said
+🔧 WebFetch {"url": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-memoirs-of-sherlock-holmes/text/the-cardboard-box", "prompt": "Quote exactly the ending: tone of Holmes's speech (low voice? solemnly?
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_12.md", "content": "# Checagem do bloco 12 (As Me
+💬 Veredito: CORREÇÕES. O relatório está em `blocos/checagem_12.md`, com a tabela completa e as correções no formato trecho → correção. Não editei o bloco.
+
+**Pontos de atenção**
+- **O Ritual dos Musgrave:** a frase deve ser cortada. Segundo a Wikipédia, o conto é uma caça ao tesouro: um ritual de família leva a fragmentos da coroa de Carlos I. Não trata de herança nem de títulos. Nenhuma fonte diz que ele "envelheceu" por depender das regras da sociedade inglesa.
+- **Cancelamentos da Strand:** confere. A frase está atribuída a Armstrong (BBC) via Wikipédia ("barely survived") e não traz número. 
+💬 Ainda aguardo os checadores dos blocos 10 e 11; o do 12 pediu correções, que mando ao roteirista junto com as dos outros.
+🔧 WebFetch {"url": "https://www.gutenberg.org/files/834/834-h/834-h.htm", "prompt": "In \"The Adventure of the Final Problem\": (1) when did Moriarty visit Holmes (morning/afternoon) and who describes it; (2) ex
+🔧 WebFetch {"url": "https://en.wikisource.org/wiki/The_Strand_Magazine/Volume_6/The_Adventure_of_the_Final_Problem", "prompt": "Quote exactly, in English, these passages: (a) Holmes saying when Moriarty came int
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_10.md", "content": "VEREDITO: CORREÇÕES\n\n# Chec
+💬 VEREDITO: CORREÇÕES. Salvei o relatório em `/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_10.md`, sem editar o bloco.
+
+Correções pedidas (trecho → correção):
+1. "elogia Gregory, dizendo que ele é um bom detetive, só falta imaginação" → Holmes diz isso a Watson, na charneca e antes da corrida. Tirar o elogio da cena final.
+2. "Silver Blaze começa em Dartmoor" → o conto abre em Londres. Escrever que ele "se passa em Dartmoor" e que a dupla viaja para lá.
+3. "O treinador morreu na hora" → o texto não diz que
+💬 Falta só o checador do bloco 11.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_11.md", "content": "# Checagem do bloco 11 — As M
+💬 VEREDITO: CORREÇÕES. O relatório está em `/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_11.md`. Não editei o bloco.
+
+Não consegui abrir o texto integral do conto (Gutenberg e outras páginas do Wikisource deram erro). Conferi pela Wikipédia e por trechos citados da versão da Strand no Wikisource. Itens que dependem de redação literal do conto ficaram marcados como "não verificado" na tabela.
+
+Correções obrigatórias (trecho → correção):
+1. "Moriarty foi a Baker Street, naquela tarde" → "naquela manhã". Holm
+💬 Volta 1: mando as correções dos três blocos ao roteirista.
+🔧 Agent {"description": "Corrigir blocos 10-12", "subagent_type": "roteirista-longo-livros", "prompt": "Volta 1 de correção. Pasta: /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-
+💬 Aguardando o roteirista aplicar as correções.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_10.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_11.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_12.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_10.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_11.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_12.json"}
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_10.json", "old_string": "Silve
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_10.json", "old_string": "O tre
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_10.json", "old_string": "parec
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_10.json", "old_string": "o pas
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_10.json", "old_string": "Segun
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_10.json", "old_string": "em vo
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_10.json", "old_string": "Segun
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_10.json", "old_string": "mudou
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_10.json", "old_string": "muito
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_11.json", "old_string": "A ilu
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_11.json", "old_string": "porqu
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_11.json", "old_string": "Moria
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_11.json", "old_string": "À noi
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_11.json", "old_string": "a mai
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_11.json", "old_string": "Watso
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_11.json", "old_string": "Holme
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_11.json", "old_string": "A qua
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_11.json", "old_string": "apare
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_11.json", "old_string": "També
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_12.json", "old_string": "A mes
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_12.json", "old_string": "joven
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_12.json", "old_string": "Segun
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_12.json", "old_string": "um ca
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_12.json", "old_string": "Algun
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_12.json", "old_string": "com a
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_12.json", "old_string": "    \
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_10.json", "offset": 4, "limit": 1}
+💬 Apliquei todas as correções dos três checadores nos blocos 10, 11 e 12, mas não consegui rodar o `json.load`. Não tenho ferramenta de shell nesta sessão. Nenhuma das minhas edições introduziu aspas ou quebras de linha novas dentro dos textos, então o JSON deve continuar válido. Rode a validação antes de seguir. Os três blocos continuam com `checado: false`.
+
+**Bloco 10**
+- **Silver Blaze:** troquei "começa em Dartmoor" por "se passa em Dartmoor", com a viagem de trem "para lá".
+- **Gregory:** o elogio saiu da cena final. Agora Holmes comenta com Watson, ao longo do caso, que Gregory é bom poli
+💬 Volta 2: recheco os três blocos.
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos && for n in 10 11 12; do python3 -c \"import json;d=json.
+❌ A variable in this command can't be checked before it runs
+🔧 Agent {"description": "Rechecar bloco 10", "subagent_type": "checador", "prompt": "Volta 2 (última). Rechecar bloco_10.json em /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_10.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_10.md"}
+🔧 Agent {"description": "Rechecar bloco 11", "subagent_type": "checador", "prompt": "Volta 2 (última). Rechecar bloco_11.json em /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_11.json"}
+🔧 Agent {"description": "Rechecar bloco 12", "subagent_type": "checador", "prompt": "Volta 2 (última). Rechecar bloco_12.json em /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_11.md"}
+💬 Aguardando as três rechecagens (o Bash de validação do JSON foi bloqueado; refaço depois).
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_12.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_12.md"}
+🔧 WebFetch {"url": "https://en.wikisource.org/wiki/The_Memoirs_of_Sherlock_Holmes/The_Final_Problem", "prompt": "Quote exactly: opening paragraphs (Watson writing, Colonel James Moriarty); Holmes's arrival (day,
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Adventure_of_the_Final_Problem", "prompt": "Illustrators (Paget number of illustrations, Harry C. Edwards), publication dates, setting year, Doyle's motives,
+💬 Vou sobrescrever o arquivo.
+🔧 WebFetch {"url": "https://en.wikisource.org/wiki/The_Memoirs_of_Sherlock_Holmes/The_Adventure_of_the_Final_Problem", "prompt": "Quote exactly the passages: opening (Colonel James Moriarty); Holmes arrival; Mor
+🔧 WebFetch {"url": "https://www.gutenberg.org/files/834/834-h/834-h.htm", "prompt": "In \"The Final Problem\" only: quote exactly opening paragraphs; Holmes arrival; Moriarty visit; station scene (Italian priest
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_12.md", "content": "VEREDITO: APROVADO\n\n# Checa
+🔧 WebFetch {"url": "https://sherlock-holm.es/stories/html/finl.html", "prompt": "Quote exactly: opening paragraphs (Colonel James Moriarty); Holmes arrival; Moriarty visit; station scene (Italian priest, Moriart
+💬 VEREDITO: APROVADO
+
+# Checagem do bloco 10 (volta 2): As Memórias de Sherlock Holmes
+
+Rechecagem do `bloco_10.json` contra a lista de correções da volta 1. Usei o relatório anterior e o conhecimento dos contos (fontes do bloco: Wikipedia, Memoirs, Silver Blaze, Cardboard Box). Não abri as fontes de novo nesta volta. O bloco não foi editado.
+
+## Correções pedidas: todas aplicadas
+
+| # | Correção pedida | Situação no texto atual |
+|---|---|---|
+| 1 | Elogio a Gregory sai da cena final | Aplicada. Agora é "Ao longo do caso, ele comenta com Watson que Gregory é um bom policial, mas que falta a ele
+💬 Bloco 10 aprovado na volta 2. O checador não gravou o relatório, então eu o salvo depois. Aguardo os blocos 11 e 12.
+🔧 WebSearch {"query": "\"The Final Problem\" full text \"Italian priest\" \"pushing his way furiously through the crowd\" \"pigeon-hole\" Patterson note", "mode": "standard"}
+💬 VEREDITO: APROVADO
+
+Sobrescrevi `blocos/checagem_12.md` com o veredito na primeira linha. Conferi o bloco apenas contra a checagem anterior e a Wikipédia já consultada nela. Não fiz novas buscas na web nesta volta.
+
+- **Correções da volta 1:** as sete foram aplicadas. Saíram o Ritual dos Musgrave e a frase sobre herança e títulos, o "cartas e cadáveres" da Caixa de Papelão e o "quase não aparece" de Moriarty. Mycroft e a quadrilha, a pressão dos leitores ligada só à Casa Vazia, o crepe "no chapéu ou no braço", a Strand atribuída à jornalista sem número e a fonte da Casa Vazia também estão ajus
+💬 Bloco 12 aprovado. Falta o 11.
+🔧 WebFetch {"url": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-memoirs-of-sherlock-holmes/text/the-final-problem", "prompt": "Quote exactly: opening paragraphs (Colonel James Moriarty); Holmes's ar
+🔧 WebFetch {"url": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-memoirs-of-sherlock-holmes/text/the-final-problem", "prompt": "In the scene where Moriarty visits Holmes, does Moriarty sit down or st
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_11.md", "content": "VEREDITO: APROVADO\n\n# Checa
+💬 VEREDITO: APROVADO
+
+Sobrescrevi `/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_11.md`.
+
+- **Correções da volta 1:** as 11 foram aplicadas e conferem com o texto do conto e com a Wikipédia.
+- **Erros novos:** não encontrei nenhum.
+  - Bilhete: o conteúdo bate com o conto (escaninho M, envelope azul, inspetor Patterson, Mycroft, certeza de que a carta de Meiringen era falsa).
+  - Disfarce de padre italiano: "a venerable Italian priest" no conto.
+  - Moriarty acenando na plataforma: "a tall man pushing his w
+💬 Marco os três como checados, salvo o relatório do bloco 10 e valido.
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos && sed -i 's/\"checado\": false/\"checado\": true/' bloco
+❌ Multiple directory changes in one command require approval for clarity
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && P=canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle && sed -i 's/\"checado\": false/\"checado\": true/' $P/bloc
+❌ A variable in this command can't be checked before it runs
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_10.md", "content": "VEREDITO: APROVADO\n\n# Checa
+💬 Sem variáveis no comando:
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && sed -i 's/\"checado\": false/\"checado\": true/' canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco
+❌ Glob patterns are not allowed in write operations. Please specify an exact file path.
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && sed -i 's/\"checado\": false/\"checado\": true/' canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco
+❌ sed command requires approval (contains potentially dangerous operations)
+💬 Uso Edit em vez de sed.
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_10.json", "old_string": "\"che
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_11.json", "old_string": "\"che
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_12.json", "old_string": "\"che
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && python -m pipeline.longo validar canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle"}
+❌ Exit code 1
+Corrija:
+- bloco_12.json: 837 palavras (alvo 1250, aceito 937–1625)
+💬 O bloco 12 ficou curto (837 palavras, mínimo 937). Peço a expansão ao roteirista.
+🔧 Agent {"description": "Expandir bloco 12", "subagent_type": "roteirista-longo-livros", "prompt": "O validador reprovou /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherl
+💬 Aguardando a expansão do bloco 12; depois o checador confere o trecho novo e eu valido de novo.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_12.json"}
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_12.json", "old_string": "e o q
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_12.json", "old_string": "Dá pa
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_12.json", "old_string": "Watso
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_12.json", "old_string": "e ain
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_12.json", "old_string": "pode 
+💬 Expandi o `texto` de `bloco_12.json`, mas não consegui rodar o validador, porque não tenho acesso a shell aqui. Pela minha estimativa, o bloco foi de 837 para cerca de 1150 a 1200 palavras. Rode `python -m pipeline.validar` para confirmar a contagem.
+
+Imagens, fontes e `"checado": true` ficaram como estavam. As edições só acrescentaram texto dentro da string, então o JSON continua válido. Não entrou número, data nem fato novo, e as observações estão marcadas como opinião do canal.
+
+Trechos acrescentados:
+1. Abertura: "Respire fundo, se quiser. A queda já aconteceu, e agora podemos olhar para e
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && python -m pipeline.longo validar canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle && echo OK"}
+🔧 Agent {"description": "Checar trechos novos bloco 12", "subagent_type": "checador", "prompt": "Bloco 12 foi aprovado e depois expandido só com opinião/ambiência. Confira em /home/runner/work/escritorio-dark
+💬 A validação passou. Aguardo o checador conferir os trechos novos do bloco 12.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_12.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/checagem_12.md"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Adventure_of_the_Final_Problem", "prompt": "Exact wording about Meiringen: museum, English Church, plaques (funicular station, edge of falls, date), pilgrims
+💬 **CORREÇÕES** (duas, pequenas; nenhuma é fato novo errado)
+
+Conferi o texto de `bloco_12.json` contra a Wikipédia (Final Problem). Em linhas gerais ele está correto, mas dois trechos precisam de ajuste.
+
+**Confere**
+- **Museu em Meiringen:** fica no porão da Igreja Inglesa.
+- **Placa na estação do funicular:** diz "the most famous detective in the world".
+- **Placa na borda do abismo:** traz a data de 4 de maio de 1891.
+- **Peregrinos:** vão fantasiados e fazem uma recriação da história.
+- **Turismo:** a obra de Doyle tornou as cataratas famosas e impulsionou o turismo.
+- **Mycroft e a quadril
+🔧 Grep {"pattern": "escreveu com tanto cuidado a despedida|só deixara o mundo acreditar na queda|checado", "path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_12.json", "old_string": "escre
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle/blocos/bloco_12.json", "old_string": "só de
+🔧 Bash {"command": "python -m pipeline.longo validar canais/livros/longos/2026-11-27-sherlock-holmes-de-arthur-conan-doyle && echo OK"}
+💬 Escrevi e chequei os blocos 10, 11 e 12 do Sherlock Holmes (Marca-Página). Os três estão com `"checado": true` e `python -m pipeline.longo validar` passa.
+
+- **Bloco 10 (As Memórias de Sherlock Holmes — um livro de despedida):** o checador pediu 7 correções na volta 1, e na volta 2 aprovou. A segunda volta foi feita sem reabrir as fontes, só contra o relatório anterior e o que ele já conhecia dos contos.
+- **Bloco 11 (Moriarty e Reichenbach):** pediu 9 correções obrigatórias e 2 ajustes menores. Na volta 2 foi aprovado, com uma sugestão opcional que deixei de fora: trocar "uns dias" por "algum
+
+=== resultado: success | turnos 6 | 10s | erro=False
+Aguardando o roteirista terminar os blocos 10–12.
+
+=== resultado: success | turnos 4 | 6s | erro=False
+Aguardando os três checadores terminarem.
+
+=== resultado: success | turnos 1 | 0s | erro=False
+Ainda aguardo os checadores dos blocos 10 e 11; o do 12 pediu correções, que mando ao roteirista junto com as dos outros.
+
+=== resultado: success | turnos 1 | 0s | erro=False
+Falta só o checador do bloco 11.
+
+=== resultado: success | turnos 2 | 3s | erro=False
+Aguardando o roteirista aplicar as correções.
+
+=== resultado: success | turnos 5 | 6s | erro=False
+Aguardando as três rechecagens (o Bash de validação do JSON foi bloqueado; refaço depois).
+
+=== resultado: success | turnos 1 | 1s | erro=False
+Bloco 10 aprovado na volta 2. O checador não gravou o relatório, então eu o salvo depois. Aguardo os blocos 11 e 12.
+
+=== resultado: success | turnos 1 | 0s | erro=False
+Bloco 12 aprovado. Falta o 11.
+
+=== resultado: success | turnos 11 | 18s | erro=False
+Aguardando a expansão do bloco 12; depois o checador confere o trecho novo e eu valido de novo.
+
+=== resultado: success | turnos 3 | 3s | erro=False
+A validação passou. Aguardo o checador conferir os trechos novos do bloco 12.
+
+=== resultado: success | turnos 5 | 10s | erro=False
+Escrevi e chequei os blocos 10, 11 e 12 do Sherlock Holmes (Marca-Página). Os três estão com `"checado": true` e `python -m pipeline.longo validar` passa.
+
+- **Bloco 10 (As Memórias de Sherlock Holmes — um livro de despedida):** o checador pediu 7 correções na volta 1, e na volta 2 aprovou. A segunda volta foi feita sem reabrir as fontes, só contra o relatório anterior e o que ele já conhecia dos contos.
+- **Bloco 11 (Moriarty e Reichenbach):** pediu 9 correções obrigatórias e 2 ajustes menores. Na volta 2 foi aprovado, com uma sugestão opcional que deixei de fora: trocar "uns dias" por "algumas semanas" na viagem pela Europa. O checador não conseguiu confirmar a frase no conto.
+- **Bloco 12 (o que os leitores sentiram):** aprovado na volta 2, mas o validador reprovou por tamanho (837 palavras, mínimo 937). O roteirista expandiu o bloco com trechos de ambiência e opinião do canal. O checador revisou esses trechos e pediu 2 ajustes de redação, que apliquei eu mesmo. Esses 2 ajustes não passaram por nova checagem.
+
+O checador não gravou o relatório do bloco 10, então escrevi o `checagem_10.md` eu mesmo, resumindo o parecer dele.
+
+O `checagem_12.md` ficou com o veredito da volta 2, anterior à expansão. A revisão dos trechos novos e os 2 ajustes não estão gravados nele.
+
+Parei nos 3 blocos pedidos. Dos 15 do plano, ficam os blocos 13 a 15.
+codigo de saida: 0
