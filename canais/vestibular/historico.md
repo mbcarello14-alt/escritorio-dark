@@ -87,6 +87,9 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 - Short sobre o erro de redação que zera a nota no Enem, no molde da caixinha da Fuvest (272 views), apontando para o longo da redação; confirmar as regras da banca antes.
 - Para a temporada de Fuvest e Unicamp (dez a fev): Shorts de pegadinha com erro no título sobre interpretação de gráfico e tabela, no molde da caixinha da Fuvest (272 views), apontando para o longo da matéria; usar questão real com ano e banca.
 
+### 2026-12-02
+- Short "gramática pesa menos?" sobre os pesos dos quesitos da redação da Fuvest, no molde da caixinha que zera (273 views), apontando para o longo da redação, que ganhou título e thumb B com essa pergunta; confirmar os pesos no guia oficial antes.
+
 ## Padrões (após 5 longos com dados, 23/11)
 
 **Funcionando**
