@@ -1,0 +1,67 @@
+{
+  "canal": "historia",
+  "titulo": "A guerra que durou menos que um episódio de desenho ⏱️",
+  "descricao": "Em 27 de agosto de 1896, Reino Unido e Zanzibar travaram a guerra mais curta da história: cerca de 38 minutos, segundo a versão mais citada (as fontes variam de 38 a 45).",
+  "hashtags": ["#historia", "#curiosidades", "#guerra"],
+  "legenda_reels": "A guerra mais curta da história durou cerca de 38 minutos: Zanzibar, 1896. Que guerra absurda você quer ver agora? Comenta ZANZIBAR. #historia #curiosidades #guerra",
+  "isca": "Comenta ZANZIBAR",
+  "cenario": {"ceu": "#f5b866", "chao": "#e2c27d", "cidade": false, "arvores": 2, "nuvens": true, "sol": true},
+  "camera": {"pos": [0, 5, 15], "olha": [0, 3.2, 0]},
+  "objetos": [
+    {"id": "mar", "tipo": "agua", "pos": [0, 0.03, 2], "tam": [8, 3], "cor": "#3f9fd0"},
+    {"id": "palacio", "tipo": "predio", "pos": [0, 0, -2.5], "altura": 4, "largura": 3, "cor": "#f4ecd8", "oculto": true},
+    {"id": "sultao", "tipo": "boneco", "cor": "#7a1f2b", "pele": "#b97a4a", "pos": [-1.6, 0, -0.5], "oculto": true},
+    {"id": "navio", "tipo": "navio", "cor": "#4a5a6e", "pos": [2.3, 0.05, 2], "escala": 0.8, "oculto": true},
+    {"id": "min", "tipo": "numero", "valor": 0, "sufixo": " MINUTOS", "casas": 0, "cor": "#ffffff", "fundo": "#7a1f2b", "tam": 1.3, "pos": [0, 0.72], "oculto": true},
+    {"id": "aviso", "tipo": "texto", "texto": "ULTIMATO: ATÉ AS 9H", "cor": "#ffd23f", "fundo": "#222222", "tam": 1.0, "pos": [0, 0.72], "oculto": true}
+  ],
+  "falas": [
+    {
+      "texto": "A guerra mais curta da história durou só trinta e oito minutos, em Zanzibar, em 1896.",
+      "acoes": [
+        {"t": 0, "alvo": "min", "acao": "aparecer", "som": "pop"},
+        {"t": 0.2, "alvo": "min", "acao": "contar", "para": 38, "dur": 2.4},
+        {"t": 0.5, "alvo": "palacio", "acao": "aparecer", "som": "pop"},
+        {"t": 1.2, "alvo": "sultao", "acao": "aparecer", "som": "pop"},
+        {"t": 2.2, "alvo": "navio", "acao": "aparecer", "som": "whoosh"}
+      ]
+    },
+    {
+      "texto": "Os britânicos deram um ultimato ao sultão: saia do trono até as nove da manhã.",
+      "acoes": [
+        {"t": 0, "alvo": "min", "acao": "sumir"},
+        {"t": 0.3, "alvo": "aviso", "acao": "aparecer", "som": "ding"},
+        {"t": 0.8, "alvo": "navio", "acao": "mover", "para": [1.4, 0.05, 2], "som": "whoosh"},
+        {"t": 1.8, "alvo": "sultao", "acao": "olhar", "para": 90},
+        {"t": 2.6, "alvo": "sultao", "acao": "pular", "altura": 0.8}
+      ]
+    },
+    {
+      "texto": "Ele recusou. Às nove em ponto, os navios abriram fogo.",
+      "acoes": [
+        {"t": 0, "alvo": "aviso", "acao": "texto", "texto": "9H: FOGO!"},
+        {"t": 0.2, "alvo": "aviso", "acao": "cor", "cor": "#ff5a3c"},
+        {"t": 1.6, "alvo": "palacio", "acao": "escalar", "para": 1.1},
+        {"t": 1.8, "acao": "tremer", "forca": 0.4, "som": "boom"}
+      ]
+    },
+    {
+      "texto": "O sultão fugiu para o consulado alemão. Cerca de quinhentos zanzibaris foram mortos ou feridos.",
+      "acoes": [
+        {"t": 0, "alvo": "aviso", "acao": "texto", "texto": "~500 BAIXAS"},
+        {"t": 0.3, "alvo": "sultao", "acao": "mover", "para": [-2.7, 0, -0.5], "som": "whoosh"},
+        {"t": 2.0, "alvo": "palacio", "acao": "explodir", "som": "boom"},
+        {"t": 2.0, "acao": "tremer", "forca": 0.5}
+      ]
+    },
+    {
+      "texto": "Do lado britânico, um único ferido. Qual guerra absurda vem depois? Comenta ZANZIBAR.",
+      "acoes": [
+        {"t": 0, "alvo": "aviso", "acao": "texto", "texto": "BRITÂNICOS: 1 FERIDO"},
+        {"t": 0.2, "alvo": "aviso", "acao": "cor", "cor": "#ffd23f"},
+        {"t": 0.5, "alvo": "navio", "acao": "pular", "altura": 0.5, "som": "ding"},
+        {"t": 2.5, "alvo": "aviso", "acao": "texto", "texto": "COMENTA ZANZIBAR!"}
+      ]
+    }
+  ]
+}
