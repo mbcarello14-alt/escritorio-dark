@@ -1,0 +1,91 @@
+comando: /roteiro canais/historia/videos/2026-12-06
+🔧 Bash {"command": "cd canais/historia/videos/2026-12-06 && ls && cat estado.json && cat pautas.json | head -60"}
+🔧 Bash {"command": "wc -c * && cat 04-checagem.md && cat roteiro.json | head -c 1500"}
+🔧 Agent {"description": "Aplicar correções finais do roteiro", "subagent_type": "roteirista-historia", "prompt": "Pasta: canais/historia/videos/2026-12-06. Volta 2 (última) do checador, ver 04-checagem.md, se
+💬 Aguardando o roteirista terminar as correções.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/04-checagem.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/03-roteiro.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/roteiro.json"}
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/03-roteiro.md", "old_string": "Em fevereiro de mil novecentos e oitenta e oito,
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/roteiro.json", "old_string": "Em fevereiro de mil novecentos e oitenta e oito, 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/03-roteiro.md", "old_string": "Quem pagou primeiro foram os liquidadores.", "ne
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/roteiro.json", "old_string": "Quem pagou primeiro foram os liquidadores.", "new
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/03-roteiro.md", "old_string": "Uma revisão de mil novecentos e noventa e dois c
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/roteiro.json", "old_string": "Uma revisão de mil novecentos e noventa e dois cu
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/03-roteiro.md", "old_string": "nenhuma medida corretiva foi tomada. O aviso exi
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/roteiro.json", "old_string": "nenhuma medida corretiva foi tomada. O aviso exis
+💬 Agora o cabeçalho, a contagem e a seção "O que mudou".
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/03-roteiro.md", "old_string": "(versão 2, após checagem)", "new_string": "(vers
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/03-roteiro.md", "old_string": "**Palavras:** cerca de 2.480 · **Duração estimad
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/03-roteiro.md", "old_string": "## O que mudou (volta 1 do checador, correções 1
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/roteiro.json", "old_string": "\"PROVISÓRIO: correções 1 a 17 da volta 1 aplicad
+💬 Fiz as três correções obrigatórias e o item C opcional, com o mesmo texto em `03-roteiro.md` e `roteiro.json`. Não rodei nenhum validador de JSON. Só coloquei texto comum dentro de strings que já existiam, sem aspas nem barras novas, então a estrutura não mudou. Não mexi no `estado.json`.
+
+1. **Bloco 11:** saiu "Ela leva até hoje o nome de Leide das Neves Ferreira". Entrou a redação do checador: "Em fevereiro de mil novecentos e oitenta e oito, o governo de Goiás criou uma fundação para acompanhar as vítimas, com o nome de Leide das Neves Ferreira. Hoje, o centro estadual que atende os radioac
+🔧 Bash {"command": "python3 -c \"\nimport json;d=json.load(open('roteiro.json'));print(len(d['blocos']));print(d['titulo_provisorio']);print(d['blocos'][10]['texto'][-500:]);print({k:d[k] for k in d if k!='b
+💬 Frase conferida. Agora a originalidade.
+🔧 Agent {"description": "Avaliar originalidade do roteiro", "subagent_type": "guardiao-originalidade", "prompt": "Pasta: canais/historia/videos/2026-12-06 (canal Ouro & Império). Avalie 03-roteiro.md/roteiro.
+💬 Aguardando o guardião de originalidade.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/03-roteiro.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/historico.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/01-pauta.md"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/05-originalidade.md", "content": "# Originalidade — Ouro & Império — domingo 06/12/2026 (Chernobyl e 
+💬 Escrevi o `05-originalidade.md` com semáforo 🟡 (ajustar). Não editei o roteiro. Não li o `06-storyboard.md`, então a nota de conteúdo reutilizado vale só para o roteiro.
+
+**Notas**
+- **Variação: 8.** O relógio da noite, o relógio do silêncio e o relógio de Goiânia fogem dos últimos 5 vídeos. Ressalva: o fecho aponta para Napoleão ("uma tragédia tem mais de um culpado"), então repete a moldura "não foi só X" dos vídeos recentes.
+- **Valor próprio: 6.** O tema é saturado. O que o diferencia é o elo com Goiânia e a tese da informação, e essa tese é frágil.
+- **Voz humana: 4.** A `nota_miguel` est
+💬 🟡 → aplicar uma volta via roteirista (sem inventar opinião do Miguel).
+🔧 Agent {"description": "Aplicar mudanças de originalidade", "subagent_type": "roteirista-historia", "prompt": "Pasta: canais/historia/videos/2026-12-06. Aplique as 3 mudanças de maior impacto de 05-originali
+💬 Aguardando o roteirista aplicar as mudanças de originalidade.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/05-originalidade.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/03-roteiro.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/roteiro.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/historico.md"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/roteiro.json", "content": "{\n  \"titulo_provisorio\": \"Chernobyl: o botão de emergência que deu o e
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/03-roteiro.md", "content": "# Roteiro — Ouro & Império — domingo 06/12/2026, 16h (versão 4, ajustes d
+💬 Apliquei as 3 mudanças de maior impacto nos dois arquivos, com o mesmo texto nos blocos de um e de outro. Mas não consegui rodar a validação do JSON com `python3 -c json.load`, porque nesta sessão não tenho como executar comandos. Escrevi o arquivo com cuidado e não há aspas sem escape dentro dos textos. Mesmo assim, rode `python3 -c "import json;json.load(open('canais/historia/videos/2026-12-06/roteiro.json'))"` antes de seguir.
+
+**1. Voz do Miguel:** não inventei opinião dele. O `pergunta_para_miguel` agora traz a pergunta do guardião sobre Goiânia, que também está no fim do `03-roteiro.md`.
+🔧 Bash {"command": "python3 - <<'E'\nimport json,re\nd=json.load(open('roteiro.json'))\nprint(d['titulo_provisorio'],len(d['blocos']))\nt=[b['texto'] for b in d['blocos']]\nprint(len(' '.join(t).split()))\nf
+💬 O roteiro de Chernobyl + Goiânia está pronto para você ler, mas com a parte mais autoral ainda faltando: a `nota_miguel` veio vazia, então a opinião do canal ficou sem a sua voz. O `roteiro.json` é válido, tem 12 blocos e cerca de 2.440 palavras (uns 16 min).
+
+**Título:** "Chernobyl: o botão de emergência que deu o empurrão final e o silêncio que veio depois". O `estado.json` já está com esse título.
+
+**Etapas**
+- **Dossiê e roteiro:** o dossiê e o primeiro roteiro já existiam de uma rodada anterior. Retomei dali, sem refazer.
+- **Checagem:** o checador pediu 17 correções na volta 1 e mais 4 n
+
+=== resultado: success | turnos 4 | 6s | erro=False
+Aguardando o roteirista terminar as correções.
+
+=== resultado: success | turnos 3 | 4s | erro=False
+Aguardando o guardião de originalidade.
+
+=== resultado: success | turnos 2 | 5s | erro=False
+Aguardando o roteirista aplicar as mudanças de originalidade.
+
+=== resultado: success | turnos 2 | 10s | erro=False
+O roteiro de Chernobyl + Goiânia está pronto para você ler, mas com a parte mais autoral ainda faltando: a `nota_miguel` veio vazia, então a opinião do canal ficou sem a sua voz. O `roteiro.json` é válido, tem 12 blocos e cerca de 2.440 palavras (uns 16 min).
+
+**Título:** "Chernobyl: o botão de emergência que deu o empurrão final e o silêncio que veio depois". O `estado.json` já está com esse título.
+
+**Etapas**
+- **Dossiê e roteiro:** o dossiê e o primeiro roteiro já existiam de uma rodada anterior. Retomei dali, sem refazer.
+- **Checagem:** o checador pediu 17 correções na volta 1 e mais 4 na volta 2 (as duas voltas permitidas). A principal foi a fundação Leide das Neves, que foi extinta; hoje só o centro estadual leva o nome. Não houve nova checagem completa depois da volta 2. Conferi só a frase da fundação.
+- **Originalidade:** o semáforo ficou 🟡. A tese tratava Chernobyl e Goiânia como casos parecidos, o que não se sustenta: em Chernobyl quem sabia calou, em Goiânia ninguém sabia o que era o pó. Reescrevi essa parte sem apontar culpados e limpei alguns tiques de texto de IA. Também troquei o fecho por um gancho para o vídeo da Proclamação.
+- **Sem checagem de fatos nova:** essa última reescrita foi só de estilo e de tese. O único número novo é "pouco mais de duas horas" entre a rede liberar o reator e o botão, no bloco 3. É conta feita com dois horários já checados.
+
+**Engajamento:** inscrição, like e comentário estão no bloco 1, no 7 e no 12. O bloco 7 é a chamada de comentário "perto da metade"; não li o texto para ver se há uma pergunta para os comentários ali. O roteiro não cita ENEM, vestibular nem prova, então está dentro do nicho.
+
+**Pergunta para o Miguel:** em Goiânia, onde a história falhou de verdade: em quem largou o aparelho numa clínica abandonada, ou no tempo que o país levou para perceber o que era o pó? É o mesmo erro de Chernobyl ou outro tipo? Duas ou três frases suas entram no bloco 12 no lugar de "na leitura do canal".
+
+Há uma fonte única: o defeito de 1983 vem da Associação Nuclear Mundial, que é do setor. O texto atribui isso a ela, e a atribuição deve ser mantida na narração. Não criei `producao.json`. Também não fiz commit nem push dos arquivos novos, nem do log que já estava solto em `canais/logs/`.
+
+Arquivos em `canais/historia/videos/2026-12-06/`:
+- `roteiro.json`
+- `03-roteiro.md`
+- `04-checagem.md`
+- `05-originalidade.md`
+codigo de saida: 0
