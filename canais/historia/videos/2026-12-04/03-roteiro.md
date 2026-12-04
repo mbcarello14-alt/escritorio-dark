@@ -138,7 +138,7 @@ O Fico deu ao Rio um príncipe. E com o príncipe vieram a legitimidade, a esqua
 
 Se esse "e se" te fez olhar diferente para o mapa do Brasil, se inscreve, deixa o like e volta na pergunta lá de cima: Belém, mil oitocentos e vinte e dois, Lisboa ou Rio? Quero ver o debate nos comentários, de preferência sem ninguém declarar guerra.
 
-E já que esse império nasceu de uma desobediência, sabe como ele acabou? Sessenta e sete anos depois, com um golpe militar embalado por um boato na Rua do Ouvidor. Mas essa já é a outra ponta desta mesma história.
+E esse império que nasceu de um não durou sessenta e sete anos. Acabou com um golpe militar embalado por um boato. Mas essa é outra história, com outro tipo de desobediência.
 
 ---
 
