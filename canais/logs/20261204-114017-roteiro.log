@@ -1,0 +1,195 @@
+comando: /roteiro canais/livros/videos/2026-12-06
+🔧 Bash {"command": "cd canais/livros/videos/2026-12-06 && ls && cat estado.json && cat pautas.json | head -60"}
+🔧 Bash {"command": "cat 01-pauta.md | head -40; ls ..; ls ../../"}
+💬 Pauta 2 = Sapiens. Pesquisador primeiro.
+🔧 Agent {"subagent_type": "pesquisador-livros", "description": "Dossiê Sapiens", "prompt": "Etapa 2 (dossiê). Pasta: /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06. Pauta es
+💬 Aguardando o pesquisador terminar o dossiê.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/briefing.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/historico.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/01-pauta.md"}
+🔧 WebSearch {"query": "Sapiens Uma breve história da humanidade L&PM tradução Janaína Marcoantonio páginas ISBN", "mode": "standard"}
+🔧 WebSearch {"query": "Darshana Narayanan \"The Dangerous Populist Science of Yuval Noah Harari\" Current Affairs", "mode": "standard"}
+🔧 WebSearch {"query": "Galen Strawson Sapiens review Guardian \"Harari\" Sapiens critique", "mode": "standard"}
+🔧 WebSearch {"query": "Graeber Wengrow Dawn of Everything Harari Sapiens agricultural revolution critique archaeologists", "mode": "standard"}
+🔧 WebFetch {"url": "https://www.companhiadasletras.com.br/livro/9788535933925/sapiens-nova-edicao", "prompt": "Extract: título, autor, tradutor, páginas, data de publicação, ISBN, selo/editora, sinopse. Also not
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Sapiens:_A_Brief_History_of_Humankind", "prompt": "Extract: original publication (Hebrew 2011, Dvir), English 2014 (Harvill Secker/Harper), sales figures with da
+🔧 WebFetch {"url": "https://currentaffairs.org/2022/07/the-dangerous-populist-science-of-yuval-noah-harari", "prompt": "List the specific factual claims Narayanan says Harari gets wrong (e.g., Neanderthals, hunt
+🔧 WebFetch {"url": "https://acquiaprod.middleeasteye.net/node/275271", "prompt": "Summarize what Graeber says specifically about Harari's Sapiens, with date and context."}
+❌ getaddrinfo ENOTFOUND acquiaprod.middleeasteye.net
+🔧 WebFetch {"url": "https://www.theguardian.com/books/2014/sep/11/sapiens-brief-history-humankind-yuval-noah-harari-review", "prompt": "Give Strawson's specific criticisms of Sapiens (examples of carelessness, e
+❌ Claude Code is unable to fetch from www.theguardian.com
+🔧 WebFetch {"url": "https://www.newyorker.com/magazine/2020/02/17/yuval-noah-harari-gives-the-really-big-picture", "prompt": "Extract facts about Sapiens: origin (lectures, Hebrew University, 2011), sales number
+❌ Claude Code is unable to fetch from www.newyorker.com
+🔧 WebSearch {"query": "Graeber Harari Sapiens Göbekli Tepe \"Sapiens\" Middle East Eye Graeber vs Harari agricultural revolution", "mode": "standard"}
+🔧 WebFetch {"url": "https://www.ihu.unisinos.br/images/stories/cadernos/ideias/329cadernosihuideias.pdf", "prompt": "Who is the author, title, date, and what are the main criticisms of Sapiens in this caderno? P
+🔧 WebFetch {"url": "https://www.middleeasteye.net/node/275271", "prompt": "What does the article say about Harari's Sapiens versus Graeber/Wengrow? Date, author, specific claims. Paraphrase."}
+🔧 WebFetch {"url": "https://www.newenglishreview.org/articles/a-response-to-yuval-hararis-sapiens-a-brief-history-of-humankind/", "prompt": "Who is Hallpike, date, and what specific factual/scholarly errors in S
+🔧 WebFetch {"url": "https://www.wsj.com/articles/book-review-sapiens-a-brief-history-of-humankind-by-yuval-noah-harari-1423261230", "prompt": "Charles Mann's specific criticisms and praise of Sapiens."}
+❌ Claude Code is unable to fetch from www.wsj.com
+🔧 WebSearch {"query": "Harari Sapiens \"wheat\" domesticated humans \"Agricultural Revolution\" \"history's biggest fraud\" quote", "mode": "standard"}
+🔧 WebFetch {"url": "https://www.inkl.com/news/sapiens-a-brief-history-of-humankind-by-yuval-noah-harari-review", "prompt": "Strawson's specific criticisms of Sapiens: examples of error/exaggeration, what he prai
+🔧 WebFetch {"url": "https://kottke.org/16/01/the-invention-of-farming", "prompt": "Show the Harari excerpt about wheat domesticating humans and farmers working harder; date and source."}
+🔧 WebSearch {"query": "Sapiens Harari Neanderthals interbreeding Pääbo 2010 Harari replaced genocide hypothesis revised edition critique", "mode": "standard"}
+🔧 WebSearch {"query": "Sapiens Harari resenha crítica historiador brasileiro \"Sapiens\" erros críticas arqueólogos Folha OR Piauí OR \"Estado de S. Paulo\"", "mode": "standard"}
+🔧 WebFetch {"url": "https://activehistory.ca/2019/08/sapiens/", "prompt": "Author (name, affiliation), date, and specific critiques of Sapiens (foraging vs farming, egalitarianism, evidence, errors). Paraphrase 
+🔧 WebFetch {"url": "https://www.gazetadopovo.com.br/ideias/o-que-voce-precisa-saber-sobre-yuval-harari-autor-de-sapiens-e-homo-deus-avtgego36fa0ki39rkzw31uil/", "prompt": "Author, date, key facts about Harari an
+🔧 WebFetch {"url": "https://www.companhiadasletras.com.br/livro/9786559213016/sapiens-edicao-comemorativa-de-10-anos", "prompt": "Ficha: tradutor, páginas, data, ISBN, o que a edição traz de novo."}
+🔧 WebFetch {"url": "https://ihu.unisinos.br/169-noticias-2015/540893-nosso-dna-ainda-acha-que-estamos-na-savana-africana-diz-professor-de-historia-israelense", "prompt": "Source of interview, date, Harari's clai
+🔧 WebFetch {"url": "https://www.skoob.com.br/book/691107", "prompt": "Ficha: editora, ano, páginas, ISBN, tradutor, edição."}
+🔧 WebSearch {"query": "lpm-editores.com.br Sapiens Uma breve história da humanidade Yuval Noah Harari L&PM Pocket OR \"L&PM Editores\"", "mode": "standard"}
+🔧 WebSearch {"query": "Sapiens Harari Companhia das Letras 2020 passou para Companhia das Letras saída L&PM nova tradução Jorio Dauster", "mode": "standard"}
+🔧 WebSearch {"query": "Harari Sapiens Hebrew University lectures history of humankind Hebrew 2011 million copies sold 2020 New Yorker Ian Parker \"Gunn\"", "mode": "standard"}
+🔧 WebFetch {"url": "https://www.companhiadasletras.com.br/blogDaCompanhia/Post/5323/sapiens-na-companhia-das-letras", "prompt": "Date and content of announcement: Sapiens new home at Companhia das Letras, transl
+🔧 WebFetch {"url": "https://www.companhiadasletras.com.br/9786559213016-sapiens-–-edicao-comemorativa-de-10-anos-4439/p", "prompt": "Ficha: páginas, data, ISBN, tradutor, prefácio, posfácio."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Yuval_Noah_Harari", "prompt": "Birth date/place, PhD (Oxford, year, advisor Steven Gunn), Hebrew University position, books list with years, sales figures with s
+🔧 WebFetch {"url": "https://blog.companhiadasletras.com.br/sapiens-na-companhia-das-letras/", "prompt": "Date and content of announcement: Sapiens new home at Companhia das Letras, translator, previous publisher
+🔧 WebFetch {"url": "https://zenodo.org/records/5907061/files/Scheidel%20on%20Graeber%20and%20Wengrow.pdf", "prompt": "Does Scheidel mention Harari or Sapiens? What does he say about the 'agricultural revolution'
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/02-dossie.md", "content": "# Dossiê — Sapiens (Yuval Noah Harari) — Marca-Página — 06/12/2026\n\nPauta:
+💬 Escrevi o dossiê em `/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/02-dossie.md`. Várias críticas ainda precisam ser conferidas no texto original antes do roteiro, porque o Guardian, o WSJ, o New Yorker e outros sites bloquearam a leitura.
+
+**Correção importante da pauta.** A edição de referência hoje é a da Companhia das Letras, não a da L&PM.
+- **L&PM (2015):** primeira edição brasileira, tradução de Janaína Marcoantonio, 464 páginas, ISBN 978-85-254-3218-6. Uma matéria do O Globo de 2015 fala em 418 páginas.
+- **Companhia das Letras (fim de 2020):** nova 
+🔧 Agent {"subagent_type": "roteirista-livros", "description": "Roteiro Sapiens", "prompt": "Pasta: /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06. Pauta nº 2 (Sapiens). nota
+💬 O dossiê está pronto e o roteirista está escrevendo o roteiro. Aguardo o aviso de que terminou para seguir com a checagem.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/02-dossie.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/01-pauta.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/briefing.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/historico.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/estado.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/.claude/commands/roteiro.md"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/roteiro.json", "content": "{\n  \"titulo_provisorio\": \"Sapiens: o que Harari prova e o que ele só con
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/03-roteiro.md", "content": "# Roteiro — Sapiens (Yuval Noah Harari) — Marca-Página — dom 06/12/2026 17h
+💬 Escrevi o roteiro de Sapiens: 10 blocos, cerca de 2.080 palavras, mais ou menos 13 min 50 s a 150 palavras por minuto. As contagens são estimadas, não rodei nenhum contador. Não mexi no `estado.json` nem rodei nenhum script.
+
+**Formato**
+- **Bloco 1:** tem 118 palavras. Abre com a frase de choque: "Em Sapiens, Harari diz que o trigo domesticou a humanidade. Não o contrário." Em seguida vem o trecho em tom de trailer, com os críticos chamando o livro de sensacionalista e de entretenimento com cara de informação. Depois a pergunta do título, e a primeira chamada só aparece depois dos 20 segundos
+🔧 Agent {"subagent_type": "checador", "description": "Checar roteiro Sapiens", "prompt": "Pasta: /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06. Cheque cada afirmação de 03-
+💬 O checador está conferindo o roteiro. Aguardo o resultado.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/03-roteiro.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/02-dossie.md"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Sapiens:_A_Brief_History_of_Humankind", "prompt": "Extract exactly: English publication year(s) and the self-published title From Animals into Gods; Wenjin prize
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Dawn_of_Everything", "prompt": "Does the page say Harari/Sapiens is a target of the book? Göbekli Tepe? Duration of agriculture adoption (3000 years)? Scheid
+🔧 WebFetch {"url": "https://www.theguardian.com/books/2014/sep/11/sapiens-brief-history-humankind-yuval-noah-harari-review", "prompt": "Quote Strawson's sentences about \"carelessness, exaggeration and sensation
+❌ Claude Code is unable to fetch from www.theguardian.com
+🔧 WebFetch {"url": "https://www.newyorker.com/magazine/2020/02/17/yuval-noah-harari-gives-the-really-big-picture", "prompt": "Find Steven Gunn quote about no one being an expert on the history of everyone / long
+❌ Claude Code is unable to fetch from www.newyorker.com
+🔧 WebSearch {"query": "Graeber Wengrow Dawn of Everything Göbekli Tepe Harari Sapiens \"Garden of Eden\" wheat serpent", "mode": "standard"}
+🔧 WebSearch {"query": "Strawson Guardian Sapiens review \"carelessness, exaggeration and sensationalism\" \"engaging, informative\" 15,000 years ago forager", "mode": "standard"}
+🔧 WebSearch {"query": "Ian Parker New Yorker Harari Steven Gunn \"nobody is an expert\" history of everyone Sapiens \"critical neglect\"", "mode": "standard"}
+🔧 WebSearch {"query": "Sapiens Companhia das Letras Jorio Dauster \"maior fraude da história\" \"domesticou\" trigo trecho", "mode": "standard"}
+🔧 WebFetch {"url": "https://www.middleeasteye.net/node/275271", "prompt": "Does the article say Graeber and Wengrow name Harari/Sapiens, compare wheat story to Garden of Eden with wheat as serpent, mention Göbek
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/roteiro.json", "limit": 60}
+🔧 WebSearch {"query": "Charles C. Mann Wall Street Journal Sapiens review \"dorm-room\" Harari Mann profession author 1491", "mode": "standard"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/04-checagem.md", "content": "# Checagem — Sapiens (Harari) — Marca-Página — dom 06/12/2026\n\n## Veredi
+💬 **Veredito: CORRIGIR.** Escrevi `/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/04-checagem.md`, com a tabela de 38 afirmações e a lista de correções.
+
+Guardian, New Yorker, WSJ e New English Review bloquearam a leitura. Essas críticas ficaram confirmadas só pela Wikipedia e por agregadores, então o roteiro precisa manter a atribuição ("segundo...") e não pôr as frases como citação literal na tela.
+
+O que o roteirista precisa corrigir:
+
+1. **Bloco 6, Jardim do Éden com o trigo como serpente.** Remover. Nenhuma fonte lida confirma essa atribuição a Graeber e W
+🔧 Agent {"subagent_type": "roteirista-livros", "description": "Corrigir roteiro Sapiens", "prompt": "Pasta: /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06. Volta 1 de correç
+💬 O roteirista está aplicando as correções do checador. Aguardo o resultado.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/04-checagem.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/03-roteiro.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/roteiro.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/historico.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/estado.json"}
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/roteiro.json", "old_string": "Em Sapiens, Harari diz que o trigo domesticou a hum
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/roteiro.json", "old_string": "Daí a frase famosa: não fomos nós que domesticamos 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/roteiro.json", "old_string": "O livro mira justamente esse tipo de narrativa, e H
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/roteiro.json", "old_string": "O historiador Charles Mann, no The Wall Street Jour
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/roteiro.json", "old_string": "Começando pelo Strawson. Numa resenha no The Guardi
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/roteiro.json", "old_string": "Segundo um perfil publicado na revista The New York
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/roteiro.json", "old_string": "E se você gosta de ver um best-seller passando pela
+💬 Agora o mesmo no 03-roteiro.md.
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/03-roteiro.md", "old_string": "Em Sapiens, Harari diz que o trigo domesticou a hu
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/03-roteiro.md", "old_string": "Daí a frase famosa: não fomos nós que domesticamos
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/03-roteiro.md", "old_string": "O livro mira justamente esse tipo de narrativa, e 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/03-roteiro.md", "old_string": "O historiador Charles Mann, no The Wall Street Jou
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/03-roteiro.md", "old_string": "Começando pelo Strawson. Numa resenha no The Guard
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/03-roteiro.md", "old_string": "Segundo um perfil publicado na revista The New Yor
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/03-roteiro.md", "old_string": "E se você gosta de ver um best-seller passando pel
+💬 Agora os cabeçalhos, as contagens dos blocos e a lista de mudanças.
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/03-roteiro.md", "old_string": "**Contagem:** cerca de 2.080 palavras, 10 blocos. 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/03-roteiro.md", "old_string": "## Bloco 9 — O que é discutível (cerca de 250 pala
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/03-roteiro.md", "old_string": "## Bloco 6 — O contra-ataque (cerca de 240 palavra
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/03-roteiro.md", "old_string": "7. Ficaram de fora por orientação: números de vend
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/03-roteiro.md", "old_string": "O roteiro usa as duas como paráfrase com aspas imp
+💬 Apliquei as correções 1–9, 11 e 12 da volta 1 em `03-roteiro.md` e em `roteiro.json`. Os dois têm agora o mesmo texto falado. Não rodei nenhum validador. Revisei cada edição e nenhuma acrescentou aspas duplas dentro dos textos do JSON, então o formato continua o mesmo.
+
+**O que mudou:**
+1. **Bloco 6, Éden e serpente:** saiu a comparação com o Jardim do Éden, que não tinha fonte lida.
+2. **Bloco 6, Harari:** em vez de "alvo", agora "o livro rebate narrativas populares sobre a origem da agricultura e da desigualdade, e Harari é citado entre os autores desse tipo de narrativa".
+3. **Bloco 6, Göbe
+💬 Segunda checagem (rápida) e originalidade em paralelo.
+🔧 Agent {"subagent_type": "checador", "description": "Rechecar roteiro Sapiens", "prompt": "Pasta: /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06. Segunda checagem: confirme
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/04-checagem.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/roteiro.json"}
+🔧 Agent {"subagent_type": "guardiao-originalidade", "description": "Originalidade Sapiens", "prompt": "Pasta: /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06. Avalie roteiro.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/02-dossie.md"}
+💬 A segunda checagem e a análise de originalidade estão rodando em paralelo. Aguardo os dois resultados.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/03-roteiro.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/historico.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/04-checagem.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/roteiro.json"}
+🔧 WebSearch {"query": "dummy", "mode": "standard"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos"}
+❌ EISDIR: illegal operation on a directory, read '/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos'
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/pautas.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/01-pauta.md"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/05-originalidade.md", "content": "# Originalidade — Sapiens (Harari) — Marca-Página — dom 06/12/2026\n\
+💬 **Semáforo: 🟡 ajustar.** Escrevi `/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/05-originalidade.md`. Não atualizei o `resumo_originalidade` do `roteiro.json`, que continua "PROVISÓRIO".
+
+**Resumo:** a estrutura e o veredito são claros, mas a opinião ainda é do roteirista. A crítica vem quase toda de Wikipédia e agregadores. O molde "o que prova / o que não prova" já saiu em Pai Rico e Kahneman.
+
+**Notas**
+- **Variação: 6.** A ordem dos blocos difere do tribunal de Dom Casmurro e do placar de Kahneman. O miolo e o título lembram Pai Rico.
+- **Valor próprio: 
+💬 Aguardo a segunda checagem terminar antes de mandar a volta de originalidade, para o roteirista não editar o arquivo enquanto ele é lido.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/04-checagem.md", "content": "# Checagem (segunda volta) — Sapiens (Harari) — Marca-Página — dom 06/12/2
+💬 **Veredito: CORRIGIR.** Sobrescrevi `/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/04-checagem.md` com o resultado.
+
+Das 13 correções da primeira checagem, 11 estão aplicadas no texto de `roteiro.json`. Faltam duas, ambas mecânicas e sem risco factual:
+- **Bloco 1:** continua sem o pedido de comentário. A chamada de abertura só tem inscrição e like.
+- **`resumo_checagem` e `semaforo`:** seguem como "PROVISÓRIO" e "🟡".
+
+As novas frases dos blocos 1, 5, 6, 9 e 10 têm base no dossiê. Há duas ressalvas leves, ambas opcionais:
+- **Bloco 6:** "Göbekli Tepe incluíd
+🔧 Agent {"subagent_type": "roteirista-livros", "description": "Volta originalidade e fechamento", "prompt": "Pasta: /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06. Leia 05-o
+💬 O roteirista está aplicando a volta de originalidade e fechando os campos do `roteiro.json`. Quando terminar, confiro as três chamadas de engajamento e o nicho, e atualizo o `estado.json`.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/05-originalidade.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/04-checagem.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/03-roteiro.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/roteiro.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/02-dossie.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/estado.json"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/videos/2026-12-06/roteiro.json", "content": "{\n  \"titulo_provisorio\": \"Sapiens serve como primeiro livro sobre a huma
+💬 You've hit your 5-hour limit · resets 4:20pm (UTC)
+💬 You've hit your 5-hour limit · resets 4:20pm (UTC)
+
+=== resultado: success | turnos 4 | 5s | erro=False
+Aguardando o pesquisador terminar o dossiê.
+
+=== resultado: success | turnos 2 | 4s | erro=False
+O dossiê está pronto e o roteirista está escrevendo o roteiro. Aguardo o aviso de que terminou para seguir com a checagem.
+
+=== resultado: success | turnos 2 | 2s | erro=False
+O checador está conferindo o roteiro. Aguardo o resultado.
+
+=== resultado: success | turnos 2 | 4s | erro=False
+O roteirista está aplicando as correções do checador. Aguardo o resultado.
+
+=== resultado: success | turnos 3 | 4s | erro=False
+A segunda checagem e a análise de originalidade estão rodando em paralelo. Aguardo os dois resultados.
+
+=== resultado: success | turnos 1 | 1s | erro=False
+Aguardo a segunda checagem terminar antes de mandar a volta de originalidade, para o roteirista não editar o arquivo enquanto ele é lido.
+
+=== resultado: success | turnos 2 | 5s | erro=False
+O roteirista está aplicando a volta de originalidade e fechando os campos do `roteiro.json`. Quando terminar, confiro as três chamadas de engajamento e o nicho, e atualizo o `estado.json`.
+
+=== resultado: success | turnos 1 | 0s | erro=True
+You've hit your 5-hour limit · resets 4:20pm (UTC)
+codigo de saida: 1
