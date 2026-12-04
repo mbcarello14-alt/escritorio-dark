@@ -1,0 +1,119 @@
+comando: /roteiro canais/historia/videos/2026-12-06
+🔧 Bash {"command": "cd canais/historia/videos/2026-12-06 && ls && cat estado.json && cat pautas.json | head -60"}
+🔧 Agent {"subagent_type": "pesquisador-historia", "description": "Dossiê Chernobyl", "prompt": "Monte o dossiê (etapa 2) da pauta 1 do vídeo em /home/runner/work/escritorio-dark/escritorio-dark/canais/histori
+💬 Aguardando o pesquisador terminar o dossiê.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/01-pauta.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/pautas.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/estado.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/briefing.md"}
+🔧 WebFetch {"url": "https://pt.wikipedia.org/wiki/Acidente_nuclear_de_Chernobyl", "prompt": "Cronologia detalhada da noite de 25-26 abril 1986 com horários (teste, redução de potência, Dyatlov, AZ-5, explosões 0
+🔧 WebFetch {"url": "https://www.world-nuclear.org/information-library/safety-and-security/safety-of-plants/chernobyl-accident.aspx", "prompt": "Cronologia horária do acidente de Chernobyl 25-26 abril 1986, 134 c
+🔧 WebFetch {"url": "https://www.iaea.org/sites/default/files/publications/magazines/bulletin/bull282/28204743136.pdf", "prompt": "Resumo dos fatos e números sobre Goiânia 1987 césio-137 (data, atividade, vítimas
+🔧 WebSearch {"query": "acidente césio-137 Goiânia 13 setembro 1987 quatro mortos 249 contaminados CNEN Cápsula Instituto Goiano de Radioterapia", "mode": "standard"}
+🔧 WebFetch {"url": "http://world-nuclear.org/information-library/safety-and-security/safety-of-plants/chernobyl-accident", "prompt": "Cronologia da noite 25-26 abril 1986 (horários), 134 casos de síndrome aguda,
+🔧 WebFetch {"url": "https://goias.gov.br/saude/historia-do-cesio-137-em-goiania/", "prompt": "Cronologia do acidente do césio-137 em Goiânia: datas (13/09/1987, 29/09, Devair, Maria Gabriela Ferreira, Leide das 
+🔧 WebFetch {"url": "https://www.iaea.org/publications/3684/the-radiological-accident-in-goiania", "prompt": "Principais fatos do relatório AIEA sobre Goiânia 1987: atividade da fonte, número de pessoas monitorad
+🔧 WebFetch {"url": "https://www.unscear.org/unscear/en/chernobyl.html", "prompt": "Conclusões do UNSCEAR sobre Chernobyl: mortes, 134 casos, 28 mortes, câncer de tireoide casos e mortes, estimativas de mortes fu
+🔧 WebFetch {"url": "https://www.who.int/news-room/fact-sheets/detail/chernobyl-nuclear-accident", "prompt": "Principais números da OMS sobre Chernobyl: mortes, 4000, 9000, 134, 28, tireoide, evacuados, Forsmark.
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Goi%C3%A2nia_accident", "prompt": "Details: dates, Roberto Santos Alves, Wagner Mota Pereira, Devair Alves Ferreira, Gabriela Maria Ferreira, Leide das Neves Fer
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Chernobyl_disaster", "prompt": "Timeline with times: Akimov, Toptunov, Dyatlov, Pravik, Kibenok, Tishchura, Khmel, Legasov, Shcherbina, Forsmark 28 April, Gorbac
+❌ No data for 30s. The site or this network isn't answering.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/02-dossie.md", "content": "# Dossiê — Chernobyl: a noite em que o reator explodiu e o segredo (Ouro &
+💬 O dossiê está gravado, mas as fontes primárias (AIEA/INSAG-7, UNSCEAR, OMS, relatório CNEN) deram erro 402/403 ou não responderam. Os números vêm da World Nuclear Association, da Wikipedia (pt e en) e do governo de Goiás, que citam essas fontes. O checador precisa conferir os itens marcados "médio" nas fontes primárias antes do roteiro final.
+
+O arquivo traz a linha do tempo de 25/04 a 28/04 (com a noite minuto a minuto) e a de Goiânia em 1987. Também tem 12 fatos-chave, tabelas de números, personagens, controvérsias, ganchos, estrutura sugerida e material visual.
+
+**Pontos disputados, todos m
+🔧 Agent {"subagent_type": "roteirista-historia", "description": "Roteiro Chernobyl", "prompt": "Escreva o roteiro da pauta 1 (Chernobyl + ponte com césio-137 de Goiânia) em /home/runner/work/escritorio-dark/e
+💬 Aguardando o roteirista.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/02-dossie.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/01-pauta.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/estado.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/briefing.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/historico.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/.claude/commands/roteiro.md"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/roteiro.json", "content": "{\n  \"titulo_provisorio\": \"Chernobyl: o botão de emergência que explodi
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/roteiro.json", "old_string": "um pó azul que brilhava no escuro mostrou", "new_
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/roteiro.json", "old_string": "Uma coisa bonita, misteriosa, que brilha no escur
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/roteiro.json", "old_string": "A cidade se chamava Pripyat. Ela existia por caus
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/roteiro.json", "old_string": "E enquanto isso, a poucos quilômetros dali, uma c
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/roteiro.json", "old_string": "Em poucas horas, a cidade estava vazia.", "new_st
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/roteiro.json", "old_string": "Só que dentro daquela peça tinha uma cápsula com 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/roteiro.json", "old_string": "quando já havia gente doente pela cidade.\"", "ne
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/roteiro.json", "old_string": "sem saber o tamanho do risco que estão enfrentand
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/roteiro.json", "old_string": "o Brasil ia ter a sua própria versão", "new_strin
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/roteiro.json", "old_string": "E o inverno nem foi o maior culpado.\"", "new_str
+💬 Agora o 03-roteiro.md com o mesmo texto.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/roteiro.json"}
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/roteiro.json", "old_string": "E lá embaixo, em meio aos destroços, a primeira e
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/roteiro.json", "old_string": "Duas pessoas morreram logo na primeira noite, na 
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/03-roteiro.md", "content": "# Roteiro — Ouro & Império — domingo 06/12/2026, 16h\n\n**Título provisór
+💬 O roteiro da pauta 1 (Chernobyl com a ponte para o césio-137 de Goiânia) está pronto, em 12 blocos. Tem cerca de 2.480 palavras, uns 16 min e 30 s de narração, dentro do alvo de 12 a 20 min. Contei as palavras de cabeça, sem ferramenta, então o número é aproximado. Ninguém checou os fatos ainda: isso fica com o checador.
+
+**Título provisório:** "Chernobyl: o botão de emergência que explodiu o reator". Segue o molde de contradição que funcionou no vídeo de Napoleão.
+
+**Tese:** o reator explodiu por um defeito de projeto somado a decisões ruins. O que virou tragédia foi o tempo que a informação 
+🔧 Agent {"subagent_type": "checador", "description": "Checar roteiro Chernobyl", "prompt": "Cheque o roteiro em /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06 (03-roteiro.
+💬 Aguardando o checador.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/03-roteiro.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/02-dossie.md"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Chernobyl_disaster", "prompt": "Give exact times and facts for 25-26 April 1986: when power reduction began (01:06 25 April?), when 50% reached, when ECCS disabl
+🔧 WebFetch {"url": "http://world-nuclear.org/information-library/safety-and-security/safety-of-plants/chernobyl-accident", "prompt": "Extract: timing of test and power reduction on 25 April, Kiev grid delay, 23:
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Goi%C3%A2nia_accident", "prompt": "Verify: date 13 Sept 1987, names of scavengers, Devair, cesium amount 93 g, blue glow, Leide age 6 and whether she ate the pow
+🔧 WebFetch {"url": "https://world-nuclear.org/information-library/appendices/chernobyl-accident-appendix-1-sequence-of-events", "prompt": "Give times for 25 April: when power reduction began, when it reached hal
+🔧 WebFetch {"url": "https://pt.wikipedia.org/wiki/Acidente_nuclear_de_Chernobyl", "prompt": "Extrair: horário em que a redução de potência começou em 25 de abril, horário previsto do teste (14h15?), pedido de Ki
+🔧 WebFetch {"url": "https://goias.gov.br/saude/historia-do-cesio-137-em-goiania/", "prompt": "Verificar: 112.800 monitoradas, 249 contaminadas, 3.500 m³, Abadia de Goiás 23 km, 14 levados ao Marcílio Dias, 29 de
+🔧 WebSearch {"query": "UNSCEAR 2008 Chernobyl thyroid cancer cases 15 deaths 2005 later 2018 19,000 cases", "mode": "standard"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/04-checagem.md", "content": "# Checagem — Chernobyl + Goiânia (Ouro & Império, dom 06/12/2026, 16h)\n
+💬 **Veredito: CORRIGIR.** Gravei `04-checagem.md` em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/04-checagem.md`.
+
+Não consegui acessar as fontes primárias (INSAG-7, UNSCEAR 2008, relatórios de Goiânia). Conferi contra WNA, Wikipedia en e pt, a página do governo de Goiás e a ONU. Não abri o `roteiro.json`, então a checagem cobre só o `03-roteiro.md`. A correção 17 pede que o `roteiro.json` receba as mesmas mudanças.
+
+Principais correções:
+
+1. **"Dezessete meses" está errado.** De 26/04/1986 a 13/09/1987 são 16 meses e 18 dias. Troque por "pouco mais de de
+🔧 SendMessage {"to": "a80a6f6f8d9a90429", "summary": "Aplicar correções do checador", "message": "O checador devolveu CORRIGIR. Leia 04-checagem.md na pasta do vídeo e aplique TODAS as correções (1–17) em 03-roteir
+💬 Aguardando o roteirista aplicar as correções.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/04-checagem.md"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/roteiro.json", "content": "{\n  \"titulo_provisorio\": \"Chernobyl: o botão de emergência que deu o e
+💬 Agora o 03-roteiro.md com o mesmo texto e a lista de mudanças.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/03-roteiro.md", "content": "# Roteiro — Ouro & Império — domingo 06/12/2026, 16h (versão 2, após chec
+💬 Apliquei as 17 correções do checador, e o `03-roteiro.md` e o `roteiro.json` estão com o mesmo texto. O roteiro ainda precisa da nova checagem e do guardião de originalidade. Não rodei nenhum validador no `roteiro.json`.
+
+**Principais mudanças:**
+- **Tempo entre os desastres:** "dezessete meses" virou "pouco mais de dezesseis meses" no bloco 1, no bloco 9 e na tese.
+- **Horários:**
+  - Bloco 2: saíram os horários da redução de potência e do teste. Ficou "ao longo do dia 25, o reator foi levado à metade da potência" e "previsto para a tarde, no turno do dia".
+  - Bloco 4: saiu a faixa de alarme
+🔧 Agent {"subagent_type": "checador", "description": "Rechecar roteiro (volta 1)", "prompt": "Segunda checagem do roteiro em /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06
+💬 Aguardando a segunda checagem.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/03-roteiro.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/04-checagem.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/02-dossie.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/roteiro.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/historico.md"}
+🔧 WebSearch {"query": "Fundação Leide das Neves Ferreira FUNLEIDE extinta Superintendência Leide das Neves Ferreira SULEIDE", "mode": "standard"}
+🔧 WebFetch {"url": "https://goias.gov.br/saude/historia-do-cesio-137-em-goiania/", "prompt": "O que diz sobre a Fundação Leide das Neves Ferreira (Funleide) e a Superintendência Leide das Neves Ferreira (Suleide
+🔧 WebSearch {"query": "Superintendência Leide das Neves Ferreira Suleide Goiás césio-137 antiga Funleide", "mode": "standard"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/04-checagem.md", "content": "# Checagem (volta 2) — Chernobyl + Goiânia (Ouro & Império, dom 06/12/20
+💬 You've hit your 5-hour limit · resets 4:20pm (UTC)
+💬 You've hit your 5-hour limit · resets 4:20pm (UTC)
+
+=== resultado: success | turnos 3 | 4s | erro=False
+Aguardando o pesquisador terminar o dossiê.
+
+=== resultado: success | turnos 2 | 4s | erro=False
+Aguardando o roteirista.
+
+=== resultado: success | turnos 2 | 2s | erro=False
+Aguardando o checador.
+
+=== resultado: success | turnos 2 | 3s | erro=False
+Aguardando o roteirista aplicar as correções.
+
+=== resultado: success | turnos 2 | 2s | erro=False
+Aguardando a segunda checagem.
+
+=== resultado: success | turnos 1 | 0s | erro=True
+You've hit your 5-hour limit · resets 4:20pm (UTC)
+codigo de saida: 1
