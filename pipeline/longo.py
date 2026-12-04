@@ -472,6 +472,10 @@ def avancar(pasta: Path) -> str:
                        + ("".join(f"\n⚠️ {T.esc(a)}" for a in pub.get("avisos", []))))
         E.registrar_msgs(ids[:1], pasta, "longo_video")
         etapa = "aguardando_aprovacao_longo"
+        from .seguir import ligado
+        if ligado():   # piloto automático: agenda sozinho
+            agendar(pasta)
+            etapa = ler(pasta).get("etapa", etapa)
     return etapa
 
 

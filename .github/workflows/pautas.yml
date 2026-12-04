@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 env:
   TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -55,3 +56,9 @@ jobs:
       - name: Avisar erro
         if: failure()
         run: python -m pipeline.bot erro ""
+
+      - name: Piloto automático (próximas etapas)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -m pipeline.seguir || true

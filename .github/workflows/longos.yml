@@ -17,6 +17,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: longos
@@ -137,3 +138,9 @@ jobs:
       - name: Salvar
         if: always()
         run: .github/scripts/salvar.sh "longos - ${{ inputs.acao || 'rodada' }}"
+
+      - name: Piloto automático (próximas etapas)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -m pipeline.seguir || true

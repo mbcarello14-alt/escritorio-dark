@@ -50,3 +50,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run producao.yml -f pasta="${{ steps.entrega.outputs.produzir }}"
+
+      - name: Piloto automático (próximas etapas)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -m pipeline.seguir || true

@@ -80,6 +80,11 @@ def enviar_pautas(pastas: list[Path]) -> None:
         ids = T.enviar("\n".join(linhas))
         E.registrar_msgs(ids, pasta, "pauta")
         E.salvar_estado(pasta, etapa="aguardando_escolha")
+        from . import seguir as S
+        if S.ligado():   # piloto automático: vai com a ideia 1 (a mais bem avaliada)
+            E.salvar_estado(pasta, etapa="roteiro", ideia=1, nota_miguel="")
+            T.enviar(f"🤖 {_cabecalho(pasta)}: piloto automático escolheu a <b>ideia 1</b>. O roteiro já está sendo escrito.")
+            S.anotar("agentes.yml", comando=f"/roteiro {E.rel(pasta)}", pos="enviar-roteiro")
 
 
 def enviar_roteiro(pasta: Path) -> None:
@@ -99,6 +104,11 @@ def enviar_roteiro(pasta: Path) -> None:
                     "engraçado e tira a parte do Egito\").</i>")
     E.registrar_msgs(ids, pasta, "roteiro")
     E.salvar_estado(pasta, etapa="aguardando_aprovacao")
+    from . import seguir as S
+    if S.ligado():   # piloto automático: aprova e segue para a produção
+        E.salvar_estado(pasta, etapa="producao_json")
+        T.enviar(f"🤖 {_cabecalho(pasta)}: roteiro aprovado no piloto automático. Indo para a produção.")
+        S.anotar("agentes.yml", comando=f"/producao {E.rel(pasta)}", pos="enviar-blocos")
 
 
 def enviar_sugestoes_longo(canal: str, rodada: str = "") -> None:
@@ -119,6 +129,13 @@ def enviar_sugestoes_longo(canal: str, rodada: str = "") -> None:
                    f"{ops}\n\nResponda com o <b>número</b> (pode acrescentar um foco: “2, foca no cotidiano”) ou mande outro tema.")
     E.registrar_msgs(ids[:1], arq.parent, "longo_sugestao", canal=canal)
     d["enviado_em"] = datetime.now(timezone.utc).isoformat()
+    from . import seguir as S
+    if S.ligado() and d.get("opcoes") and not d.get("escolhido"):   # piloto automático: tema 1
+        from . import longo as L
+        d["escolhido"] = d["opcoes"][0]["tema"]
+        nova = L.criar(canal, d["escolhido"])
+        T.enviar(f"🤖 Piloto automático escolheu o tema 1: <b>{esc(d['escolhido'])}</b>. O plano já está sendo feito.")
+        S.anotar("agentes.yml", comando=f"/longo-plano {L.rel(nova)}", pos="enviar-plano-longo")
     arq.write_text(_json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
@@ -137,6 +154,11 @@ def enviar_plano_longo(pasta: Path) -> None:
     ids = T.enviar(texto)
     E.registrar_msgs(ids[:1], pasta, "longo_plano")
     L.salvar(pasta, etapa="aguardando_plano")
+    from . import seguir as S
+    if S.ligado():
+        L.salvar(pasta, etapa="escrevendo")
+        T.enviar("🤖 Plano aprovado no piloto automático: os blocos começam a ser escritos.")
+        S.anotar("longos.yml", acao="escrever", pasta=L.rel(pasta))
 
 
 def _narra_sozinho(pasta: Path) -> bool:
