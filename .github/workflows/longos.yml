@@ -125,7 +125,9 @@ jobs:
 
       - name: Agendar (depois do "aprovar")
         if: inputs.acao == 'agendar'
-        run: python -m pipeline.longo agendar "${{ inputs.pasta }}"
+        run: |
+          git pull -q --rebase || true   # vê os horários que outras execuções já ocuparam
+          python -m pipeline.longo agendar "${{ inputs.pasta }}"
 
       - name: Cancelar
         if: inputs.acao == 'cancelar'
