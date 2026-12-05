@@ -1,0 +1,167 @@
+comando: /longo-escrever canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes 3
+🔧 Bash {"command": "cd canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes && cat estado.json && ls blocos 2>/dev/null; python3 -c \"\nimport json;p=json.load(open('plano.json'));print(json.du
+🔧 Bash {"command": "ls -la . blocos 2>&1 | head -30; tail -5 ../../../logs/20261205-025544-longoescrever.log"}
+💬 Nenhum bloco existe ainda; vou escrever os blocos 1–3. Chamo o roteirista de longos do canal.
+🔧 Agent {"description": "Escrever blocos 1-3 Dom Quixote", "subagent_type": "roteirista-longo-livros", "prompt": "Etapa 2 (/longo-escrever). Pasta: /home/runner/work/escritorio-dark/escritorio-dark/canais/liv
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/plano.json"}
+💬 O roteirista está escrevendo os blocos 1 a 3. Ainda não tenho o resultado e não vou adiantar nada até ele terminar. Depois disso, o checador confere cada bloco e eu rodo a validação.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/estado.json"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_01.json", "content": "{\n  \"n\": 1,\n  \"capitulo\": \
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_01.json", "old_string": "cavaleir
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_02.json", "content": "{\n  \"n\": 2,\n  \"capitulo\": \
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_03.json", "content": "{\n  \"n\": 3,\n  \"capitulo\": \
+💬 Escrevi os blocos 1 a 3 (Dom Quixote) em `/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/`. Cada um tem `capitulo`, `texto`, 4 `imagens` em inglês, `fontes` e `"checado": false`.
+
+- **`bloco_01.json`, "o fidalgo que leu demais":**
+  - A abertura é o fato curioso de que Cervantes não quer lembrar o nome da aldeia, seguido do engajamento calmo e do fio da noite.
+  - Traz o aviso de que o final será contado e um resumo da vida de Cervantes.
+  - Cobre a edição de 1605, Alonso Quijano, o armamento, Rocinante, Dulcineia e a
+💬 Antes de chamar o checador, valido o JSON e conto as palavras.
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && for i in 1 2 3; do python3 -c \"\nimport json,sys;d=json.load(open('canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervan
+❌ A variable in this command can't be checked before it runs
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && python3 -c \"\nimport json\nb='canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/'\nfor i in (1,2,3):\n    
+💬 Os JSONs são válidos. As contagens são 1613, 1440 e 1360 palavras, e o bloco 1 está em 129% de 1.250, no limite. Agora o checador confere os três blocos em paralelo.
+🔧 Agent {"description": "Checar bloco 1", "subagent_type": "checador", "prompt": "Confira os fatos do `texto` de /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-d
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_01.json"}
+🔧 Agent {"description": "Checar bloco 2", "subagent_type": "checador", "prompt": "Confira os fatos do `texto` de /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-d
+🔧 WebFetch {"url": "https://www.britannica.com/biography/Miguel-de-Cervantes", "prompt": "Birth date/place, Lepanto 1571 wound (left hand), captivity in Algiers (years, ransom), tax collector, imprisonment and w
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_02.json"}
+🔧 Agent {"description": "Checar bloco 3", "subagent_type": "checador", "prompt": "Confira os fatos do `texto` de /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-d
+💬 Os três checadores estão trabalhando nos blocos 1, 2 e 3. Espero os resultados antes de marcar qualquer bloco como checado.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_03.json"}
+🔧 WebFetch {"url": "https://www.gutenberg.org/cache/epub/996/pg996.txt", "prompt": "Chapter 1 and 2 details: opening line, household (housekeeper over forty, niece under twenty, lad), diet (lentils Fridays, mutt
+🔧 WebFetch {"url": "https://www.gutenberg.org/cache/epub/996/pg996.txt", "offset": 100000, "prompt": "Find Chapter I-IV text of Don Quixote (Ormsby translation). Report details: opening line, household (housekee
+🔧 WebSearch {"query": "Cervantes Lepanto 1571 left hand Algiers captive five years ransom 1580 Don Quixote prison Seville", "mode": "standard"}
+🔧 WebSearch {"query": "Britannica Cervantes \"Don Quixote\" conceived in prison Seville 1597 Robles January 1605 pirated editions Lisbon Valencia", "mode": "standard"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Don_Quixote", "prompt": "Publication 1605 details: Robles, date, rights sold, Lisbon/Valencia pirated editions, Cervantes age, conceived in prison, name Alonso Q
+💬 Vou conferir os pontos duvidosos no texto de Gutenberg.
+🔧 WebFetch {"url": "https://www.gutenberg.org/cache/epub/996/pg996.txt", "prompt": "From Part I of this Don Quixote text, report exactly (with chapter numbers): (1) chapter 8 windmills: what wind does, what happ
+🔧 WebFetch {"url": "https://www.gutenberg.org/cache/epub/996/pg996.txt", "prompt": "In Part I chapters 46-47 and 45: does Don Quixote get arrested by the Holy Brotherhood officers, or does the priest persuade th
+🔧 WebFetch {"url": "https://www.britannica.com/biography/Miguel-de-Cervantes/Publication-of-Don-Quixote", "prompt": "Does this page exist and what does it say about Cide Hamete Benengeli, interpolated tales, and
+🔧 WebFetch {"url": "https://www.gutenberg.org/cache/epub/996/pg996.txt", "offset": 150000, "prompt": "Find chapter VII and VIII of Part I (windmills). Report: chapter numbers present in this range, how much wind
+🔧 WebSearch {"query": "Don Quixote Part I chapter 19 \"Knight of the Sorry Figure\" Sancho \"worst figure\" torchlight teeth chapter XIX", "mode": "standard"}
+🔧 WebFetch {"url": "https://standardebooks.org/ebooks/miguel-de-cervantes-saavedra/don-quixote/john-ormsby/text/chapter-1-19", "prompt": "Where does Sancho name Don Quixote 'Knight of the Rueful Countenance' and
+🔧 WebFetch {"url": "https://standardebooks.org/ebooks/miguel-de-cervantes-saavedra/don-quixote/john-ormsby/text/chapter-1-22", "prompt": "At the end of the chapter, what do the galley slaves do to Don Quixote, S
+🔧 WebFetch {"url": "https://standardebooks.org/ebooks/miguel-de-cervantes-saavedra/don-quixote/john-ormsby/text/chapter-1-25", "prompt": "What does Quixote say about how many times he has seen Dulcinea? Does he 
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_03.md", "content": "# Checagem do bloco 03 (Dom Quix
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_01.md", "content": "# Checagem do bloco 01 — Dom Qui
+💬 Veredito: **CORREÇÕES**. A checagem está em `/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_03.md`. Não editei o bloco.
+
+Não consegui abrir os capítulos pelas fontes. O Britannica deu 403, e o Gutenberg 996 só devolveu o índice e a nota sobre A Galateia. Conferi pelo que conheço do texto de Cervantes (Parte I, caps. 6, 7, 9 e 26-52; Parte II, caps. 3 e 44). Antes de regravar, convém reabrir esses capítulos.
+
+Estes pontos precisam mudar:
+
+1. **Prisão:** Dom Quixote não é preso. O padre convence os oficiais de 
+💬 **Veredito: CORREÇÕES.** Não editei o bloco. A checagem completa está em `/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_01.md`.
+
+O texto do romance (Gutenberg #996, capítulos I a V) e a Wikipedia confirmaram a maior parte. A página principal da Britannica deu 403, então usei só resumos e a versão kids dela, vistos por busca. Não consegui confirmar na Britannica a prisão em Sevilha nem os detalhes de Robles e das edições de 1605. Para esses, usei a Wikipedia e outras fontes.
+
+Cervantes, Lepanto, Rocinante, Du
+💬 Bloco 3 voltou com correções. Mando ao roteirista agora; os blocos 1 e 2 ainda estão em checagem.
+🔧 SendMessage {"to": "a2d30d5649c35fb14", "message": "Volta 1 do bloco 3: o checador reprovou. Leia blocos/checagem_03.md na pasta do vídeo e corrija blocos/bloco_03.json aplicando os 12 pontos (prisão/padre conven
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_03.md"}
+🔧 SendMessage {"to": "a2d30d5649c35fb14", "message": "Depois do bloco 3, faça também a volta 1 do bloco 1: leia blocos/checagem_01.md e corrija blocos/bloco_01.json aplicando os 11 pontos (inclusive os opcionais; r
+💬 Os blocos 1 e 3 foram devolvidos ao roteirista com as correções do checador. Falta o veredito do bloco 2, e depois cada bloco corrigido volta ao checador.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_02.md", "content": "# Checagem do bloco 2 (Dom Quixo
+💬 Veredito: **CORREÇÕES**. Escrevi a checagem em `/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_02.md` e não editei o bloco.
+
+A ordem dos episódios e dos capítulos está certa: moinhos e biscainho (cap. 8), estalagem e bálsamo (16-17), rebanho (18), cortejo fúnebre (19), elmo de Mambrino (21), galeotes (22), Serra Morena (23-26). Conferi só alguns capítulos: o 7 e o 8 no Gutenberg 996, e o 19, o 22 e o 25 na tradução de Ormsby. O resto veio de memória. A Britannica, listada nas fontes, não confirma nenhum episó
+🔧 SendMessage {"to": "a2d30d5649c35fb14", "message": "Também faça a volta 1 do bloco 2: leia blocos/checagem_02.md e corrija blocos/bloco_02.json aplicando os 9 pontos (Triste Figura após o cortejo fúnebre; brisa/l
+💬 Mandei as correções do bloco 2 ao roteirista, que agora tem os três blocos para corrigir. Quando ele terminar, o checador reconfere cada bloco (volta 2 de no máximo 2).
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_03.json", "content": "{\n  \"n\": 3,\n  \"capitulo\": \
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_01.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_02.md"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_01.json", "content": "{\n  \"n\": 1,\n  \"capitulo\": \
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_02.json", "content": "{\n  \"n\": 2,\n  \"capitulo\": \
+💬 Corrigi a volta 1 dos três blocos. Todos continuam com `"checado": false`. Não validei o JSON nem contei as palavras, porque não tenho shell aqui.
+
+- **Bloco 3:** apliquei os 12 pontos da checagem.
+  - **Prisão e jaula:** o padre convence a Santa Irmandade de que Dom Quixote é louco, e ele não chega a ser preso. O encantamento acontece à noite, com mascarados e uma voz de profecia. Sancho desconfia e avisa o patrão.
+  - **Escrutínio:** entra como volta ao capítulo 6. A Galateia passa a ser romance pastoril, e Amadis é o primeiro livro de cavalaria impresso na Espanha e o melhor do gênero.
+  - 
+🔧 Bash {"command": "python3 -c \"\nimport json\nb='canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/'\nfor i in (1,2,3):\n    d=json.load(open(b+'bloco_0%d.json'%i));print(i,len(d['t
+🔧 Agent {"description": "Rechecar bloco 1", "subagent_type": "checador", "prompt": "Volta 2 (última). Releia blocos/bloco_01.json em /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_01.md"}
+🔧 Agent {"description": "Rechecar bloco 2", "subagent_type": "checador", "prompt": "Volta 2 (última). Releia blocos/bloco_02.json em /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_01.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_02.md"}
+🔧 Agent {"description": "Rechecar bloco 3", "subagent_type": "checador", "prompt": "Volta 2 (última). Releia blocos/bloco_03.json em /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_02.json"}
+💬 Os três blocos corrigidos têm 1418, 1340 e 1463 palavras, e o JSON continua válido. Os checadores estão fazendo a segunda e última conferência. Marco `checado: true` só nos blocos aprovados.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_03.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_03.json"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_01.md", "content": "# Checagem do bloco 01 — Dom Qui
+💬 **Veredito da volta 2: CORREÇÕES.** Dos 11 pontos, 10 foram corrigidos. Falta um ajuste de redação.
+
+**CORREÇÕES**
+1. Na frase da casa, restaure "anos" e o "e": "uma sobrinha com menos de vinte anos e um rapaz que cuidava do campo e das compras na praça". O texto atual diz "uma sobrinha com menos de vinte e um rapaz que cuidava do campo e das compras na praça". Na narração isso soa como "menos de vinte e um" (21 anos), e o original diz menos de vinte. A ambiguidade que o ponto 7 queria desfazer ficou pior.
+
+Com essa troca, o bloco está aprovado.
+
+Não achei erro novo. Reconferi os trechos reesc
+💬 Correção pequena e textual; aplico eu mesmo.
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos && grep -o \"sobrinha com menos de vinte[^.]*\" bloco_01.jso
+🔧 Bash {"command": "python3 - <<'E'\nimport json\np='bloco_01.json';d=json.load(open(p))\na=\"sobrinha com menos de vinte e um rapaz\"\nassert a in d['texto']\nd['texto']=d['texto'].replace(a,\"sobrinha com 
+💬 Bloco 1 está aprovado e marcado como checado. Aguardo os blocos 2 e 3.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_02.md", "content": "# Checagem do bloco 2 (Dom Quixo
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_03.md", "content": "# Checagem do bloco 03 (Dom Quix
+💬 **APROVADO**
+
+Os 12 pontos da Volta 1 foram corrigidos em `blocos/bloco_03.json`. Também foram resolvidos o item 13 ("vencido pela armação dos amigos") e o item 14 (o 3º prompt de imagem agora mostra o padre lendo). Não achei erro factual novo.
+
+Conferi tudo de memória do texto de Cervantes, sem reabrir os capítulos ao vivo. O Gutenberg 996 e o Britannica não deram acesso aos capítulos na Volta 1.
+
+Dois detalhes menores não impedem a aprovação:
+- O roteiro diz que os mascarados "entram no quarto" do cavaleiro. No livro é o palheiro da estalagem. "Entram onde o cavaleiro dorme" seria mais exato
+💬 **APROVADO**
+
+Conferi os 9 pontos da volta 1 contra o `bloco_02.json`. Todos foram corrigidos e não encontrei erro novo.
+
+1. O apelido "Cavaleiro da Triste Figura" agora vem depois do cortejo fúnebre, à luz das tochas (cap. 19).
+2. O texto diz "uma brisa" e "a lança se parte" (cap. 8).
+3. O duelo com o biscainho é interrompido pelo narrador, e a promessa de voltar "daqui a pouco" saiu.
+4. O cortejo traz "cavaleiro ferido ou morto levado à força" e o fidalgo morto de febre a caminho de Segóvia.
+5. Os galeotes quebram a bacia a pancadas (cap. 22), e a frase "dali em diante" saiu.
+6. O manteament
+🔧 Bash {"command": "python3 - <<'E'\nimport json,re\np='bloco_03.json';d=json.load(open(p))\nprint(re.findall(r\"[^.]*entram no quarto[^.]*\\.\",d['texto']))\nE"}
+🔧 Bash {"command": "python3 - <<'E'\nimport json\np='bloco_03.json';d=json.load(open(p))\na=\"entram no quarto do cavaleiro, enquanto ele dorme,\"\nassert a in d['texto']\nd['texto']=d['texto'].replace(a,\"e
+💬 Escrevi e chequei os blocos 1 a 3 de Dom Quixote, e os três estão com `"checado": true`. O `python -m pipeline.longo validar` retornou OK.
+
+- **Bloco 1:** teve 1 volta de correção do checador. Depois dela, o checador pediu só um ajuste de redação ("menos de vinte anos e um rapaz"), que apliquei eu mesmo.
+- **Bloco 2:** teve 1 volta de correção e foi aprovado na segunda conferência.
+- **Bloco 3:** teve 1 volta de correção e foi aprovado na segunda conferência. O checador sugeriu trocar "entram no quarto" por "entram onde o cavaleiro dorme", e apliquei.
+
+As observações do checador estão em `bloc
+
+=== resultado: success | turnos 4 | 8s | erro=False
+O roteirista está escrevendo os blocos 1 a 3. Ainda não tenho o resultado e não vou adiantar nada até ele terminar. Depois disso, o checador confere cada bloco e eu rodo a validação.
+
+=== resultado: success | turnos 6 | 10s | erro=False
+Os três checadores estão trabalhando nos blocos 1, 2 e 3. Espero os resultados antes de marcar qualquer bloco como checado.
+
+=== resultado: success | turnos 3 | 6s | erro=False
+Os blocos 1 e 3 foram devolvidos ao roteirista com as correções do checador. Falta o veredito do bloco 2, e depois cada bloco corrigido volta ao checador.
+
+=== resultado: success | turnos 2 | 3s | erro=False
+Mandei as correções do bloco 2 ao roteirista, que agora tem os três blocos para corrigir. Quando ele terminar, o checador reconfere cada bloco (volta 2 de no máximo 2).
+
+=== resultado: success | turnos 5 | 6s | erro=False
+Os três blocos corrigidos têm 1418, 1340 e 1463 palavras, e o JSON continua válido. Os checadores estão fazendo a segunda e última conferência. Marco `checado: true` só nos blocos aprovados.
+
+=== resultado: success | turnos 3 | 3s | erro=False
+Bloco 1 está aprovado e marcado como checado. Aguardo os blocos 2 e 3.
+
+=== resultado: success | turnos 3 | 8s | erro=False
+Escrevi e chequei os blocos 1 a 3 de Dom Quixote, e os três estão com `"checado": true`. O `python -m pipeline.longo validar` retornou OK.
+
+- **Bloco 1:** teve 1 volta de correção do checador. Depois dela, o checador pediu só um ajuste de redação ("menos de vinte anos e um rapaz"), que apliquei eu mesmo.
+- **Bloco 2:** teve 1 volta de correção e foi aprovado na segunda conferência.
+- **Bloco 3:** teve 1 volta de correção e foi aprovado na segunda conferência. O checador sugeriu trocar "entram no quarto" por "entram onde o cavaleiro dorme", e apliquei.
+
+As observações do checador estão em `blocos/checagem_01.md`, `checagem_02.md` e `checagem_03.md`.
+
+- **Ajustes feitos sem nova checagem:** as duas trocas de redação (blocos 1 e 3) foram feitas depois da aprovação, e nenhuma delas foi reconferida.
+- **Fontes não abertas:** a Britannica deu 403 para o checador, então nenhuma checagem se apoiou nela. Boa parte da conferência dos capítulos veio de memória, porque o Gutenberg só abriu em parte. Dois detalhes ficaram sem confirmação direta: a prisão de Cervantes em Sevilha e os pormenores das edições de 1605.
+
+Pela regra do comando, parei nos 3 blocos pedidos. Restam 12 dos 15 do plano. Não fiz commit.
+codigo de saida: 0
