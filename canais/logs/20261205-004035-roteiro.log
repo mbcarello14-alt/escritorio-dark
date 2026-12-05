@@ -1,0 +1,160 @@
+comando: /roteiro canais/historia/videos/2026-12-07 — RETOMAR: parou no limite de uso depois da checagem. Dossiê, roteiro e 04-checagem.md já existem: não refaça a pesquisa; aplique as correções da checagem, rode a originalidade e termine a etapa.
+🔧 Bash {"command": "cd canais/historia/videos/2026-12-07 && ls && cat estado.json && cat 04-checagem.md && cat roteiro.json && ls 05* 2>&1"}
+❌ Exit code 2
+01-pauta.md
+02-dossie.md
+03-roteiro.md
+04-checagem.md
+estado.json
+pautas.json
+roteiro.json
+{
+  "canal": "historia",
+  "dia": "2026-12-07",
+  "rotulo": "segunda 07/12 18h00",
+  "publicar_em_utc": "2026-12-07T21:00:00Z",
+  "etapa": "roteiro",
+  "atualizado_em": "2026-12-04T16:40:02+00:00",
+  "ideia": 1,
+  "nota_miguel": ""
+}# Checagem: "E se o Japão não tivesse atacado Pearl Harbor? E o 
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/04-checagem.md", "offset": 28}
+🔧 Bash {"command": "cd canais/historia/videos && ls; grep -il napole */estado.json */publicacao.json 2>/dev/null; grep -h '\"titulo\"' */estado.json | head -20"}
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos; cat 2026-11-23/publicacao.json | head -20; grep -n -i napole 2026-12-07/03-roteiro.md | head"}
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07; grep -c -i \"golfe\" roteiro.json 03-roteiro.md; grep -o -i \"plano laranja[^.]*\\.\" roteiro.json 
+💬 As correções da checagem já estão no roteiro. Agora rodo o guardião de originalidade.
+🔧 Agent {"subagent_type": "guardiao-originalidade", "description": "Originalidade do roteiro Pearl Harbor", "prompt": "Avalie a originalidade do vídeo em canais/historia/videos/2026-12-07 (canal Ouro & Impéri
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/01-pauta.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/02-dossie.md"}
+💬 Aguardando o guardião de originalidade terminar.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/03-roteiro.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/04-checagem.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/historico.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/roteiro.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos"}
+❌ EISDIR: illegal operation on a directory, read '/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos'
+🔧 WebSearch {"query": "escritorio-dark canais historia videos 2026-12-06 roteiro", "mode": "standard"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-06/03-roteiro.md", "limit": 40}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-04/03-roteiro.md", "limit": 30}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-02/03-roteiro.md", "limit": 30}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/05-originalidade.md", "content": "# Originalidade: \"E se o Japão não tivesse atacado Pearl Harbor? E
+💬 **Semáforo: amarelo (ajustar).** Escrevi o arquivo `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/05-originalidade.md`.
+
+**Notas**
+- **Variação, 4:** O roteiro diz ser "diferente dos últimos 5", mas só compara com Napoleão, Proclamação e Inca. Ele repete o molde "E se em portas" de 02/12 e é o terceiro "E se" em seis dias, depois de 02/12 e 04/12. O título é o "e se" puro que o `historico.md` mandou evitar. O fecho "não foi só o inverno" reaproveita o de Napoleão.
+- **Valor próprio, 6:** A separação entre o que está em documento e o que é cenário é boa, as
+🔧 Agent {"subagent_type": "roteirista-historia", "description": "Aplicar ajustes de originalidade", "prompt": "Pasta canais/historia/videos/2026-12-07. Leia 05-originalidade.md (semáforo 🟡), 03-roteiro.md, ro
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/05-originalidade.md"}
+💬 O roteirista está aplicando a volta de ajustes de originalidade. Aguardo o resultado.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/03-roteiro.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/roteiro.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/04-checagem.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/02-dossie.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/estado.json"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/03-roteiro.md", "content": "# Roteiro: O Japão atacou o Havaí, mas a guerra do Brasil veio pelo Atlân
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/roteiro.json", "content": "{\n  \"titulo_provisorio\": \"O Japão atacou o Havaí, mas a guerra do Bras
+💬 Fiz a rodada de ajustes. O roteiro passou a seguir a esquadra japonesa do dia vinte e seis de novembro ao dia sete de dezembro, e não precisei de nenhum fato que já não estivesse no dossiê ou na checagem. O `03-roteiro.md` e o `roteiro.json` têm o mesmo texto falado. Escrevi o JSON com cuidado, mas não rodei nenhum validador.
+
+**Título provisório novo:** "O Japão atacou o Havaí, mas a guerra do Brasil veio pelo Atlântico". É uma contradição e não é um "e se" puro.
+
+**Linha-guia "dez dias de mar"**
+- Saíram as "três portas". O vídeo acompanha a esquadra e faz uma parada a cada data marcante, co
+🔧 Agent {"subagent_type": "checador", "description": "Rechecar roteiro reestruturado", "prompt": "Pasta canais/historia/videos/2026-12-07. O roteiro foi reestruturado após a checagem anterior (04-checagem.md,
+💬 Pedi uma nova checagem do roteiro reestruturado ao checador. Aguardo a resposta dele.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/03-roteiro.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/02-dossie.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/04-checagem.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/roteiro.json"}
+🔧 WebSearch {"query": "Nagumo Hitokappu Bay departed 26 November 1941 Kido Butai Pearl Harbor", "mode": "standard"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/historico.md"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/04-checagem.md", "content": "# Checagem: \"E se o Japão não tivesse atacado Pearl Harbor? E o Brasil?
+💬 **Veredito da Volta 2: CORRIGIR.** Acrescentei a seção "Volta 2" ao final de `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/04-checagem.md`.
+
+**O que confere**
+- As 13 correções da volta 1 continuam aplicadas no texto.
+- O vídeo de Napoleão está no `historico.md`, publicado em 23/11/2026.
+- 7/12/2026 é segunda-feira, então "nesta segunda" está certo.
+- As contas de dias de mar batem: 2 dias em 28/11, 5 em 1/12, 8 em 4/12 e 6 de 1/12 a 7/12.
+- As datas novas do dossiê (4, 5, 6, 8 e 11/12, Kota Bharu, Conferência do Rio, U-507) conferem.
+- Os avisos de hipót
+🔧 Agent {"subagent_type": "roteirista-historia", "description": "Aplicar correções da volta 2", "prompt": "Pasta canais/historia/videos/2026-12-07. Leia a seção \"Volta 2\" ao final de 04-checagem.md e apliqu
+💬 O roteirista está aplicando as correções da volta 2. Aguardo.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/04-checagem.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/03-roteiro.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/roteiro.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/02-dossie.md"}
+💬 Item 8 (ordem de retorno da esquadra) não está no dossiê, então fica de fora. Aplicando as correções no `03-roteiro.md`.
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/03-roteiro.md", "old_string": "já está no mar há dez dias. E se alguém tivesse 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/03-roteiro.md", "old_string": "o Japão atacou a Malásia, a Tailândia e as Filip
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/03-roteiro.md", "old_string": "Sem condições. No mesmo dia, a esquadra", "new_s
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/03-roteiro.md", "old_string": "O Atlântico continuaria em guerra não declarada 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/03-roteiro.md", "old_string": "Escreve aí nos comentários e, se está gostando, 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/03-roteiro.md", "old_string": "a esquadra navegava havia dez dias.", "new_strin
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/03-roteiro.md", "old_string": "Mas o Atlântico continua em guerra não declarada
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/03-roteiro.md", "old_string": "Em mil novecentos e quarenta e mil novecentos e 
+💬 Agora o cabeçalho, as notas e o "O que mudou".
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/03-roteiro.md", "old_string": "versão 3 (correções do checador, volta 1, mantid
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/03-roteiro.md", "old_string": "**Contagem:** cerca de 2.850 palavras", "new_str
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/03-roteiro.md", "old_string": "- Começo, bloco 1, última frase (cerca de 0:40, 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/03-roteiro.md", "old_string": "## Bloco 1 · Dez dias de mar (gancho + promessa,
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/03-roteiro.md", "old_string": "Contagens de dias: 26/11 a 28/11 = dois; a 1/12 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/03-roteiro.md", "old_string": "8. **Chamadas:** a de inscrição e like foi para 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/03-roteiro.md", "old_string": "## O que mudou (volta do guardião de originalida
+💬 Agora as mesmas trocas no `roteiro.json`.
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/roteiro.json", "old_string": "já está no mar há dez dias. E se alguém tivesse p
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/roteiro.json", "old_string": "o Japão atacou a Malásia, a Tailândia e as Filipi
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/roteiro.json", "old_string": "Sem condições. No mesmo dia, a esquadra", "new_st
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/roteiro.json", "old_string": "O Atlântico continuaria em guerra não declarada d
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/roteiro.json", "old_string": "Escreve aí nos comentários e, se está gostando, s
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/roteiro.json", "old_string": "a esquadra navegava havia dez dias.", "new_string
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/roteiro.json", "old_string": "Mas o Atlântico continua em guerra não declarada,
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/roteiro.json", "old_string": "Em mil novecentos e quarenta e mil novecentos e q
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/roteiro.json", "old_string": "\"resumo_checagem\": \"Volta 1 do checador deu CO
+💬 Não tenho Bash, então releio o JSON para conferir.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/roteiro.json", "offset": 50}
+💬 Apliquei as correções da Volta 2 (itens 1 a 7 e 9) no `03-roteiro.md` e no `roteiro.json`, com o mesmo texto falado nos dois. Não consegui rodar o `python -m json.tool` porque não tenho Bash aqui. Reli o JSON com cuidado: os trechos novos não têm aspas duplas soltas e as aspas internas do `resumo_checagem` são simples. Mesmo assim, vale rodar o comando antes da próxima etapa.
+
+**O que mudou no texto falado:**
+1. **Chamada 1 (bloco 1):** agora pede inscrição, like e comentário: "se inscreve, deixa o like e comenta: dava pra parar aquela esquadra?". A frase da pergunta vem do próprio gancho, não
+🔧 Bash {"command": "python3 - <<'E'\nimport json\nr=json.load(open('roteiro.json'))\nprint(r['titulo_provisorio'],r['semaforo'],len(r['blocos']))\nfor i,b in enumerate(r['blocos'],1):\n    t=b['texto']\n    
+🔧 Bash {"command": "python3 -c \"\nimport json;t=json.load(open('roteiro.json'))['blocos'][11]['texto'];i=t.find('inscrev');print(t[i-200:i+400])\""}
+🔧 Bash {"command": "sed -i 's/deixa o like e volta lá na pergunta do meio: Roosevelt iria à guerra pela Malásia? E conta também/deixa o like e responde nos comentários a pergunta do meio: Roosevelt iria à gu
+❌ This Bash command contains multiple operations. The following part requires approval: sed -i 's/deixa o like e volta lá na pergunta do meio: Roosevelt iria à guerra pela Malásia? E conta também/deixa o like e responde nos comentários a pergunta do meio: Roosevelt iria à guerra pela Malásia? E conta também/' roteiro.json 03-roteiro.md && grep -c "responde nos comentários a pergunta do meio" roteiro
+💬 Vou usar o Edit para essa troca.
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/roteiro.json", "old_string": "deixa o like e volta lá na pergunta do meio:", "n
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-07/03-roteiro.md", "old_string": "deixa o like e volta lá na pergunta do meio:", "
+🔧 Bash {"command": "python3 -m json.tool roteiro.json >/dev/null && echo ok; grep titulo estado.json"}
+💬 A etapa de roteiro do vídeo de 07/12 está pronta. O `roteiro.json` é válido e o `estado.json` já tem `titulo`. Não rodei `python -m pipeline.validar`, porque ele é para o `producao.json`, que não foi criado.
+
+- **Título:** "O Japão atacou o Havaí, mas a guerra do Brasil veio pelo Atlântico".
+- **Texto:** são 12 blocos, com cerca de 2.870 palavras (uns 19 minutos).
+- **Checagem:** a volta 1 do checador foi aplicada por inteiro. O guardião de originalidade deu 🟡. Apliquei o ajuste dele com o roteiro reestruturado em "dez dias de mar" e rechequei. A volta 2 do checador pediu correções de cronolog
+
+=== resultado: success | turnos 7 | 13s | erro=False
+Aguardando o guardião de originalidade terminar.
+
+=== resultado: success | turnos 2 | 7s | erro=False
+O roteirista está aplicando a volta de ajustes de originalidade. Aguardo o resultado.
+
+=== resultado: success | turnos 2 | 4s | erro=False
+Pedi uma nova checagem do roteiro reestruturado ao checador. Aguardo a resposta dele.
+
+=== resultado: success | turnos 2 | 3s | erro=False
+O roteirista está aplicando as correções da volta 2. Aguardo.
+
+=== resultado: success | turnos 7 | 15s | erro=False
+A etapa de roteiro do vídeo de 07/12 está pronta. O `roteiro.json` é válido e o `estado.json` já tem `titulo`. Não rodei `python -m pipeline.validar`, porque ele é para o `producao.json`, que não foi criado.
+
+- **Título:** "O Japão atacou o Havaí, mas a guerra do Brasil veio pelo Atlântico".
+- **Texto:** são 12 blocos, com cerca de 2.870 palavras (uns 19 minutos).
+- **Checagem:** a volta 1 do checador foi aplicada por inteiro. O guardião de originalidade deu 🟡. Apliquei o ajuste dele com o roteiro reestruturado em "dez dias de mar" e rechequei. A volta 2 do checador pediu correções de cronologia, de fusos e das chamadas de engajamento, e todas entraram.
+- **Engajamento:** conferi eu mesmo as três chamadas. Inscrição, like e comentário estão no bloco 1, a pergunta para os comentários está no bloco 7 (com like e inscrição), e o bloco 12 fecha com inscrição, like e comentário. O bloco 12 não pedia comentário explicitamente, então ajustei a frase.
+- **Nicho:** não há ENEM nem vestibular no texto.
+- **Pendências:**
+  - O texto da versão 4, depois das correções da volta 2, não passou por uma terceira checagem. As correções foram pontuais e seguiram a lista do checador.
+  - O item opcional 8 do checador não entrou, porque o dossiê não tem a ordem de voltar se a diplomacia desse certo.
+  - A `nota_miguel` está vazia, então as opiniões do vídeo são "leitura do canal". A pergunta para o Miguel está em `pergunta_para_miguel`.
+  - O guardião lembrou que o vídeo do Brasil na guerra, citado na pauta e no dossiê como de 06/12, não existe: a pasta 06/12 é de Chernobyl. Vale conferir para não repetir nem cortar à toa.
+
+Não fiz commit nem push dos arquivos.
+codigo de saida: 0

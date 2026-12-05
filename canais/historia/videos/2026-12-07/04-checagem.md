@@ -109,3 +109,79 @@ Legenda: ✅ confere · ⚠️ impreciso · ❌ errado/sem fonte · 🔍 contest
 - Dossiê `02-dossie.md` (demais itens).
 
 Limites: não abri o despacho Watt/Halifax (DFAT), o Gallup, o texto integral do Pacto nem o Archives do Reuben James (404). Esses itens ficam como o roteiro os tratou: sem citar nome ou número.
+
+---
+
+# Volta 2 (versão 3 do roteiro, linha "dez dias de mar", 12 blocos)
+
+**VEREDITO: CORRIGIR** (volta 2 de 2; as correções abaixo são curtas e pontuais, nenhuma muda a estrutura)
+
+Escopo: só o que mudou na versão 3. As 13 correções da volta 1 estão aplicadas no texto (conferi golfe, Natal, "data marcada", Laranja/Rainbow, licenças de 1/8, "mensagem pessoal", Greer, Gilbert, beligerância, "há leituras opostas", "o que os documentos sugerem", Napoleão e cerimônia). Napoleão confirmado em `canais/historia/historico.md` (23/11/2026, "Napoleão na Rússia: não foi só o inverno"). 7/12/2026 cai numa segunda-feira, então "nesta segunda" confere.
+
+## Contas de dias de mar (partida 26/11, calendário de Tóquio)
+
+| Afirmação | Status | Observação |
+|---|---|---|
+| 28/11: "no mar há dois dias" (b6) | Confere | 26 a 28/11 = 2. |
+| 1/12: "há cinco dias" (b7) | Confere | 26/11 a 1/12 = 5. |
+| 4/12: "há oito dias" (b8) | Confere | 26/11 a 4/12 = 8 (data dos EUA; em Tóquio já seria 5/12, mas "oito" é defensável). |
+| 6/12: "há dez dias" (b1) e "navegava havia dez dias" (b8) | Impreciso | Aritmética de calendário dá 10, mas a partida de 26/11 é no horário do Japão (25/11 no Havaí e nos EUA) e a mensagem de 6/12 é data de Washington. Em tempo corrido, passam de dez dias (cerca de 10,5 a 11). Dizer "mais de dez dias" é verdadeiro em qualquer fuso. O título de capítulo "Dez dias de mar" pode ficar como número redondo. |
+| 1/12 a 7/12: "os seis dias seguintes" (b7) | Confere | 6 dias pelo calendário. |
+| 26/11 a 7/12 como "dez dias" na tese geral | Impreciso | Até o ataque (7/12 no Havaí, 8/12 em Tóquio) são 11 a 12 dias. Só afeta a fala se alguém disser "dez dias até o ataque"; hoje o texto diz dez dias até a mensagem de 6/12, então fica coberto pela correção acima. |
+
+## Datas e afirmações novas ou reescritas
+
+| Afirmação (bloco) | Status | Fonte / observação | Correção sugerida |
+|---|---|---|---|
+| 26/11: "No mesmo dia [da nota Hull], a esquadra sai do porto" (b5) | Impreciso | Prelude (dossiê) dá 26/11 para as duas coisas. A partida é 26/11 no horário do Japão, o que corresponde a 25/11 no Havaí e em Washington. Pelo fuso, a esquadra zarpou horas antes de a nota ser entregue em Washington (tarde de 26/11, madrugada de 27/11 em Tóquio). O texto pode ser lido como "saiu em resposta à nota", e a primeira parada ("Tóquio lê a nota... segura os navios") reforça essa leitura. Ver https://history.navy.mil/our-collections/photography/wars-and-events/world-war-ii/pearl-harbor-raid/japanese-forces-in-the-pearl-harbor-attack.html (partida em 26/11) | "No mesmo dia, pelo calendário, a esquadra sai do porto, antes mesmo de a nota chegar a Tóquio." Se preferir não afirmar a ordem exata das horas, "No mesmo dia, pelo calendário de Tóquio, a esquadra sai do porto". Registrar a fonte do horário da nota no dossiê. |
+| 28/11 Ribbentrop a Ōshima, interceptação americana (b6) | Confere | Dossiê 10, Wikipedia e NWWII Museum | OK. |
+| "Ninguém obrigava a Alemanha a isso" logo após a promessa de 28/11 (b6) | Confere | Pacto de 27/9/1940 (dossiê 8, consenso; texto integral não lido) | OK. |
+| Greer, Kearny, Reuben James (b6) | Confere | Dossiê 11 e linha do tempo; contexto do Greer mantido | OK. |
+| 2ª parada: "O Atlântico continuaria em guerra não declarada do mesmo jeito" (b6) | Impreciso | Está sob aviso de hipótese e ancorado nos três incidentes de setembro a outubro, que são anteriores à promessa. Mas "do mesmo jeito" é categórico | "provavelmente continuaria em guerra não declarada, porque os submarinos não dependiam do Japão". |
+| Parnamirim "ao lado de Natal, havia um ano" (b6) | Confere com ressalva | Obras desde nov/1940 pela Revista Marítima (checagem 1); dossiê, controvérsia 8, lista datas divergentes em outras fontes | OK. Se quiser blindar: "desde o fim de 1940". Mantido igual no b10 ("novembro de 1940") e no b11 ("um ano antes"). |
+| 1/12: Hirohito aprova a guerra; Filipinas no caminho (b7) | Confere | Prelude; dossiê 5.2 | OK. |
+| 3ª parada: Roosevelt/Congresso, Britannica, History UK, "leituras opostas" (b7) | Confere / contestado | Britannica e History UK conforme dossiê 15 e 18; leituras opostas anônimas, sem citar Halifax/Watt nem Young | OK, já tratado como disputa. |
+| Chamada do meio (b7) | Errado (regra) | Pede comentário e like, mas não pede inscrição | Ver correção 1. |
+| 4/12 vazamento; 5/12 Moscou; 6/12 mensagem; 7-8/12 Kota Bharu; 8/12 EUA declaram guerra e Hitler defensiva; 11/12 declaração (b8) | Confere | Dossiê, linha do tempo (American Heritage, Battle of Moscow, UCSB, Kota Bharu, NWWII Museum) | OK. "Na Malásia, pelo fuso de lá, já é dia oito" está correto. |
+| Hipótese da 4ª parada: "a mensagem pedia que o Japão desfizesse em horas o que vinha decidindo desde setembro" (b8) | Impreciso (opinional) | Leitura do roteirista, ancorada em 6/9. Sob aviso de hipótese, aceitável. Omite um fato documentado que mudaria a pergunta: a ordem de Yamamoto previa que a esquadra voltasse se a diplomacia funcionasse (US Navy, link acima). Não está no dossiê | Opcional, mas recomendado: acrescentar "A ordem à esquadra previa voltar para casa se a diplomacia desse certo, mas a diplomacia já não tinha mais o que oferecer". Se não houver tempo, manter como está; não é erro. |
+| Gilbert, Kershaw, Haffner, Weinberg, Fleming (b9) | Confere | Mantidos em paráfrase, Fleming marcado como "tese de um autor" | OK. |
+| "Sem Pearl Harbor, Hitler perde a desculpa do dia onze. Mas o Atlântico continua... o plano americano de invadir a Europa continua na gaveta" (b9) | Impreciso | Está logo antes de "A leitura aqui do canal", mas as duas frases soam como fato | Trocar "continua" por "provavelmente continuaria" nos três verbos, ou antecipar o aviso: "Na leitura do canal: sem Pearl Harbor, Hitler perde a desculpa..." |
+| Brasil antes de 7/12: acordos 1940-41, Parnamirim nov/1940, bases em jun/1941 (b10) | Confere com ressalva | Sem datas exatas dos acordos, como pedido na volta 1 | A fala "Em mil novecentos e quarenta e mil novecentos e quarenta e um" é confusa de ouvir (TTS e locução): trocar por "Entre mil novecentos e quarenta e mil novecentos e quarenta e um" ou "Em 1940 e 1941". |
+| Telegrama de solidariedade a Roosevelt (b10) | Confere (confiança média) | Dossiê 23, fonte Alesp só para esse detalhe | OK. |
+| Conferência do Rio, 21 países, Welles, 28/1; DL de março; Trampolim da Vitória; Torch em nov/1942 (b10) | Confere | Dossiê 22 e 23 | OK. |
+| U-507 em agosto, centenas de mortos, beligerância e declaração (b11) | Confere | Dossiê 24; fala "As contas variam" | OK. |
+| "Mas tem um dado que pesa contra essa leitura... ataques começam em fevereiro de 1942, depois da ruptura" (b11) | Confere | Buarque 15/2, Olinda 18/2 | OK. |
+| Cerimônia às 7h50 no horário do Havaí; 85 anos nesta segunda (b12) | Confere | NPS | OK. |
+| Recapitulação das quatro paradas (b12) | Confere | Cada item bate com a parada correspondente (b5, b6, b7, b8) | OK. |
+| Aviso de hipótese e "o que os documentos sugerem" (b11 e b12) | Confere | Presentes na fala | OK. |
+| Quatro blocos de tom sóbrio (nazismo, navios, vítimas); nicho; difamação; conselho; citações com aspas | Confere | Nada fora do nicho, nenhuma aspa atribuída a pessoa real, sem glamourização | OK. |
+
+## Política: chamadas de engajamento (regressão)
+
+A volta 1 pediu comentário na chamada 1 e inscrição na chamada 2 (item 11). A versão 3 desfez as duas coisas:
+
+- Bloco 1 (começo): "se inscreve e deixa o like". Falta o pedido de comentário.
+- Bloco 7 (meio): "Escreve aí nos comentários e, se está gostando, solta o like". Falta o pedido de inscrição.
+- Bloco 12 (final): completa.
+
+O item 8 de "O que mudou" no `03-roteiro.md` diz que a do meio segue com "pergunta, like e inscrição", o que não é verdade no texto. Por regra do escritório, as três chamadas pedem inscrição, like e comentário.
+
+## Correções (Volta 2)
+
+1. **Chamada 1 (bloco 1):** acrescentar o comentário, por exemplo "se inscreve, deixa o like e me conta nos comentários de que lado você acha que isso vai ficar". Manter curta (fica perto de 0:40).
+2. **Chamada 2 (bloco 7):** acrescentar a inscrição, por exemplo "Escreve nos comentários e, se está gostando, se inscreve e solta o like". Corrigir também a descrição no cabeçalho do `03-roteiro.md` ("Chamadas") e o item 8 de "O que mudou".
+3. **Bloco 5, partida da esquadra:** trocar "No mesmo dia, a esquadra... sai do porto" por "No mesmo dia, pelo calendário de Tóquio, a esquadra... sai do porto" (ou "e a esquadra já tinha zarpado quando a nota chegou"), para não parecer que a esquadra saiu em resposta à nota. Atualizar `roteiro.json` igual.
+4. **Blocos 1 e 8, "dez dias":** trocar por "mais de dez dias" ("já está no mar há mais de dez dias"; "navegava havia mais de dez dias"). O título de capítulo "Dez dias de mar" pode ficar.
+5. **Bloco 4, Filipinas:** "a Malásia, a Tailândia e as Filipinas, que estavam sob controle americano" parece dizer que as três eram americanas. Reescrever: "atacou a Malásia, a Tailândia e as Filipinas, e estas eram território sob controle americano".
+6. **Bloco 10, fala de datas:** trocar "Em mil novecentos e quarenta e mil novecentos e quarenta e um já havia acordos" por "Entre 1940 e 1941 já havia acordos" (ou "já em 1940 e 1941").
+7. **Blocos 6 e 9, certeza em hipótese:** "continuaria em guerra não declarada do mesmo jeito" (b6) vira "provavelmente continuaria"; em b9, "continua... continuam... continua" viram "provavelmente continuariam" ou ficam sob o aviso "na leitura do canal" antes da frase.
+8. **Opcional (recomendado):** na 4ª parada (bloco 8), mencionar que a ordem da esquadra previa a volta se a diplomacia funcionasse. Fonte: https://history.navy.mil/our-collections/photography/wars-and-events/world-war-ii/pearl-harbor-raid/japanese-forces-in-the-pearl-harbor-attack.html . Se entrar, registrar no dossiê.
+9. Depois de aplicar, atualizar `resumo_checagem` do `roteiro.json` (hoje diz "aguardando nova checagem").
+
+Limites desta volta: não abri de novo as fontes primárias da volta 1. A hora exata da entrega da nota Hull em Washington e a hora de partida em Hitokappu vêm de conhecimento geral e de buscas; as páginas consultadas confirmam 26/11 no Japão (25/11 nos EUA) e a ordem de retorno condicional, mas não dão o minuto. Por isso a correção 3 pede só o ajuste de redação ("pelo calendário"), sem afirmar a ordem exata das horas.
+
+Fontes da volta 2:
+- https://history.navy.mil/our-collections/photography/wars-and-events/world-war-ii/pearl-harbor-raid/japanese-forces-in-the-pearl-harbor-attack.html
+- https://www.history.com/this-day-in-history/november-26/japanese-task-force-leaves-for-pearl-harbor
+- `canais/historia/historico.md` (Napoleão, 23/11/2026)
+- Dossiê `02-dossie.md` e checagem da volta 1 (demais itens)
