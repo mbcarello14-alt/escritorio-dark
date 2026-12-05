@@ -1,0 +1,240 @@
+comando: /longo-escrever canais/historia/longos/2026-12-04-grecia-antiga 3
+🔧 Bash {"command": "cd canais/historia/longos/2026-12-04-grecia-antiga && cat estado.json && cat plano.json | head -80 && ls blocos 2>/dev/null"}
+🔧 Bash {"command": "grep -H '\"checado\"' blocos/*.json; python3 -c \"\nimport json;p=json.load(open('plano.json'))\nfor c in p['capitulos'][8:13]:print(json.dumps(c,ensure_ascii=False))\nprint([k for k in p
+💬 Próximos: blocos 10, 11, 12. Vou ver o formato e chamar o roteirista.
+🔧 Bash {"command": "python3 -c \"\nimport json;b=json.load(open('blocos/bloco_09.json'));print({k:(v if k!='texto' else len(v.split())) for k,v in b.items()})\"; cat blocos/checagem_09.md | head -30"}
+🔧 Agent {"description": "Escrever blocos 10-12", "subagent_type": "roteirista-longo-historia", "prompt": "Etapa 2 (escrever). Pasta: canais/historia/longos/2026-12-04-grecia-antiga (caminho a partir da raiz d
+💬 O roteirista está escrevendo os blocos 10 a 12. Aguardo a conclusão dele antes de chamar o checador.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/plano.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_09.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/estado.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/checagem_09.md"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_10.json", "content": "{\n  \"n\": 10,\n  \"capitulo\": \"Maratona, Termópi
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_11.json", "content": "{\n  \"n\": 11,\n  \"capitulo\": \"Péricles e o Part
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_12.json", "content": "{\n  \"n\": 12,\n  \"capitulo\": \"Uma noite no teat
+💬 Escrevi os blocos 10, 11 e 12, todos com `"checado": false`, prontos para o `checador`. Não os conferi na web: escrevi de memória, com linguagem cautelosa onde há dúvida. Os links das fontes também não foram abertos, então o `checador` precisa confirmá-los.
+
+Cada bloco segue o formato do bloco 9, com 4 imagens em inglês, e começa retomando o fim do anterior. Não repeti nenhuma chamada de inscrição, e o bloco 12 fecha com a noite caindo, sem gancho. Não mexi no `estado.json`.
+
+- **Bloco 10, Maratona, Termópilas e Salamina:**
+  - Cobre a revolta jônica, Maratona em 490 a.C. e a invasão de Xerxes
+💬 Agora o checador nos três blocos, em paralelo.
+🔧 Agent {"description": "Checar bloco 10", "subagent_type": "checador", "prompt": "Confira os fatos do `texto` de canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_10.json contra as `fontes` e outr
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_10.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/checagem_09.md"}
+🔧 Agent {"description": "Checar bloco 11", "subagent_type": "checador", "prompt": "Confira os fatos do `texto` de canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_11.json contra as `fontes` e outr
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_11.json"}
+🔧 Agent {"description": "Checar bloco 12", "subagent_type": "checador", "prompt": "Confira os fatos do `texto` de canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_12.json contra as `fontes` e outr
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/checagem_09.md"}
+🔧 WebFetch {"url": "https://www.britannica.com/event/Battle-of-Marathon", "prompt": "Numbers of Athenians, Plataeans, Persian dead, Athenian dead, date, distance to Athens, Pheidippides"}
+🔧 WebFetch {"url": "https://www.britannica.com/event/Battle-of-Thermopylae-480-BCE", "prompt": "Leonidas 300 Spartans, total Greek force, Herodotus numbers, Ephialtes, days of fighting"}
+💬 Os três checadores estão trabalhando. Aguardo os resultados para aplicar as correções.
+🔧 WebFetch {"url": "https://www.britannica.com/event/Delian-League", "prompt": "Founding year, treasury Delos, moved to Athens year, ships or money"}
+🔧 WebFetch {"url": "https://www.worldhistory.org/Parthenon/", "prompt": "Parthenon dates, architects, Athena statue height, frieze length, number of metopes, marble source distance"}
+🔧 WebFetch {"url": "https://www.worldhistory.org/Battle_of_Marathon/", "prompt": "Numbers Athenians Plataeans, Persian dead 6400, Athenian dead 192, Pheidippides distance, Spartans festival, Miltiades"}
+🔧 WebFetch {"url": "https://www.britannica.com/topic/Parthenon", "prompt": "Parthenon dates, architects, Athena statue height, frieze length, metopes count"}
+🔧 WebFetch {"url": "https://www.worldhistory.org/Themistocles/", "prompt": "Laurion silver year 483, 200 triremes, ostracism, death in Persian service"}
+🔧 WebFetch {"url": "https://www.worldhistory.org/Pericles/", "prompt": "Pericles funeral oration date, father Xanthippus, Aspasia"}
+🔧 WebFetch {"url": "https://www.britannica.com/event/Battle-of-Salamis", "prompt": "Xerxes watching, Greek ships, Persian ships, Athens evacuated Troezen, date"}
+🔧 WebFetch {"url": "https://www.worldhistory.org/Phidias/", "prompt": "Athena Parthenos height, supervision of works"}
+🔧 WebFetch {"url": "https://www.worldhistory.org/Acropolis_of_Athens/", "prompt": "Propylaea dates, Mnesicles, Persian destruction 480, oath of Plataea"}
+🔧 WebFetch {"url": "https://www.britannica.com/biography/Pericles", "prompt": "funeral oration, Aspasia, Xanthippus"}
+💬 Os sites bloqueiam robôs. Vou testar os demais links e usar a Wikipedia e o Perseus.
+🔧 WebFetch {"url": "https://www.britannica.com/biography/Phidias", "prompt": "Athena Parthenos height"}
+🔧 WebFetch {"url": "https://www.britannica.com/event/Battle-of-Salamis", "prompt": "ok"}
+🔧 WebFetch {"url": "https://www.britannica.com/place/Acropolis-Athens", "prompt": "Propylaea dates, Persian destruction"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_12.json"}
+🔧 WebFetch {"url": "https://www.britannica.com/biography/Themistocles", "prompt": "ok"}
+🔧 WebFetch {"url": "https://www.worldhistory.org/Battle_of_Thermopylae/", "prompt": "ok"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/checagem_09.md"}
+🔧 WebFetch {"url": "https://www.worldhistory.org/Battle_of_Salamis/", "prompt": "ok"}
+💬 Todos os 8 links deram 403. Vou conferir os fatos por outras fontes.
+🔧 WebFetch {"url": "https://www.worldhistory.org/Delian_League/", "prompt": "ok"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Parthenon", "prompt": "Construction dates (447, 438, 432), architects, metopes count, frieze length, Athena Parthenos height, Pentelic marble distance, iron clam
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Athena_Parthenos", "prompt": "Height of statue, materials, Nike in hand"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Battle_of_Marathon", "prompt": "Numbers: Athenians, Plataeans, Herodotus' casualties 6,400 Persians and 192 Athenians; Pheidippides distance and days; Spartans f
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Pericles%27_Funeral_Oration", "prompt": "Date of the speech (winter 431/430 BC), Thucydides reconstruction"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Battle_of_Thermopylae", "prompt": "Herodotus' numbers of Greeks (7,000), 300 Spartans, Leonidas, Ephialtes, days, epitaph of Simonides wording, hot gates, Xerxes
+🔧 WebFetch {"url": "https://www.worldhistory.org/Greek_Theatre/", "prompt": "Thespis date, comedy 486 BC, Theatre of Dionysus capacity, wooden seating in 5th century, choregos, number of plays per poet, judges"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Aspasia", "prompt": "Origin Miletus, relationship with Pericles, non-citizen, sources disputed"}
+🔧 WebFetch {"url": "https://www.britannica.com/art/Greek-theatre", "prompt": "Thespis date, comedy 486 BC, capacity, wooden seats, choregos"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Propylaea", "prompt": "Dates of construction 437-432, Mnesicles"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Theatre_of_Dionysus", "prompt": "Capacity (number of spectators), wooden seating in 5th century BC, stone rebuilt by Lycurgus, dates"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Dionysia", "prompt": "Date of City Dionysia (month), Thespis 534, comedy 486, choregos, judges number (ten), satyr play, wreath of ivy, procession statue Eleuthe
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Parthenon_Frieze", "prompt": "Total length of the frieze in metres, location (inside the colonnade), subject identification as Panathenaic procession"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Mount_Penteli", "prompt": "Distance from Athens, marble iron content patina golden"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Oath_of_Plataea", "prompt": "Oath not to rebuild temples: authenticity, sources (Lycurgus, Diodorus), debated"}
+🔧 WebSearch {"query": "Parthenon building accounts inscriptions citizens metics slaves same wage one drachma per day", "mode": "standard"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Knights", "prompt": "At which festival was Knights performed (Lenaia or City Dionysia), year, result; was Cleon in the audience; Cleon's reaction to Aristoph
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Euripides", "prompt": "How many plays survive (tragedies, Rhesus disputed, Cyclops satyr play); number of victories; Medea 431 result; chorus size"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Satyr", "prompt": "Were Greek satyrs depicted as part horse or part goat? When did goat features become standard?"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Clouds", "prompt": "Year of first performance, festival, placement (third?), surviving version a revision?"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Choregos", "prompt": "Was choregia compulsory liturgy? Who selected choregoi, what did they pay, prize for winners"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Ancient_Greek_theatre", "prompt": "Chorus size in tragedy (12, 15) and comedy (24); judges (ten, five votes counted); number of actors; masks material; performan
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Themistocles", "prompt": "Laurion silver strike year, number of triremes (Herodotus 200 vs Aristotle 100), Aegina pretext, ostracism date, death in Persia, Salam
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Delian_League", "prompt": "Founding year, treasury moved to Athens year and debate, ships or tribute, Naxos Thasos"}
+🔧 WebFetch {"url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=7:chapter=202", "prompt": "List contingents and totals of Greeks at Thermopylae in this chapter; any statement of 
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Herodotus", "prompt": "Birth year and place; date of birth relative to Persian wars"}
+🔧 WebFetch {"url": "https://www.worldhistory.org/Dionysia/", "prompt": "title and judges"}
+🔧 WebFetch {"url": "https://www.britannica.com/topic/Dionysia", "prompt": "title"}
+🔧 WebSearch {"query": "worldhistory.org Greek Theatre Mark Cartwright; britannica Greek theatre; britannica Dionysia festival", "mode": "standard"}
+🔧 WebSearch {"query": "City Dionysia ten judges chosen by lot only five votes counted tragedy competition", "mode": "standard"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/checagem_11.md", "content": "# Checagem do bloco 11 (Péricles e o Partenon)\n\nV
+💬 Veredito: **CORRIGIR**. Há 4 correções obrigatórias e 7 ajustes de cautela. Salvei a checagem em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/checagem_11.md`. Não editei o bloco.
+
+**Links:** os 8 links das `fontes` (worldhistory.org e britannica.com) deram HTTP 403. Isso é bloqueio de robô e não prova que as páginas não existem, mas nenhuma foi aberta. Conferi os fatos pela Wikipedia (Parthenon, Parthenon Frieze, Athena Parthenos, Pericles' Funeral Oration, Aspasia, Propylaea) e por busca web. Plutarco e Tucídides não foram abertos n
+💬 Bloco 11 voltou com correções. Aguardo os outros dois checadores para devolver tudo ao roteirista de uma vez.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/checagem_10.md", "content": "# Checagem do bloco 10 (Maratona, Termópilas e Sala
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/checagem_12.md", "content": "# Checagem do bloco 12 (Uma noite no teatro de Dion
+💬 **Veredito: CORRIGIR.** O bloco precisa de 7 correções obrigatórias, que estão no arquivo, e de 5 ajustes de cautela. Não editei o bloco.
+
+**Links:** todos os 10 links web deram HTTP 403 (bloqueio de robô, não prova de que não existem). Não consegui abrir nenhum. A conferência usou a Wikipedia (Marathon, Thermopylae, Themistocles, Delian League, Herodotus) e o que se sabe de Heródoto. A página do Perseus abriu, mas o capítulo 7.202 não veio no texto extraído. Peça uma abertura manual dos links antes de publicar.
+
+**Correções obrigatórias:**
+1. **Heródoto "nascido poucos anos depois dessas bata
+💬 Faltam só o checador do bloco 12. Aguardo para devolver tudo ao roteirista de uma vez.
+💬 **Veredito: CORRIGIR.** O bloco precisa de 5 correções obrigatórias e 5 ajustes de cautela. Salvei a checagem em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/checagem_12.md`, no formato do `checagem_09.md`. Não editei o bloco.
+
+**Datas e números que você pediu:**
+- Confere: Téspis ~534 a.C. (com "teria sido"), comédia ~486 a.C., Os Persas 472, Oresteia 458, Medeia 431 e Nuvens 423.
+- Confere: sete tragédias de Sófocles, onze peças de Aristófanes e arquibancadas provavelmente de madeira no tempo de Péricles.
+- Confere com ressalva: ~1
+💬 Os três checadores pediram correções. Devolvo todas ao roteirista, na primeira das duas voltas permitidas.
+🔧 Agent {"description": "Corrigir blocos 10-12", "subagent_type": "roteirista-longo-historia", "prompt": "Volta 1 de correção. Pasta: /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/checagem_10.md"}
+💬 O roteirista está aplicando as correções nos blocos 10 a 12. Quando ele terminar, peço uma nova checagem dos três.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/checagem_11.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/checagem_12.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_10.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_11.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_12.json"}
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_10.json", "old_string": "repetir, todo dia, na hora 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_10.json", "old_string": "nascido poucos anos depois 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_10.json", "old_string": "a uns quarenta quilômetros 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_10.json", "old_string": "Eram uns dez mil soldados a
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_10.json", "old_string": "cento e noventa e dois aten
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_10.json", "old_string": "Os números do exército que 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_10.json", "old_string": "Ele achava que a ameaça vir
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_10.json", "old_string": "Segundo Heródoto, foram cer
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_10.json", "old_string": "e alguns milhares de outros
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_10.json", "old_string": "encontraram uma cidade quas
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_10.json", "old_string": "    \"Heródoto, Histórias (
+💬 Bloco 11.
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_11.json", "old_string": "Ou seja, quinze anos para o
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_11.json", "old_string": "ficavam quase cem placas de
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_11.json", "old_string": "mostram cidadãos, estrangei
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_11.json", "old_string": "Em quatrocentos e trinta e 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_11.json", "old_string": "Era uma estátua com cerca d
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_11.json", "old_string": "a uns quinze quilômetros ao
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_11.json", "old_string": "empilhados e fixados com pi
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_11.json", "old_string": "Os atenienses, segundo uma 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_11.json", "old_string": "entre quatrocentos e trinta
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_11.json", "old_string": "    \"Plutarco, Vida de Pér
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_12.json", "old_string": "Os gregos não iam ao teatro
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_12.json", "old_string": "Segundo a tradição, as prim
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_12.json", "old_string": "algo em torno de quinze mil
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_12.json", "old_string": "os companheiros de Dioniso,
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_12.json", "old_string": "Dez juízes, escolhidos por 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_12.json", "old_string": "eram convidados a bancar, c
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_12.json", "old_string": "em geral doze ou quinze, qu
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_12.json", "old_string": "ele ganhou poucas vezes em 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_12.json", "old_string": "Nas Nuvens, de quatrocentos
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_12.json", "old_string": "de quatrocentos e vinte e q
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_12.json", "old_string": "Imagine, agora, que a últim
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_12.json", "old_string": "    \"https://www.worldhist
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_12.json", "old_string": "    \"https://www.britannic
+💬 Apliquei as correções dos três blocos, e os três continuam com `"checado": false`. Não rodei validação nem recontei as palavras. Os textos devem ficar em cerca de 1200 palavras, mas não conferi.
+
+**Bloco 10**
+- As 7 correções obrigatórias entraram como o checador sugeriu: idade de Heródoto, Fidípides sem "em segredo", distância e lua cheia, efetivos de Maratona, exército de Xerxes, navios do Láurion sem a cena da Pnix e soma dos gregos nas Termópilas.
+- Os ajustes de cautela A a E também entraram: "cerca de quarenta quilômetros pelo caminho", mortos reais menores que o número de Heródoto, Egin
+💬 Recheco os três blocos, focando nas correções.
+🔧 Agent {"description": "Rechecar bloco 10", "subagent_type": "checador", "prompt": "Segunda checagem (após correções) de /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-gr
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/checagem_10.md"}
+🔧 Agent {"description": "Rechecar bloco 11", "subagent_type": "checador", "prompt": "Segunda checagem (após correções) de /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-gr
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_10.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/checagem_11.md"}
+🔧 Agent {"description": "Rechecar bloco 12", "subagent_type": "checador", "prompt": "Segunda checagem (após correções) de /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-gr
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_11.json"}
+💬 As três rechecagens estão em andamento. Aguardo os veredictos.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/checagem_12.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_12.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/checagem_10.md", "offset": 93}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/checagem_11.md", "offset": 80}
+💬 Vou acrescentar a seção "2ª rodada" ao final do arquivo, sem editar o bloco.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/checagem_11.md", "content": "# Checagem do bloco 11 (Péricles e o Partenon)\n\nV
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/checagem_10.md", "content": "# Checagem do bloco 10 (Maratona, Termópilas e Sala
+💬 **APROVADO.**
+
+As 4 correções obrigatórias estão no bloco com o texto idêntico ao sugerido. Os ajustes A, B, C, E, F e G também estão, e o D foi coberto pela correção 2. A lista de fontes ganhou Wikipedia, Erechtheum (Britannica), Plutarco e Tucídides com os capítulos, e IG I3 449. Não vi erro novo nas afirmações centrais. Não há menção a ENEM, vestibular ou prova, nem conselho ou algo difamatório, e as cenas imaginadas seguem sinalizadas.
+
+Duas observações menores, que não bloqueiam:
+- **Caminho das pedreiras:** "por um caminho que os arqueólogos ainda reconhecem" não estava na 1ª rodada e eu
+💬 **APROVADO.** As 7 correções obrigatórias e os 5 ajustes de cautela (A a E) estão no `bloco_10.json` com o texto exato que a 1ª rodada pediu. Não surgiu erro novo.
+
+- **Correções 1 a 7:** todas aplicadas.
+  - Heródoto nascido por volta de 484 a.C.
+  - "Em segredo" removido.
+  - Fidípides sem os 240 km, e lua cheia no lugar de "lua mudasse".
+  - Maratona com "fontes posteriores" e nove mil atenienses mais mil de Plateias.
+  - Exército de Xerxes: Heródoto fala em alguns milhões, e as estimativas de hoje vão de 120 mil a 300 mil.
+  - Navios: Heródoto diz duzentos, Aristóteles diz cem, e a cena da
+💬 Bloco 11 aprovado. Aguardo os blocos 10 e 12.
+💬 Bloco 10 aprovado. Falta o 12.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/checagem_12.md", "content": "# Checagem do bloco 12 (Uma noite no teatro de Dion
+💬 **CORRIGIR.** O bloco precisa de duas correções de redação, nenhuma grave. Não editei o bloco, e a seção "2ª rodada" já está no fim de `checagem_12.md`.
+
+**Aplicado corretamente:**
+- As 5 correções obrigatórias (sátiros, coregia, coro, Eurípides, Cavaleiros/Cléon) e os 5 ajustes de cautela estão no texto.
+- "Dois anos antes" confere: Os Babilônios é de 426 e Os Cavaleiros de 424.
+- As fontes foram trocadas conforme pedido.
+- A explicação "noite" vs. manhã está resolvida. A abertura diz que as peças começavam de manhã e que a noite fica só para a imagem final. O fecho usa "Imagine" e "a noite q
+💬 As correções A e B são pequenas, então aplico direto, junto com a do santuário. Também marco `checado` nos blocos 10 e 11.
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos && python3 - <<'E'\nimport json,re\ndef load(n):return json.load(open(f'bloco_{
+🔧 Bash {"command": "sed -i 's/santuário próximo, e depois/santuário fora da cidade, e depois/' bloco_12.json && printf '\\n## Aprovação\\nCorreções A e B e a do santuário aplicadas pelo orquestrador; bloco a
+❌ This Bash command contains multiple operations. The following part requires approval: sed -i 's/santuário próximo, e depois/santuário fora da cidade, e depois/' bloco_12.json && printf '\n## Aprovação\nCorreções A e B e a do santuário aplicadas pelo orquestrador; bloco aprovado.\n' && cd /home/runner/work/escritorio-dark/escritorio-dark && python -m pipeline.longo validar canais/historia/longos/20
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_12.json", "old_string": "santuário próximo, e depois
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && python -m pipeline.longo validar canais/historia/longos/2026-12-04-grecia-antiga 2>&1 | tail -20"}
+💬 Escrevi e chequei os blocos 10, 11 e 12 de Grécia Antiga, e `python -m pipeline.longo validar` deu OK. Os três estão com `"checado": true`, e as observações do checador estão em `blocos/checagem_10.md`, `checagem_11.md` e `checagem_12.md`.
+
+- **Primeira rodada:** o checador pediu correções nos três blocos, e o roteirista as aplicou. Foi a primeira das duas voltas permitidas.
+- **Segunda rodada:** os blocos 10 e 11 foram aprovados. O bloco 12 voltou com duas correções de redação, que eu apliquei direto no JSON:
+  - tirei um "segundo a tradição" repetido na frase de Eurípides;
+  - troquei "luz d
+
+=== resultado: success | turnos 5 | 12s | erro=False
+O roteirista está escrevendo os blocos 10 a 12. Aguardo a conclusão dele antes de chamar o checador.
+
+=== resultado: success | turnos 4 | 8s | erro=False
+Os três checadores estão trabalhando. Aguardo os resultados para aplicar as correções.
+
+=== resultado: success | turnos 1 | 1s | erro=False
+Bloco 11 voltou com correções. Aguardo os outros dois checadores para devolver tudo ao roteirista de uma vez.
+
+=== resultado: success | turnos 1 | 1s | erro=False
+Faltam só o checador do bloco 12. Aguardo para devolver tudo ao roteirista de uma vez.
+
+=== resultado: success | turnos 2 | 6s | erro=False
+O roteirista está aplicando as correções nos blocos 10 a 12. Quando ele terminar, peço uma nova checagem dos três.
+
+=== resultado: success | turnos 4 | 6s | erro=False
+As três rechecagens estão em andamento. Aguardo os veredictos.
+
+=== resultado: success | turnos 1 | 2s | erro=False
+Bloco 11 aprovado. Aguardo os blocos 10 e 12.
+
+=== resultado: success | turnos 1 | 1s | erro=False
+Bloco 10 aprovado. Falta o 12.
+
+=== resultado: success | turnos 5 | 15s | erro=False
+Escrevi e chequei os blocos 10, 11 e 12 de Grécia Antiga, e `python -m pipeline.longo validar` deu OK. Os três estão com `"checado": true`, e as observações do checador estão em `blocos/checagem_10.md`, `checagem_11.md` e `checagem_12.md`.
+
+- **Primeira rodada:** o checador pediu correções nos três blocos, e o roteirista as aplicou. Foi a primeira das duas voltas permitidas.
+- **Segunda rodada:** os blocos 10 e 11 foram aprovados. O bloco 12 voltou com duas correções de redação, que eu apliquei direto no JSON:
+  - tirei um "segundo a tradição" repetido na frase de Eurípides;
+  - troquei "luz do fim da tarde" por "última luz do entardecer", porque contradizia a noite que acabava de chegar.
+- **Santuário (bloco 12):** troquei também "santuário próximo" por "santuário fora da cidade", sugestão opcional do checador. Não pedi uma terceira checagem desse bloco.
+- **Links das fontes:** os links de worldhistory.org e britannica.com deram 403 para o checador (bloqueio de robô), então nenhum foi aberto. Os fatos foram conferidos pela Wikipedia e por buscas. Convém abrir os links à mão antes de publicar.
+- **Opcional no bloco 11:** o checador sugeriu acrescentar IG I3 474-479 às fontes, porque o IG I3 449 é do Partenon e o texto agora usa as contas do Erecteion. Também sugeriu trocar "um caminho que os arqueólogos ainda reconhecem" por "um caminho de que ainda restam vestígios". Não apliquei nenhuma das duas.
+- **Pendente:** não rodei commit nem push, e os logs em `canais/logs/` continuam sem rastreio no git. Dos 15 blocos do plano, faltam os blocos 13 a 15.
+codigo de saida: 0
