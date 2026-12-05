@@ -1,0 +1,87 @@
+00:42:14 INFO ilustrações: higgsfield desligado (sem chave)
+00:42:25 INFO HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+00:42:25 INFO HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+00:42:26 INFO Processing audio with duration 00:41.182
+[0;93m2026-12-05 00:42:26.040092341 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+00:42:26 INFO VAD filter removed 00:00.000 of audio
+00:42:34 INFO Processing audio with duration 00:41.182
+00:42:34 INFO VAD filter removed 00:00.000 of audio
+00:43:04 INFO narrador gemini (Charon): bloco 1/12
+00:43:20 INFO Processing audio with duration 01:01.642
+00:43:20 INFO VAD filter removed 00:00.000 of audio
+00:43:33 INFO Processing audio with duration 01:01.642
+00:43:33 INFO VAD filter removed 00:00.000 of audio
+00:44:07 INFO narrador gemini (Charon): bloco 2/12
+00:44:23 INFO Processing audio with duration 01:04.232
+00:44:23 INFO VAD filter removed 00:00.000 of audio
+00:44:37 INFO Processing audio with duration 01:04.232
+00:44:37 INFO VAD filter removed 00:00.000 of audio
+00:45:12 INFO narrador gemini (Charon): bloco 3/12
+00:45:12 WARNING Gemini TTS: cota do modelo gemini-3.8-flash-tts acabou — trocando de modelo
+00:45:37 INFO Processing audio with duration 01:13.440
+00:45:37 INFO VAD filter removed 00:00.000 of audio
+00:45:50 INFO Processing audio with duration 01:13.440
+00:45:50 INFO VAD filter removed 00:00.000 of audio
+00:46:24 INFO narrador gemini (Charon): bloco 4/12
+00:46:48 WARNING Gemini TTS devolveu resposta sem áudio (gemini-3.1-flash-tts-preview, SAFETY) — tentando de novo
+00:47:16 WARNING Gemini TTS devolveu resposta sem áudio (gemini-3.1-flash-tts-preview, SAFETY) — tentando de novo
+00:47:44 INFO Processing audio with duration 01:11.971
+00:47:44 INFO VAD filter removed 00:00.000 of audio
+00:47:56 INFO Processing audio with duration 01:11.971
+00:47:56 INFO VAD filter removed 00:00.000 of audio
+00:48:31 INFO narrador gemini (Charon): bloco 5/12
+00:48:52 INFO Processing audio with duration 00:54.851
+00:48:52 INFO VAD filter removed 00:00.000 of audio
+00:49:02 INFO Processing audio with duration 00:54.851
+00:49:02 INFO VAD filter removed 00:00.000 of audio
+00:49:33 INFO narrador gemini (Charon): bloco 6/12
+00:50:03 INFO Processing audio with duration 01:11.331
+00:50:03 INFO VAD filter removed 00:00.000 of audio
+00:50:17 INFO Processing audio with duration 01:11.331
+00:50:17 INFO VAD filter removed 00:00.000 of audio
+00:50:52 INFO narrador gemini (Charon): bloco 7/12
+00:51:21 INFO Processing audio with duration 01:12.131
+00:51:21 INFO VAD filter removed 00:00.000 of audio
+00:51:36 INFO Processing audio with duration 01:12.131
+00:51:36 INFO VAD filter removed 00:00.000 of audio
+00:52:13 INFO narrador gemini (Charon): bloco 8/12
+00:52:13 WARNING Gemini TTS: cota do modelo gemini-2.5-flash-preview-tts acabou — trocando de modelo
+00:52:24 INFO Processing audio with duration 01:28.692
+00:52:24 INFO VAD filter removed 00:00.000 of audio
+00:52:42 INFO Processing audio with duration 01:28.692
+00:52:42 INFO VAD filter removed 00:00.000 of audio
+00:53:21 INFO narrador gemini (Charon): bloco 9/12
+00:53:29 INFO Processing audio with duration 01:01.832
+00:53:29 INFO VAD filter removed 00:00.000 of audio
+00:53:41 INFO Processing audio with duration 01:01.832
+00:53:42 INFO VAD filter removed 00:00.000 of audio
+00:54:16 INFO narrador gemini (Charon): bloco 10/12
+00:54:26 INFO Processing audio with duration 01:32.312
+00:54:27 INFO VAD filter removed 00:00.000 of audio
+00:54:45 INFO Processing audio with duration 01:32.312
+00:54:45 INFO VAD filter removed 00:00.000 of audio
+00:55:03 WARNING narração REPROVADA (tentativa 1): 28 de 251 palavras ouvidas não estão no roteiro — refazendo
+00:55:03 WARNING Gemini TTS: cota do modelo gemini-3.8-flash-lite-tts acabou — trocando de modelo
+00:55:03 WARNING Gemini TTS: cota do modelo gemini-2.5-pro-preview-tts acabou — trocando de modelo
+00:55:03 WARNING Gemini indisponível (Gemini TTS: todos os modelos de voz bateram a cota grátis do dia)
+00:55:03 WARNING voz [google] falhou: segredo GOOGLE_TTS_API_KEY não configurado
+00:55:03 WARNING motor google indisponível: Nenhum motor de voz funcionou: google: segredo GOOGLE_TTS_API_KEY não configurado
+00:55:04 INFO voz [edge] teste_edge.wav
+00:55:04 INFO narrador do vídeo: edge
+00:55:48 INFO voz [edge] bloco_11.wav
+00:55:48 WARNING narração com a voz reserva (edge) para não arriscar instrução lida
+00:56:10 INFO narrador edge (Charon): bloco 11/12
+00:56:10 WARNING Gemini indisponível (Gemini TTS: todos os modelos de voz bateram a cota grátis do dia)
+00:56:10 WARNING motor google indisponível: Nenhum motor de voz funcionou: 
+00:56:11 INFO voz [edge] teste_edge.wav
+00:56:11 INFO narrador do vídeo: edge
+00:56:24 INFO voz [edge] bloco_12.wav
+00:56:24 WARNING narração com a voz reserva (edge) para não arriscar instrução lida
+00:56:46 INFO narrador edge (Charon): bloco 12/12
+00:56:46 INFO gerando 67 ilustrações…
+00:56:46 WARNING Flux: cota grátis do dia acabou (4006: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if)
+00:56:46 WARNING Flux: cota grátis do dia acabou (4006: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if)
+00:56:46 WARNING Flux: cota grátis do dia acabou (4006: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if)
+00:56:46 WARNING Flux: cota grátis do dia acabou (4006: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if)
+00:56:46 INFO ilustrações prontas: 0 geradas (67 pedidas)
+00:56:47 WARNING cota de imagens: -1 de 66 desenhos prontos — montagem adiada
