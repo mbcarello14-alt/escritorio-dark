@@ -74,6 +74,9 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 - Short "o que todo mundo acha que sabe" sobre outro clássico muito conhecido (nome, autoria ou final confundidos), no molde do Frankenstein (463 views), publicado no mesmo dia do longo do livro; checar o texto antes.
 - Short e longo sobre um clássico de leitura obrigatória dos vestibulares 2027 (dizer qual vestibular), com o Short irmão publicado no mesmo dia do longo e o gancho de "o que todo mundo acha que sabe", no molde do Frankenstein (463 views); checar o texto antes.
 
+### 2026-12-05
+- Short "frases famosas que não são do livro" sobre outro clássico muito citado em cartões e redes (no molde do Pequeno Príncipe, 104 views em 54 h, o melhor Short recente do canal), apontando para o longo do livro; checar a autoria de cada frase antes.
+
 ## Padrões (após 5 longos com dados, 23/11)
 
 **Funcionando**
