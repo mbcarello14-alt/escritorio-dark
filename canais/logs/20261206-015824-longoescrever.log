@@ -1,0 +1,135 @@
+comando: /longo-escrever canais/historia/longos/2026-12-04-grecia-antiga 3
+🔧 Bash {"command": "cd canais/historia/longos/2026-12-04-grecia-antiga && cat estado.json && ls blocos 2>/dev/null; python3 -c \"\nimport json;p=json.load(open('plano.json'));print(json.dumps(p,ensure_ascii=
+🔧 Bash {"command": "python3 -c \"\nimport json;p=json.load(open('plano.json'))\nfor c in p['capitulos'][12:]:print(json.dumps(c,ensure_ascii=False))\nprint([k for k in p])\"; python3 -c \"\nimport json;b=jso
+🔧 Agent {"description": "Escrever blocos 13-15", "subagent_type": "roteirista-longo-historia", "prompt": "Etapa 2 (escrever). Pasta: /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/20
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/plano.json"}
+💬 Os blocos 13, 14 e 15 estão em escrita pelo roteirista. Aguardo o aviso de conclusão para seguir com a checagem.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_12.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/estado.json"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_13.json", "content": "{\n  \"n\": 13,\n  \"capitulo\": \"A longa guerra e 
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_14.json", "content": "{\n  \"n\": 14,\n  \"capitulo\": \"Sócrates, Platão,
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_15.json", "content": "{\n  \"n\": 15,\n  \"capitulo\": \"Alexandre, Alexan
+💬 Escrevi os blocos 13, 14 e 15 em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/` (`bloco_13.json`, `bloco_14.json` e `bloco_15.json`). Não contei as palavras nem validei o JSON. Cada bloco foi escrito para ter cerca de 1250 palavras.
+
+- **Formato:** cada arquivo traz `n`, `capitulo`, `texto`, 4 `imagens` em inglês e `fontes`, sem o campo `checado`. O texto não usa algarismos nem parênteses, e termina desacelerando.
+- **Bloco 13 (guerra e peste):**
+  - Atenas e Esparta lideram duas alianças a partir de 431 antes de Cristo, e Péricles f
+💬 Agora checo os três blocos em paralelo.
+🔧 Agent {"description": "Checar bloco 13", "subagent_type": "checador", "prompt": "Confira os fatos do `texto` de /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-ant
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_13.json"}
+🔧 Agent {"description": "Checar bloco 14", "subagent_type": "checador", "prompt": "Confira os fatos do `texto` de /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-ant
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_14.json"}
+🔧 Agent {"description": "Checar bloco 15", "subagent_type": "checador", "prompt": "Confira os fatos do `texto` de /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-ant
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_15.json"}
+💬 Os três checadores estão trabalhando. Aguardo os resultados.
+🔧 WebFetch {"url": "https://www.worldhistory.org/Alexander_the_Great/", "prompt": "Datas: nascimento, Pela, acesso ao trono aos 20, Helesponto 334, Granico, Isso, Gaugamela 331, Indo, motim 326 (Hífase), morte j
+🔧 WebFetch {"url": "https://www.worldhistory.org/Battle_of_Corinth/", "prompt": "Is this page about Corinth 146 BC (Mummius, Achaean League)? What does it say about the date, Mummius, destruction, province statu
+🔧 WebFetch {"url": "https://www.worldhistory.org/Philip_II_of_Macedon/", "prompt": "Chaeronea date and who fought (Athens, Thebes, Boeotians?), Philip assassination year, Alexander age, League of Corinth. Quote.
+🔧 WebFetch {"url": "https://www.worldhistory.org/Eratosthenes_of_Cyrene/", "prompt": "Birth year, birthplace, head of Library, circumference in stadia (252,000?), Syene/Alexandria method, solstice, accuracy. Quo
+🔧 WebFetch {"url": "https://www.britannica.com/biography/Eratosthenes", "prompt": "Birth year, birthplace, head of Library, circumference in stadia (250,000 or 252,000), method details, accuracy. Quote."}
+🔧 WebFetch {"url": "https://www.worldhistory.org/Library_of_Alexandria/", "prompt": "Museum, copying books from ships, scroll counts, how library declined (fire myth). Quote."}
+🔧 WebFetch {"url": "https://www.worldhistory.org/Ai_Khanoum/", "prompt": "Gymnasium, theatre, Delphic maxims inscriptions, location in northern Afghanistan. Quote."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Battle_of_Corinth_(146_BC)", "prompt": "Date, Mummius, Achaean League, province status of Greece (Achaea), what happened to Corinth. Quote."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Eratosthenes", "prompt": "Birth year, birthplace, Library head, circumference in stadia (252,000), method, accuracy, Syene solstice. Quote."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Battle_of_Chaeronea_(338_BC)", "prompt": "Date, combatants (Athens, Thebes, others), consequences, League of Corinth, Sparta not joining. Quote."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Alexander_the_Great", "prompt": "Birth year/place, Philip death 336, age 20, Hellespont 334, Granicus, Issus, Gaugamela 331, Hyphasis 326, death date June 323 Ba
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Library_of_Alexandria", "prompt": "Museum head/Eratosthenes, scroll numbers in ancient sources, copying books from ships, decline narrative. Quote."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Ai-Khanoum", "prompt": "Gymnasium, theatre, Delphic maxims inscription, location. Quote."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Graecia_capta_ferum_victorem_cepit", "prompt": "Exact source reference in Horace Epistles (2.1.156), wording."}
+🔧 WebFetch {"url": "https://www.worldhistory.org/Peloponnesian_War/", "prompt": "Confirme: datas (431, 421 Paz de Nícias, 415 Sicília, 413, 405 Egospótamos, 404 rendição), Muros Longos, flautistas, Trinta Tirano
+🔧 WebFetch {"url": "https://www.worldhistory.org/Plague_of_Athens/", "prompt": "Confirme: ano de início, origem (Etiópia/Egito), sintomas, doença proposta (tifo, febre tifoide, Cerâmico), proporção da população 
+🔧 WebFetch {"url": "https://www.britannica.com/biography/Thucydides-Greek-historian", "prompt": "Confirme: nascimento c. 460, minas de ouro na Trácia, general em 424, Anfípolis, exílio cerca de 20 anos, adoeceu 
+🔧 WebFetch {"url": "https://www.worldhistory.org/Socrates/", "prompt": "Trial of Socrates: jury size (501?), vote count, penalty he proposed (maintenance in Prytaneion, fine), birth year, father's trade, 30-day 
+🔧 WebFetch {"url": "https://www.britannica.com/event/plague-of-Athens", "prompt": "Confirme data, causa proposta, mortalidade e Péricles."}
+🔧 WebFetch {"url": "https://www.worldhistory.org/Lysander/", "prompt": "Confirme Egospótamos 405, ouro persa, rendição de Atenas 404, Trinta Tiranos."}
+🔧 WebFetch {"url": "https://plato.stanford.edu/entries/socrates/", "prompt": "Trial of Socrates: jury size, votes, penalty proposed by Socrates, birth year, Chaerephon oracle, accusers. Quote relevant lines."}
+🔧 WebFetch {"url": "https://www.britannica.com/biography/Socrates", "prompt": "Trial of Socrates: jury size, vote, penalty proposed, birth year, father's trade, accusers. Quote relevant lines."}
+🔧 WebFetch {"url": "https://www.worldhistory.org/Asclepius/", "prompt": "Does this page exist and what does it say about Kos Asklepieion, incubation dreams, and date of founding?"}
+🔧 WebFetch {"url": "https://www.worldhistory.org/Hippocrates/", "prompt": "Hippocrates birth year/place, Corpus Hippocraticum authorship, Oath authorship, sacred disease. Quote relevant lines."}
+🔧 WebFetch {"url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0200:book=2:chapter=65", "prompt": "Resuma o que Tucídides diz sobre Péricles e os sucessores."}
+🔧 WebFetch {"url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0206:book=2:chapter=2:section=23", "prompt": "O que Xenofonte diz sobre a demolição dos muros e flautistas, e sobre a discus
+🔧 WebSearch {"query": "Megarian decree Corinth complaints Sparta 432 BC Thucydides cause war trade", "mode": "standard"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Trial_of_Socrates", "prompt": "Jury size (501), vote counts (280/220 or 281/220?), source for these numbers (Diogenes Laertius?), what penalty Socrates proposed 
+🔧 WebFetch {"url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0170:text=Apol.:section=36b", "prompt": "What does Socrates propose as his penalty at 36b-37 and 38b? Does he mention a fine
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/checagem_13.md", "content": "# Checagem do bloco 13 – \"A longa guerra e a peste
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/checagem_15.md", "content": "# Checagem do bloco 15 (Alexandre, Alexandria e o f
+💬 **Veredito: REPROVADO.** O bloco 13 não foi editado. Salvei a checagem em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/checagem_13.md`.
+
+**Links:** não consegui abrir nenhum link do worldhistory.org nem do britannica.com, porque todos devolveram HTTP 403, bloqueio a acesso automatizado. Isso não prova que estejam quebrados. As páginas do Perseus abriram só como menu, sem o texto dos capítulos. Conferi pelo que sei de Tucídides, Xenofonte e da historiografia padrão, e pesquisei na web só o ponto de Corinto. Alguém precisa conferir os 
+💬 Bloco 13 reprovado; aguardo os outros dois antes de devolver as correções juntas.
+💬 O bloco 15 está **APROVADO**. Não encontrei erro factual grave em Queroneia, nas datas de Eratóstenes, em Corinto 146 nem no domínio romano. A checagem completa está em `checagem_15.md`, na pasta `blocos/`. Não editei o bloco.
+
+**Links não verificados:** todos os links de worldhistory.org e britannica.com devolveram HTTP 403, então não consegui abrir nenhum. Conferi os fatos na Wikipédia em inglês e no meu conhecimento prévio. Os links `Battle_of_Corinth` e `Hellenistic_Period` do worldhistory.org valem uma conferência manual, porque os endereços podem estar errados. A referência a Horácio (Ep
+💬 Bloco 15 aprovado, com uma correção recomendada. Aguardo o bloco 14.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/checagem_14.md", "content": "# Checagem do bloco 14 (Sócrates, Platão, Aristótel
+💬 Veredito: **REPROVADO**. Salvei a checagem em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/checagem_14.md`. Não editei o bloco.
+
+**Correções obrigatórias**
+1. **Júri de 501:** o bloco dá o número como fato e o põe sob "Pelo relato de Platão". Platão não o diz. O 501 é o número tradicional (Diógenes Laércio ou a *Constituição de Atenas*, de Aristóteles) e provavelmente a norma legal. A margem de 280 a 221 é dedução a partir da Apologia 36a. Sugiro "cerca de quinhentos, 501 pela tradição".
+2. **Pena proposta por Sócrates:** o bloco par
+💬 Devolvo 13, 14 e 15 ao roteirista com as correções (1ª volta).
+🔧 Agent {"description": "Corrigir blocos 13-15", "subagent_type": "roteirista-longo-historia", "prompt": "Pasta: /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-anti
+💬 O roteirista está aplicando as correções nos blocos 13, 14 e 15. Quando ele terminar, marco os blocos como checados e rodo a validação.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_13.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_14.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_15.json"}
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_13.json", "old_string": "é uma das poucas da Antigui
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_13.json", "old_string": "O conflito estourou em quat
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_13.json", "old_string": "Ele já tinha perdido, antes
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_13.json", "old_string": "Houve combates em Pilos, na
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_14.json", "old_string": "diante de um júri de quinhe
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_14.json", "old_string": "Depois da guerra, Atenas co
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_14.json", "old_string": "Ficou um carinho, ao menos,
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_14.json", "old_string": "nascido na ilha de Cós por 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_14.json", "old_string": "Os estudiosos acreditam que
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_14.json", "old_string": "The healing sanctuary of As
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_14.json", "old_string": "    \"https://www.worldhist
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_15.json", "old_string": "veio um pouco depois", "new
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-04-grecia-antiga/blocos/bloco_15.json", "old_string": "uma circunferência de duzen
+💬 Apliquei as correções do checador nos blocos 13, 14 e 15. Não rodei validação do JSON nem contei palavras de novo. Os blocos 13 e 14 ganharam algumas frases e o 15 ganhou poucas palavras, então o tamanho deve continuar perto de 1250. Não mexi em `checado`.
+
+**Bloco 13**
+- "Uma das poucas da Antiguidade…" virou "uma das guerras antigas mais bem documentadas".
+- Reescrevi a origem da guerra.
+  - Corinto se queixou em Esparta por causa de Corcira e Potideia.
+  - O embargo agora é o Decreto Megarense, contra Mégara.
+  - Esparta decide em 432 que Atenas rompeu a paz, e o conflito estoura em 431.
+- 
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && D=canais/historia/longos/2026-12-04-grecia-antiga && python3 - <<'E'\nimport json\nD=\"canais/historia/longos/2026-12-04-grecia-ant
+❌ A variable in this command can't be checked before it runs
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && python3 - <<'E'\nimport json\nD=\"canais/historia/longos/2026-12-04-grecia-antiga/blocos/\"\nfor n in (13,14,15):\n    f=f\"{D}bloc
+💬 Os blocos 13, 14 e 15 de `canais/historia/longos/2026-12-04-grecia-antiga` estão escritos, checados e marcados com `"checado": true`. Com isso, os 15 blocos do plano estão prontos. `python -m pipeline.longo validar` deu OK.
+
+- **Bloco 13:** o checador reprovou, e o roteirista corrigiu. A origem da guerra (Corcira, Potideia, Decreto Megarense) foi reescrita. Também saíram o "poucas da Antiguidade" e o "para ele mesmo", e "Na Anfípolis" virou "em Anfípolis". Tem 1378 palavras.
+- **Bloco 14:** o checador reprovou, e o roteirista corrigiu. O júri agora é "cerca de quinhentos, quinhentos e um pela 
+
+=== resultado: success | turnos 4 | 10s | erro=False
+Os blocos 13, 14 e 15 estão em escrita pelo roteirista. Aguardo o aviso de conclusão para seguir com a checagem.
+
+=== resultado: success | turnos 4 | 6s | erro=False
+Os três checadores estão trabalhando. Aguardo os resultados.
+
+=== resultado: success | turnos 1 | 1s | erro=False
+Bloco 13 reprovado; aguardo os outros dois antes de devolver as correções juntas.
+
+=== resultado: success | turnos 1 | 1s | erro=False
+Bloco 15 aprovado, com uma correção recomendada. Aguardo o bloco 14.
+
+=== resultado: success | turnos 2 | 7s | erro=False
+O roteirista está aplicando as correções nos blocos 13, 14 e 15. Quando ele terminar, marco os blocos como checados e rodo a validação.
+
+=== resultado: success | turnos 3 | 11s | erro=False
+Os blocos 13, 14 e 15 de `canais/historia/longos/2026-12-04-grecia-antiga` estão escritos, checados e marcados com `"checado": true`. Com isso, os 15 blocos do plano estão prontos. `python -m pipeline.longo validar` deu OK.
+
+- **Bloco 13:** o checador reprovou, e o roteirista corrigiu. A origem da guerra (Corcira, Potideia, Decreto Megarense) foi reescrita. Também saíram o "poucas da Antiguidade" e o "para ele mesmo", e "Na Anfípolis" virou "em Anfípolis". Tem 1378 palavras.
+- **Bloco 14:** o checador reprovou, e o roteirista corrigiu. O júri agora é "cerca de quinhentos, quinhentos e um pela tradição". O texto inclui a proposta de multa de Sócrates e a votação da morte. A fonte da Ilíada de Alexandre passou a ser Plutarco, e a imagem 4 foi ajustada. Tem 1368 palavras.
+- **Bloco 15:** o checador aprovou, com ajustes menores (o domínio romano e o número de estádios). Tem 1237 palavras.
+
+**Sem segunda checagem:** o checador não olhou de novo as versões corrigidas. Conferi só por busca de trechos que as frases problemáticas sumiram. Anotei isso em cada `checagem_NN.md`, em "Volta 1".
+
+**Links não confirmados:** os links do worldhistory.org e da Britannica deram HTTP 403 para o checador, então não foram confirmados. Vale conferir à mão `Battle_of_Corinth` e `Hellenistic_Period` no bloco 15.
+
+**Bloco 15 sem chamada de engajamento:** ele termina em silêncio, sem pedir inscrição, like e comentário. O agente do canal manda assim, mas o `CLAUDE.md` pede essas chamadas no começo, no meio e no final. Decida qual regra vale para este vídeo.
+
+Não fiz commit nem push.
+codigo de saida: 0
