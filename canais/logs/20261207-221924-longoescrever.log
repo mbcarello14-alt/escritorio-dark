@@ -1,0 +1,194 @@
+comando: /longo-escrever canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes 3
+🔧 Bash {"command": "cd canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes && cat estado.json && ls blocos 2>/dev/null && head -c 3000 plano.json && grep -l '\"checado\": *true' blocos/*.json"
+🔧 Bash {"command": "python3 -c \"\nimport json;p=json.load(open('plano.json'))\nprint([k for k in p])\nfor c in p['capitulos'][8:13]:print(json.dumps(c,ensure_ascii=False))\nb=json.load(open('blocos/bloco_09
+🔧 Agent {"subagent_type": "roteirista-longo-livros", "description": "Escrever blocos 10 a 12", "prompt": "Etapa 2 (escrever). Pasta: /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026
+💬 Os blocos 10 a 12 estão com o roteirista. Aguardo o fim para chamar o checador.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/estado.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/plano.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_09.json"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_10.json", "content": "{\n  \"n\": 10,\n  \"capitulo\": 
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_11.json", "content": "{\n  \"n\": 11,\n  \"capitulo\": 
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_12.json", "content": "{\n  \"n\": 12,\n  \"capitulo\": 
+💬 Escrevi os blocos 10, 11 e 12 em `/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/`. Cada um tem `n`, `capitulo`, `texto`, 4 `imagens` e `fontes`, sem o campo `checado`. Não contei as palavras nem validei o JSON.
+
+- **Bloco 10, "O Idiota — bondade em um mundo de interesses":** cobre a noite de aniversário de Nastássia e os cem mil rublos na lareira. Passa pelo triângulo com Rogójin, pela troca de cruzes e por Aglaia. Segue com Ippólit e com o paralelo com Dom Quixote.
+- **Bloco 11, "O Idiota — o desfecho e a crítica":*
+🔧 Agent {"subagent_type": "checador", "description": "Checar bloco 10", "prompt": "Confira os fatos do `texto` de /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_10.json"}
+🔧 Agent {"subagent_type": "checador", "description": "Checar bloco 11", "prompt": "Confira os fatos do `texto` de /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_11.json"}
+🔧 Agent {"subagent_type": "checador", "description": "Checar bloco 12", "prompt": "Confira os fatos do `texto` de /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-
+💬 Os três checadores estão rodando, um para cada bloco (10, 11 e 12). Espero os vereditos antes de marcar `checado` e rodar a validação.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_12.json"}
+🔧 WebFetch {"url": "https://www.gutenberg.org/ebooks/64317", "prompt": "Qual é o título e autor deste livro?"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Great_Gatsby", "prompt": "Confirme: data de publicação (abril 1925?), título Trimalchio in West Egg e quem aconselhou contra e quando mudou; Nick chega a Nov
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Idiot", "prompt": "Plot of Part IV: vase, wedding day, murder timing, Schneider, Rogozhin sentence (15 years), Aglaia's marriage. Also who says 'lose faith' 
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Body_of_the_Dead_Christ_in_the_Tomb", "prompt": "Dostoevsky visit to Basel 1867, Anna's fear of epileptic fit, quote 'lose faith' and who says it in The Idio
+🔧 WebFetch {"url": "https://www.gutenberg.org/cache/epub/2638/pg2638.txt", "prompt": "Part I chapters 15-16 (Nastasya's birthday party). Who announces Myshkin's inheritance, when (before or after Rogozhin's arri
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Idiot", "prompt": "Plot summary: inheritance timing and source; Ippolit's age and suicide attempt (pistol misfire, where); Aglaia and Pushkin's Poor Knight p
+🔧 WebFetch {"url": "https://www.nybooks.com/articles/1998/11/19/dostoevsky-don-quixote/", "prompt": "Does this page exist and discuss Dostoevsky, Myshkin and Don Quixote? Summarize."}
+🔧 WebSearch {"query": "The Idiot conclusion Schneider Myshkin returns Switzerland \"Schneider\" Evgenii Pavlovich \"incurable\" idiot Dostoevsky ending", "mode": "standard"}
+🔧 WebFetch {"url": "https://www.gutenberg.org/cache/epub/2638/pg2638.txt", "offset": 200000, "prompt": "Find the birthday party scene (Nastasya Philipovna, Rogozhin with 100,000 roubles, Myshkin's proposal, inhe
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_12.md", "content": "# Checagem do bloco 12 (O Grande
+🔧 WebSearch {"query": "The Idiot Part IV chapter 10 Nastasya Filippovna wedding Pavlovsk church \"eight o'clock\" evening Rogozhin carriage \"Save me\"", "mode": "standard"}
+🔧 WebFetch {"url": "https://www.gutenberg.org/cache/epub/2638/pg2638.txt", "offset": 300000, "prompt": "Birthday party scene end of Part I: who announces Myshkin's inheritance and from whom (Salazkin?), order re
+💬 **Veredito: CORRIGIR.** Salvei as observações em `/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_12.md`. Não editei o bloco.
+
+**Pontos que você pediu**
+- **Gutenberg 64317:** corresponde a *The Great Gatsby*, de Fitzgerald.
+- **Publicação em abril de 1925:** confere. O livro saiu em 10 de abril de 1925.
+- **Great Neck em 1922:** confere. A mudança foi em outubro de 1922.
+- **Morte em 1940:** confere. Ele morreu achando que tinha fracassado.
+- **Motivo de Nick:** confere. Ele vai para Nova York aprender o negó
+💬 Aguardo os outros dois checadores. Quando chegarem, mando todas as correções juntas ao roteirista.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_11.md", "content": "# Checagem do bloco 11 (O Idiota
+💬 **Veredito: CORRIGIR.** Salvei a checagem em `/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_11.md`. Não editei o bloco.
+
+**Correções obrigatórias**
+1. **Frase do quadro:** o trecho "Rogójin comentara na época que qualquer pessoa poderia perder a fé olhando para ele" atribui a fala à pessoa errada. No romance, quem diz isso é Míchkin, diante da cópia na casa de Rogójin, e Rogójin concorda. Sugestão: "Míchkin comentara… e Rogójin concordara."
+2. **Horário do casamento:** o trecho "Na manhã da cerimônia, em fre
+💬 Falta só o checador do bloco 10.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_10.md", "content": "# Checagem do bloco 10 (O Idiota
+💬 **Veredito: CORRIGIR.** Salvei a checagem em `/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_10.md`. Não editei o bloco.
+
+O conselho "não" a Nastássia, o maço de cem mil, o dote de 75 mil de Tótski e a pistola de Ippólit que falha conferem. Há erros e imprecisões em outros pontos:
+
+1. **Herança:** o texto diz "por morte de uma tia distante" e abre com "Mesmo assim". No livro, o pedido de casamento vem antes. Depois uma carta de um advogado de Moscou, lida por Ptítsin, confirma a herança de uma tia. "Distante"
+🔧 Agent {"subagent_type": "roteirista-longo-livros", "description": "Corrigir blocos 10 a 12", "prompt": "Pasta: /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-d
+💬 Os três checadores reprovaram os blocos 10, 11 e 12. Mandei todas as correções ao roteirista (primeira volta de duas) e espero a resposta dele. Depois disso, os checadores revisam de novo.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_10.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_11.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_12.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_10.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_11.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_12.json"}
+🔧 WebFetch {"url": "https://www.gutenberg.org/cache/epub/2638/pg2638.txt", "prompt": "In Part I, the scene where Nastasya Filippovna throws the packet of money in the fire: give the exact sequence, quoting the E
+🔧 WebFetch {"url": "https://www.gutenberg.org/cache/epub/64317/pg64317.txt", "prompt": "Chapter 3: who delivers the invitation note to Nick (chauffeur or butler)? Also quote how Gatsby's house is described (Hote
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_10.json", "old_string": "Naquela 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_10.json", "old_string": "Parentes
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_10.json", "old_string": "O prínci
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_10.json", "old_string": "É salvo 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_10.json", "old_string": "Ela lhe 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_10.json", "old_string": "O própri
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_10.json", "old_string": "A difere
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_10.json", "old_string": "Os joven
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_11.json", "old_string": "Na manhã
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_11.json", "old_string": "Míchkin 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_11.json", "old_string": "Rogójin 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_11.json", "old_string": "onde o m
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_11.json", "old_string": "A snowy 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_12.json", "old_string": "Foi desa
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_12.json", "old_string": "vai a No
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_12.json", "old_string": "uma cópi
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_12.json", "old_string": "entregue
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_12.json", "old_string": "Daisy te
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_12.json", "old_string": "morreu e
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_12.json", "old_string": "Numa noi
+💬 Apliquei as correções obrigatórias nos blocos 10, 11 e 12. Nenhum está marcado como `checado`, e o checador precisa passar de novo. Também não rodei nenhuma validação.
+
+**Conferido no Gutenberg**
+- **Bloco 12, chofer:** o capítulo 3 de 64317 diz "A chauffeur in a uniform of robin's-egg blue". Troquei "mordomo" por "chofer uniformizado".
+- **Bloco 12, prefeitura:** o capítulo 1 diz "a factual imitation of some Hôtel de Ville in Normandy". O texto agora diz "uma cópia exagerada de uma prefeitura francesa".
+- **Bloco 12, outros ajustes:**
+  - A troca de título vem agora com Maxwell Perkins e "aca
+🔧 Agent {"subagent_type": "checador", "description": "Rechecar bloco 10", "prompt": "Segunda checagem de /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel
+🔧 Agent {"subagent_type": "checador", "description": "Rechecar bloco 11", "prompt": "Segunda checagem de /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_10.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_10.md"}
+🔧 Agent {"subagent_type": "checador", "description": "Rechecar bloco 12", "prompt": "Segunda checagem de /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_11.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_11.md"}
+💬 Os três checadores estão fazendo a segunda checagem. Quando terminarem, marco `checado` nos blocos aprovados e rodo a validação.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/bloco_12.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_12.md"}
+🔧 WebFetch {"url": "https://www.gutenberg.org/cache/epub/2638/pg2638.txt", "prompt": "Parte I, capítulo XVI (the evening at Nastasia's): give near-verbatim the passage where Nastasya throws the packet into the f
+🔧 WebFetch {"url": "https://www.gutenberg.org/cache/epub/2638/pg2638.txt", "prompt": "Does this text contain the scene where Nastasya throws the packet of money into the fire and Gania is told to pull it out? If
+🔧 WebFetch {"url": "https://www.gutenberg.org/cache/epub/2638/pg2638.txt", "prompt": "Find the passage in Part II chapter 4 (Rogozhin's house, copy of Holbein painting) where someone says a man might lose his fa
+🔧 WebFetch {"url": "https://www.gutenberg.org/cache/epub/2638/pg2638.txt", "prompt": "Quote closely (under 125 chars per quote) the fire/packet scene: Nastasya throws packet in fire, tells Gania to take it out, 
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes && ls . blocos | head -50; cat plano* 2>/dev/null | head -80"}
+❌ <tool_use_error>Error: No such tool available: Bash. Bash is not among the tools available here. Continue with the tools you have.</tool_use_error>
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/plano.md"}
+❌ File does not exist. Note: your current working directory is /home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes. Did you mean plano.json?
+🔧 WebFetch {"url": "https://www.gutenberg.org/cache/epub/2638/pg2638.txt", "prompt": "Find the last chapter's end: what Schneider concludes about the prince's prospects of cure (quote exact lines). Also quote th
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/plano.json"}
+🔧 WebFetch {"url": "https://www.gutenberg.org/cache/epub/2638/pg2638.txt", "prompt": "Find the scene in Rogozhin's house with the copy of Holbein's painting; quote exact lines about 'lose their faith' and who sa
+🔧 WebFetch {"url": "https://www.gutenberg.org/cache/epub/2638/pg2638.txt", "prompt": "Find the scene in Rogozhin's house with the copy of Holbein's painting ('Christ taken from the cross'); quote exact lines abo
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_12.md", "content": "# Checagem do bloco 12 (O Grande
+💬 **APROVADO**
+
+As quatro correções obrigatórias e as quatro sugestões da primeira checagem estão aplicadas em `bloco_12.json`. Reli o texto inteiro e não encontrei nada novo errado.
+
+- **Título:** o texto não diz mais que ele foi trocado "pouco antes da publicação".
+- **Estação:** Nick chega a Nova York na primavera de 1922.
+- **Convite:** quem o entrega é um chofer uniformizado, não um mordomo.
+- **Mansão:** é uma cópia de uma prefeitura francesa, não de um palácio.
+- **Frase da voz:** a voz "cheia de dinheiro" é atribuída a Gatsby, com Nick concordando.
+- **Luz verde:** a cena aparece como "j
+💬 Bloco 12 aprovado. Espero os blocos 10 e 11.
+🔧 WebFetch {"url": "https://www.gutenberg.org/cache/epub/2638/pg2638.txt", "prompt": "In Part I chapter XVI, does Nastasya mention Aglaya (Epanchin) as the one the prince should marry, in the refusal? Quote brie
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_11.md", "content": "# Checagem do bloco 11 (O Idiota
+💬 **APROVADO**
+
+Todas as correções da primeira rodada foram aplicadas no bloco. Não achei nenhum erro novo.
+
+- **Frase do quadro de Holbein:** o texto agora diz "Míchkin comentara na época que aquele quadro poderia fazer um homem perder a fé, e Rogójin concordara." Conferi no Gutenberg 2638, Parte II, cap. 4. Míchkin diz "a man's faith might be ruined by looking at that picture!" e Rogójin responde "So it is!".
+- **Horário do casamento:** agora é "Na noite da cerimônia", e "No dia seguinte" continua coerente.
+- **Míchkin depois da fuga:** "parado na calçada" virou "vestido para um casamento que 
+💬 Bloco 11 aprovado. Falta só o bloco 10.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_10.md", "content": "# Checagem do bloco 10 (O Idiota
+💬 **APROVADO**
+
+Sobrescrevi `/home/runner/work/escritorio-dark/escritorio-dark/canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/checagem_10.md` com o resultado. Não editei o bloco.
+
+- **Correções da rodada anterior:** as 11 foram aplicadas.
+- **Maço e pinças (Gutenberg 2638, Parte I, cap. XVI):**
+  - Nastássia manda Gánia pôr a mão no fogo.
+  - Gánia fica imóvel, de braços cruzados e olhos fixos nas chamas.
+  - Depois ele joga Ferdíschenko longe, vai para a porta e desmaia.
+  - Só então ela pega as pinças, tira o maço e diz que o dinheiro é todo de Gánia.
+  - O bloco não
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && python3 - <<'E'\nimport json\nd='canais/livros/longos/2026-12-04-dom-quixote-de-miguel-de-cervantes/blocos/'\nfor n in (10,11,12):\
+💬 Escrevi e chequei os blocos 10, 11 e 12 de "Dom Quixote" (Marca-Página), e os três estão com `"checado": true`. O `python -m pipeline.longo validar` passou com "OK". Eu já tinha lido o resultado de cada checagem antes de marcar.
+
+- **Bloco 10, O Idiota (bondade em um mundo de interesses):** o checador reprovou na primeira rodada. Corrigi a herança, a recusa de Nastássia, a idade de Ippólit e o poema de Aglaia. Também tirei o que não tinha fonte, como os parentes pedindo dinheiro e a "criança doente". Aprovado na segunda rodada.
+- **Bloco 11, O Idiota (desfecho e crítica):** reprovado na primei
+
+=== resultado: success | turnos 4 | 9s | erro=False
+Os blocos 10 a 12 estão com o roteirista. Aguardo o fim para chamar o checador.
+
+=== resultado: success | turnos 4 | 7s | erro=False
+Os três checadores estão rodando, um para cada bloco (10, 11 e 12). Espero os vereditos antes de marcar `checado` e rodar a validação.
+
+=== resultado: success | turnos 1 | 1s | erro=False
+Aguardo os outros dois checadores. Quando chegarem, mando todas as correções juntas ao roteirista.
+
+=== resultado: success | turnos 1 | 1s | erro=False
+Falta só o checador do bloco 10.
+
+=== resultado: success | turnos 2 | 5s | erro=False
+Os três checadores reprovaram os blocos 10, 11 e 12. Mandei todas as correções ao roteirista (primeira volta de duas) e espero a resposta dele. Depois disso, os checadores revisam de novo.
+
+=== resultado: success | turnos 4 | 7s | erro=False
+Os três checadores estão fazendo a segunda checagem. Quando terminarem, marco `checado` nos blocos aprovados e rodo a validação.
+
+=== resultado: success | turnos 1 | 1s | erro=False
+Bloco 12 aprovado. Espero os blocos 10 e 11.
+
+=== resultado: success | turnos 1 | 1s | erro=False
+Bloco 11 aprovado. Falta só o bloco 10.
+
+=== resultado: success | turnos 2 | 7s | erro=False
+Escrevi e chequei os blocos 10, 11 e 12 de "Dom Quixote" (Marca-Página), e os três estão com `"checado": true`. O `python -m pipeline.longo validar` passou com "OK". Eu já tinha lido o resultado de cada checagem antes de marcar.
+
+- **Bloco 10, O Idiota (bondade em um mundo de interesses):** o checador reprovou na primeira rodada. Corrigi a herança, a recusa de Nastássia, a idade de Ippólit e o poema de Aglaia. Também tirei o que não tinha fonte, como os parentes pedindo dinheiro e a "criança doente". Aprovado na segunda rodada.
+- **Bloco 11, O Idiota (desfecho e crítica):** reprovado na primeira rodada. Corrigi quem comenta o quadro de Holbein (Míchkin, com Rogójin concordando), o horário do casamento (à noite) e a imagem 3. Aprovado na segunda rodada.
+- **Bloco 12, O Grande Gatsby (a luz verde):** reprovado na primeira rodada. Corrigi a troca de título, a estação (primavera de 1922), o chofer no lugar do mordomo e a prefeitura francesa no lugar do palácio. Aprovado na segunda rodada.
+
+As observações do checador estão em `blocos/checagem_10.md`, `checagem_11.md` e `checagem_12.md`.
+
+Duas observações do checador ficaram em aberto:
+- **Engajamento:** o roteirista não pôs chamadas de inscrição, like e comentário nesses blocos, porque o briefing do canal só as pede no primeiro bloco. A regra do escritório pede no começo, no meio e no final do vídeo, então vale conferir se o bloco 1 e o último as cobrem.
+- **Bloco 10:** diz "naquela carta de que falamos", o que supõe que a carta de Dostoiévski sobre Dom Quixote já apareceu no bloco 9. Ela aparece lá, conforme as fontes do bloco 9.
+
+Restam os blocos 13 a 15. Não mexi no git: os arquivos novos estão no working tree, sem commit.
+codigo de saida: 0
