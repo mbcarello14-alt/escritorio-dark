@@ -1,0 +1,33 @@
+comando: /longo-plano canais/historia/longos/2026-12-07-japao-dos-samurais
+🔧 Bash {"command": "cd canais/historia/longos/2026-12-07-japao-dos-samurais && ls && cat estado.json; grep -n -A8 \"longos\" /home/runner/work/escritorio-dark/escritorio-dark/pipeline/config/historia.yaml | 
+🔧 Agent {"description": "Planejar longo Japão dos samurais", "subagent_type": "roteirista-longo-historia", "prompt": "Etapa 1 (/longo-plano). Pasta: /home/runner/work/escritorio-dark/escritorio-dark/canais/hi
+💬 O roteirista-longo-historia está montando o plano. Assim que ele terminar, confiro os 15 capítulos e o `titulo_youtube` (até 100 caracteres) e rodo `python -m pipeline.longo validar`.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/estado.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/.claude/commands/longo-plano.md"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/plano.json", "content": "{\n  \"titulo\": \"Japão dos samurais: das ilhas de arroz
+💬 Escrevi o `plano.json` em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/plano.json`. Ele tem 15 capítulos, do arroz e das primeiras aldeias até a era Meiji, e o último termina de forma calma.
+
+Não rodei `python -m pipeline.longo validar`. Também não abri `briefing.md` nem `historia.yaml`: o 15 veio do `blocos_total` do `estado.json`. Não pesquisei na web: os fatos e as datas vêm do meu conhecimento. Os links em `fontes` são páginas gerais da Britannica e da UNESCO que não abri, então o checador deve conferir os fatos bloco a bloco.
+
+- *
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && python -m pipeline.longo validar canais/historia/longos/2026-12-07-japao-dos-samurais 2>&1 | tail -20; python -c \"\nimport json;p=
+💬 O `plano.json` do vídeo longo "Japão dos samurais" está pronto e passou na validação (`python -m pipeline.longo validar` retornou OK).
+
+- **Capítulos:** são 15, o mesmo número de `longos.blocos` no config do Ouro & Império.
+- **Título:** `titulo_youtube` tem 70 caracteres, abaixo do limite de 100. É "2h30 de Japão dos Samurais para dormir: história calma do Japão feudal".
+- **Nicho:** o tema é narrativa histórica, do arroz e das primeiras aldeias até a era Meiji, sem foco em ENEM ou vestibular. Li só o título e a estrutura do plano, não o texto dos capítulos.
+- **Fontes:** o roteirista escreve
+
+=== resultado: success | turnos 3 | 6s | erro=False
+O roteirista-longo-historia está montando o plano. Assim que ele terminar, confiro os 15 capítulos e o `titulo_youtube` (até 100 caracteres) e rodo `python -m pipeline.longo validar`.
+
+=== resultado: success | turnos 2 | 5s | erro=False
+O `plano.json` do vídeo longo "Japão dos samurais" está pronto e passou na validação (`python -m pipeline.longo validar` retornou OK).
+
+- **Capítulos:** são 15, o mesmo número de `longos.blocos` no config do Ouro & Império.
+- **Título:** `titulo_youtube` tem 70 caracteres, abaixo do limite de 100. É "2h30 de Japão dos Samurais para dormir: história calma do Japão feudal".
+- **Nicho:** o tema é narrativa histórica, do arroz e das primeiras aldeias até a era Meiji, sem foco em ENEM ou vestibular. Li só o título e a estrutura do plano, não o texto dos capítulos.
+- **Fontes:** o roteirista escreveu os fatos de memória, sem pesquisar na web. Os links em `fontes` são páginas gerais da Britannica e da UNESCO que ele não abriu. O checador vai conferir os fatos bloco a bloco quando `/longo-escrever` rodar.
+
+Não mexi no `estado.json`, que continua em `planejando`. Os dois arquivos de log em `canais/logs/` seguem sem commit.
+codigo de saida: 0
