@@ -115,6 +115,10 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 - Os Shorts de Napoleão (16 a 35 views) não levaram público ao longo (274 views): testar Short com frase falada de abertura em forma de contradição numérica e fechamento que cite o título exato do longo, como no molde de "8 mil ou 80 mil?" (905 views); checar fontes antes.
 - Short de contradição numérica sobre o Brasil Holandês (quantos soldados ou quanto gastou a Companhia das Índias Ocidentais), no molde de "8 mil ou 80 mil?" (905 views), com fechamento citando o título exato do longo de 02/12; checar fontes antes.
 
+### 2026-12-07
+- Short e longo sobre por que o Brasil não se partiu como a América espanhola (o Short "A América espanhola virou 18 países. E o Brasil?" fez 809 views em 37 h), com a contradição no título e fechamento citando o título exato do longo da Independência; checar fontes antes.
+- Short de "não foi bem assim" sobre outra troca ou negócio famoso da história, no molde de Nova York x Suriname (204 views em 37 h); checar fontes antes.
+
 ## Padrões (após 6 longos com dados, 23/11)
 
 **Funcionando**

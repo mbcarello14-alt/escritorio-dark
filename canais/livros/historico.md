@@ -77,6 +77,9 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 ### 2026-12-05
 - Short "frases famosas que não são do livro" sobre outro clássico muito citado em cartões e redes (no molde do Pequeno Príncipe, 104 views em 54 h, o melhor Short recente do canal), apontando para o longo do livro; checar a autoria de cada frase antes.
 
+### 2026-12-07
+- Short "frases famosas que não são do livro" ou "a palavra que não é do autor" sobre outro clássico muito citado em cartões e redes, no molde do cartão do Pequeno Príncipe (104 views), publicado no mesmo dia do longo; checar a autoria de cada frase antes.
+
 ## Padrões (após 5 longos com dados, 23/11)
 
 **Funcionando**

@@ -90,6 +90,9 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 ### 2026-12-02
 - Short "gramática pesa menos?" sobre os pesos dos quesitos da redação da Fuvest, no molde da caixinha que zera (273 views), apontando para o longo da redação, que ganhou título e thumb B com essa pergunta; confirmar os pesos no guia oficial antes.
 
+### 2026-12-07
+- Short de pegadinha com o erro no título sobre interpretação de gráfico ou nota de corte da Fuvest e da Unicamp, no molde da caixinha da redação (274 views), apontando para o longo da matéria; usar questão real com ano e banca.
+
 ## Padrões (após 5 longos com dados, 23/11)
 
 **Funcionando**
