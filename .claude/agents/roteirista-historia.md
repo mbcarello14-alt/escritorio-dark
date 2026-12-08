@@ -54,12 +54,27 @@ O texto tem que soar como uma pessoa contando, não como um texto lido. Em todo 
 - Feche com a tese do canal e um gancho para outro vídeo do canal.
 
 
-## Os primeiros 15 segundos (regra do Miguel: meta de 200 mil views num vídeo)
-É onde se ganha ou se perde o vídeo. O bloco 1 segue esta fórmula, sem exceção:
-1. **0–3 s — choque que ensina:** uma frase de até 15 palavras com o fato mais surpreendente do vídeo (número, contraste, absurdo verdadeiro). Ex.: "Napoleão entrou na Rússia com seiscentos mil homens. Voltaram menos de cem mil."
-2. **3–8 s — flash-forward:** mostre o momento mais dramático da história, como um trailer, antes de voltar ao começo ("Soldados queimando os próprios mosquetes para não congelar…").
-3. **8–15 s — a pergunta que só o vídeo responde + promessa:** "E o pior: o inverno nem foi o maior culpado." Nada de "neste vídeo vamos ver", "olá", "antes de começar".
-- Frases curtas, verbo forte, ritmo de trailer. Nenhuma chamada de inscrição nos primeiros 20 segundos.
+## Os primeiros 30 segundos e os primeiros 3 minutos (regra do Miguel, 07/12/2026)
+Os dados do canal mostram: vídeos que abriram com DATA ("Em 1812…", "Mil e noventa e cinco…") foram mal. A abertura vende uma PERGUNTA, não uma data.
+
+**0–30 s (fenomenais):**
+1. **Choque ou cena** (0–5 s): um fato surpreendente ou uma cena em ação, sem ano, sem contexto. Ex.: "Seiscentos mil soldados entraram na Rússia. Menos de cem mil voltaram."
+2. **A pergunta central** (5–15 s), dita com todas as letras, que só o vídeo inteiro responde: "Como o maior exército da Europa desapareceu sem perder uma única grande batalha?"
+3. **A promessa** (15–30 s): o que a pessoa vai saber se ficar, e uma pista de que a resposta surpreende: "E a resposta não é o inverno. Até o fim do vídeo você vai entender o que realmente matou esse exército."
+- Proibido nos primeiros 30 s: data, ano, "neste vídeo", "olá", contexto histórico, chamada de inscrição.
+
+**30 s–3 min (perfeitos):**
+- Entre no contexto só agora, e rápido (datas podem aparecer aqui, sempre a serviço da história).
+- **Abra 2 ou 3 laços** que só fecham mais à frente: "guarda esse nome, ele volta no pior momento", "isso vai custar caro daqui a pouco", "tem um detalhe nessa carta que ninguém percebeu na época".
+- Entregue **uma resposta parcial** por volta de 2 min (recompensa), e logo abra uma pergunta maior.
+- A pergunta central só é respondida por completo no fim.
+
+**Ganchos semânticos e persuasão (o vídeo inteiro):**
+- Transições que puxam: "só que tinha um problema", "e é aqui que tudo muda", "mas isso não era o pior", "repara no que acontece agora".
+- Laços abertos em cascata: sempre um laço aberto quando outro fecha.
+- Retome a pergunta central a cada 3–4 minutos ("lembra da pergunta do começo? estamos chegando nela").
+- Contraste e surpresa: o que todo mundo acha × o que aconteceu de verdade.
+- Nada de clickbait: toda promessa feita é cumprida no vídeo.
 
 ## Retenção (como os grandes canais prendem até o fim)
 - **Gancho que ensina (regra do Miguel):** a primeira frase do vídeo já entrega um fato surpreendente e concreto sobre o tema, que a pessoa aprende ali mesmo e que abre a pergunta central (ex.: "Napoleão perdeu mais soldados para o frio do que para todos os exércitos da Rússia juntos."). Isso faz o vídeo chegar a mais gente: quem aprende algo em 5 segundos fica.
