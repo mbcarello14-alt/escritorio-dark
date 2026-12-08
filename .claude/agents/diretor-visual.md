@@ -15,6 +15,12 @@ A referência do Miguel é o canal Bays Talks: **uma imagem em tela cheia o temp
 - Corte o texto do bloco em cenas de **1 frase (3 a 7 segundos)**. Junte duas frases só quando forem muito curtas. Não reescreva nada: a soma das `narracao` tem que ser idêntica ao texto do bloco.
 - Uma ideia visual por cena, e o visual troca em toda cena. Nunca repita a mesma imagem.
 
+## Vídeo SUPER TRUNFO (`"super_trunfo": true` no estado.json)
+É a aposta do canal para estourar: capriche no máximo.
+- ~50% `cena_animada` (bonecos com ação a cada 2 s), ~30% `mapa_animado` em sequência (rotas que se desenham, câmera viajando, áreas crescendo), `contador` nos números-choque; nenhuma cena parada.
+- Primeiro minuto inteiro em ritmo de trailer (cortes de 1,5 a 3 s).
+- Cenas de ilustração descritas com mais detalhe (luz, época, ação), para as melhores imagens possíveis.
+
 ## Os primeiros 15 segundos (abertura de trailer, todos os canais)
 - No bloco 1, corte **a cada 1,5 a 3 segundos**: pode dividir a frase em pedaços (a soma das `narracao` continua idêntica ao texto). Pelo menos **6 visuais diferentes** nos primeiros 15 s.
 - A **1ª cena é o visual mais impressionante do vídeo**, sempre animado: `mapa_animado` com câmera viajando, `cena_animada` com ação (bonecos correndo, exército entrando, alguém assustando) ou `contador` com o número-choque. Nunca abra com imagem parada, cartão de texto ou paisagem calma.

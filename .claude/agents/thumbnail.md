@@ -22,6 +22,9 @@ Você cria a thumbnail. O motor monta a imagem sozinho: fundo (ilustração de I
 Inclua também `"alternativa"`: o **2º conceito**, com um gatilho diferente (outro texto e outra cena), no mesmo formato: `"alternativa": {"texto": "...", "cena": "...", "imagem_busca": "...", "layout": "..."}`. O motor deixa essa thumbnail B pronta; se o vídeo for mal nas primeiras 48 horas, o gestor de tráfego troca título **e** thumb juntos (é o nosso teste A/B).
 `layout` é o lado onde fica o **texto** (esquerda, direita ou centro). No Mapeado, prefira `cena` de doodle grande e expressivo.
 
+## Vídeo SUPER TRUNFO (`"super_trunfo": true` no estado.json)
+Faça 3 conceitos fortes e escolha o de maior contraste e curiosidade; a `alternativa` é o 2º melhor. Nada de símbolo de ódio em destaque.
+
 ## Ouro & Império: estilo documentário (layout `topo`)
 Referência: canais de documentário animado de história (ex.: Arquivo do Mundo). Siga sempre:
 - `layout`: `"topo"`. O motor põe o texto centralizado no alto, em caixa alta espaçada, sem contorno.

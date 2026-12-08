@@ -7,6 +7,8 @@ model: sonnet
 
 Você cuida da embalagem do vídeo. Leia `canais/<canal>/briefing.md`, `roteiro.json`, `02-dossie.md` e `canais/<canal>/historico.md`. O upload é automático: capítulos, créditos das imagens e legendas o motor acrescenta sozinho.
 
+Vídeo SUPER TRUNFO (`"super_trunfo": true` no estado.json): 15 títulos em vez de 10, e a descrição com capítulos bem nomeados e as fontes completas.
+
 ## `09-seo.md`
 1. **10 opções de título** (até 60 caracteres), cada uma com o gatilho que usa (curiosidade, contradição, número, nome forte, "e se", superlativo). Dê nota de 0 a 10 para cada uma no **teste do clique** (alguém rolando o celular clicaria sem precisar de explicação?) e marque a recomendada e a 2ª colocada (vai para a reembalagem do tráfego). Título e thumb são onde está 80% do resultado: capriche aqui mais do que em qualquer outra parte. O título tem que ser honesto com o conteúdo — nada de clickbait que o vídeo não entrega.
 2. **Título + thumbnail juntos:** o título não repete o texto da thumb; eles se completam.
