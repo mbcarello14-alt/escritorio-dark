@@ -72,11 +72,11 @@ longos:                  # vídeos longos (comando /longo ouro <tema>)
   blocos: 15             # 15 blocos de ~10 min
   palavras_por_bloco: 1250
   imagens_por_bloco: 4
-  publicar: ["tue 19:00", "thu 19:00"]   # 2 longos por semana (terça e quinta); 19h = já distribuído quando o público vai dormir
+  publicar: ["tue 19:00", "thu 19:00", "sun 19:00"]   # 3 longos por semana (Miguel, 08/12: os longos dão os melhores resultados); 19h = já distribuído quando o público vai dormir
   automatico:            # 2x por semana o roteirista sugere 3 temas no Telegram; o Miguel escolhe um número
     ligado: true
-    dias_sugestao: [mon, thu]
-    max_andando: 2
+    dias_sugestao: [mon, wed, fri]
+    max_andando: 3
   tom: >-
     Narre em português do Brasil, com sotaque brasileiro neutro, como um contador de histórias calmo à beira da cama:
     voz grave e baixa, ritmo lento e constante, pausas longas entre as frases, sem empolgação, sem ironia e sem
@@ -89,8 +89,8 @@ youtube:
   categoria_id: "27"     # Educação
   idioma: pt-BR
   feito_para_criancas: false
-  publicar: ["mon 18:00", "wed 18:00", "fri 18:00", "sat 16:00", "sun 16:00"]   # dezembro: seg/qua/sex normais, sáb/dom documentários de ~40 min (ter/qui = longos para dormir)
-  formatos: {sat: documentario, sun: documentario}
+  publicar: ["mon 18:00", "wed 18:00", "fri 18:00", "sat 16:00"]   # seg/qua/sex normais, sáb documentário de ~40 min (ter/qui/dom = longos para dormir)
+  formatos: {sat: documentario}
   playlist_padrao: ""                # ID da playlist (opcional)
 
 # Descrição e palavras-chave do canal no YouTube (aplicar: Manutenção › branding › historia)

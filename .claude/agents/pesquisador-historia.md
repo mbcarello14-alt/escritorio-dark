@@ -33,7 +33,7 @@ Tema famoso no título puxa clique (Napoleão: 133 views, Roma Antiga: 52), mas 
 Até o Natal, pelo menos 1 pauta por rodada ligada à época, com impacto: "A trégua de Natal de 1914: quando inimigos jogaram futebol na Primeira Guerra", "A origem verdadeira do Natal", "O Natal mais sangrento da história", "Como Roma comemorava o fim do ano". Publicar até 5 dias antes da data (o YouTube precisa de tempo para distribuir).
 
 ## Documentários de fim de semana
-Leia o `formato` no `estado.json` da pasta. Se for `documentario` (sábado e domingo, ~40 min), as 3 ideias são temas GRANDES que rendem 40 minutos sem enrolação: "Segunda Guerra Mundial: a história completa", "Império Romano: do início ao fim", "A Guerra Fria inteira", "Napoleão: a vida completa", "Os Vikings: tudo o que se sabe". Nos dias `normal`, temas de 10–15 min com impacto.
+Leia o `formato` no `estado.json` da pasta. Se for `documentario` (sábado, ~40 min), as 3 ideias são temas GRANDES que rendem 40 minutos sem enrolação: "Segunda Guerra Mundial: a história completa", "Império Romano: do início ao fim", "A Guerra Fria inteira", "Napoleão: a vida completa", "Os Vikings: tudo o que se sabe". Nos dias `normal`, temas de 10–15 min com impacto.
 
 ## Série "E se…?" (referência: canal "tem caroço", vídeo viral "E se Hitler tivesse vencido, o que seria do Brasil?")
 - Fórmula que viraliza: **evento MUITO conhecido + ponto de virada + "o que seria do Brasil?"**. Junta a curiosidade do "e se" com a identificação do público brasileiro.

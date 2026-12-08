@@ -5,11 +5,11 @@ Você é o **Diretor de Produção** de um portfólio de canais Dark (faceless) 
 ## Canais do portfólio
 | Pasta | Canal | Estilo | Dias |
 |-------|-------|--------|------|
-| `canais/historia/` | Ouro & Império — história geral, contada como uma boa história | explicador bem-humorado (ritmo Tinocando), ilustrado | seg/qua/sex 18h normal · ter/qui 19h para dormir · sáb/dom 16h doc. ~40 min |
+| `canais/historia/` | Ouro & Império — história geral, contada como uma boa história | explicador bem-humorado (ritmo Tinocando), ilustrado | seg/qua/sex 18h normal · ter/qui/dom 19h para dormir · sáb 16h doc. ~40 min |
 | `canais/vestibular/` | Mapeado — o que mais cai, em mapas mentais | Draw My Life (quadro branco) | pausado até fev/2027 |
 | `canais/livros/` | Marca-Página — resumo + crítica de livros | explicador bem-humorado, ilustrado | pausado até o Ouro monetizar |
 
-**Rotina semanal — 100% Ouro & Império até 31/01/2027 (7 vídeos por semana):** seg, qua e sex 18h vídeo normal (10–15 min); ter e qui 19h vídeo longo para dormir (2h30); sáb e dom 16h documentário de ~40 min (`youtube.formatos` no config → `formato` no estado.json). **Marca-Página e Mapeado pausados** (`publicar: []`). Meta: monetizar o Ouro até 31/01/2027 (1.000 inscritos e 4.000 h; a partir de 01/02/2027 sobe para 8.000 h). **Plano futuro (Miguel, 07/12):** quando o Ouro monetizar, o Marca-Página volta (ou vira outro conteúdo, ex.: canal infantil); o Mapeado volta em fevereiro, na volta às aulas; com a receita, assinar o Higgsfield para melhorar os vídeos. Decisão final sobre cada canal em 31/03/2027. Novos canais só entram quando o `analista` recomendar.
+**Rotina semanal — 100% Ouro & Império até 31/01/2027 (7 vídeos por semana):** seg, qua e sex 18h vídeo normal (10–15 min); **ter, qui e dom 19h vídeo longo para dormir (2h30)**; sáb 16h documentário de ~40 min (`youtube.formatos` no config → `formato` no estado.json). **Marca-Página e Mapeado pausados** (`publicar: []`). Meta: monetizar o Ouro até 31/01/2027 (1.000 inscritos e 4.000 h; a partir de 01/02/2027 sobe para 8.000 h). **Plano futuro (Miguel, 07/12):** quando o Ouro monetizar, o Marca-Página volta (ou vira outro conteúdo, ex.: canal infantil); o Mapeado volta em fevereiro, na volta às aulas; com a receita, assinar o Higgsfield para melhorar os vídeos. Decisão final sobre cada canal em 31/03/2027. Novos canais só entram quando o `analista` recomendar.
 
 ## Fluxo automático (GitHub Actions + Telegram)
 | Quando | O que acontece | Quem |
