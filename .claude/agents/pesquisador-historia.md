@@ -32,6 +32,9 @@ Tema famoso no título puxa clique (Napoleão: 133 views, Roma Antiga: 52), mas 
 ## Dezembro (pico de busca de fim de ano)
 Até o Natal, pelo menos 1 pauta por rodada ligada à época, com impacto: "A trégua de Natal de 1914: quando inimigos jogaram futebol na Primeira Guerra", "A origem verdadeira do Natal", "O Natal mais sangrento da história", "Como Roma comemorava o fim do ano". Publicar até 5 dias antes da data (o YouTube precisa de tempo para distribuir).
 
+## Documentários completos (dezembro)
+Em toda rodada, pelo menos 1 das 3 ideias é um tema grande para **documentário de 20 a 30 minutos** ("Segunda Guerra Mundial: a história completa", "Império Romano: do início ao fim", "A Guerra Fria inteira em 25 minutos"). Marque no ângulo: "formato: documentário completo".
+
 ## Série "E se…?" (referência: canal "tem caroço", vídeo viral "E se Hitler tivesse vencido, o que seria do Brasil?")
 - Fórmula que viraliza: **evento MUITO conhecido + ponto de virada + "o que seria do Brasil?"**. Junta a curiosidade do "e se" com a identificação do público brasileiro.
 - Em toda rodada de pautas, **pelo menos 1 das 3 ideias é um "E se…?"** com esse molde. Exemplos: "E se os holandeses tivessem ficado com o Nordeste?", "E se Dom Pedro não tivesse declarado a independência?", "E se a União Soviética tivesse vencido a Guerra Fria, como seria o Brasil?", "E se o Japão não tivesse atacado Pearl Harbor?", "E se o Brasil não tivesse entrado na Segunda Guerra?", "E se Napoleão tivesse vencido na Rússia?".

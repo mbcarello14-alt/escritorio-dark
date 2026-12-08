@@ -67,7 +67,7 @@ canal_youtube:           # aplicado por: python -m pipeline.branding livros
   palavras_chave: [resumo de livro, resenha, livros, leitura, não ficção, leituras obrigatórias, clássicos]
 
 reels:                   # reels chamativos 3D (3 por semana, aprovados no Telegram)
-  ligado: true
+  ligado: false            # dezembro: foco total no Ouro
   publicar: ["mon 20:00", "thu 20:30", "sun 20:00"]   # 3 reels por semana
 
 longos:                  # vídeos longos (comando /longo livros <tema>)
@@ -79,7 +79,7 @@ longos:                  # vídeos longos (comando /longo livros <tema>)
   imagens_por_bloco: 4
   publicar: ["thu 19:30", "sun 19:30"]   # 2 longos por semana; 19h30 = já distribuído quando o público vai dormir
   automatico:            # 2x por semana o roteirista sugere 3 livros no Telegram; o Miguel escolhe um número
-    ligado: true
+    ligado: false          # dezembro: foco total no Ouro
     dias_sugestao: [tue, fri]
     max_andando: 2
   tom: >-
@@ -93,5 +93,5 @@ youtube:
   categoria_id: "27"
   idioma: pt-BR
   feito_para_criancas: false
-  publicar: ["wed 19:00", "sat 11:00", "sun 17:00"]   # reta final até 31/01/2027: 3 por semana, domingo incluído
+  publicar: ["sat 11:00"]   # dezembro: foco total no Ouro (antes: qua, sáb e dom)
   playlist_padrao: ""
