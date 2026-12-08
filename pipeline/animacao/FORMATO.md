@@ -66,6 +66,7 @@ Qualquer `ilustracao`/`imagem` aceita, junto com os campos normais:
 - `neblina`: true (névoa suave passando).
 - `luzes`: `[{ "x": 0.42, "y": 0.6, "raio": 0.15 }]` — brilho tremulando (lampião, vela, fogueira) em fração da tela.
 - `movimento`: zoom_in | zoom_out | pan_esquerda | pan_direita | sobe (suave, com aceleração).
+- `impacto`: true — clarão branco, soco de zoom e câmera tremendo no começo da cena (vale em qualquer cena animada: imagem, mapa, contador, bonecos). Use na 1ª cena e nos momentos de choque (máx. 4 por vídeo).
 
 Sem nenhum extra, a imagem sai com o zoom de sempre + grão e vinheta (mais rápido de renderizar).
 

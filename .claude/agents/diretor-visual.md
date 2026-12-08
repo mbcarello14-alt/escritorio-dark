@@ -24,6 +24,12 @@ Vídeo grande: use cenas de 4 a 8 segundos (menos cortes que o normal, para cabe
 - Primeiro minuto inteiro em ritmo de trailer (cortes de 1,5 a 3 s).
 - Cenas de ilustração descritas com mais detalhe (luz, época, ação), para as melhores imagens possíveis.
 
+## Imagens de abertura que chocam (regra do Miguel, 07/12/2026)
+Nos primeiros 30 segundos NENHUMA cena pode ser imagem parada:
+- Só cenas com **ação acontecendo**: `cena_animada` com movimento forte (exército avançando, alguém correndo, fugindo, apontando em pânico, bonecos entrando em cena), `mapa_animado` com rota se desenhando e câmera viajando, `contador` disparando.
+- Se usar `ilustracao`, a `cena` descreve AÇÃO no instante mais dramático ("soldiers charging through snow, cannons firing, smoke and sparks flying", "a city burning at night, people running"), nunca paisagem calma ou retrato posado, e leva `particulas` (brasas, poeira, neve) + `movimento` rápido.
+- **`"impacto": true`** (clarão + soco de zoom + câmera tremendo no começo da cena) na 1ª cena do vídeo e nos 2 ou 3 momentos de choque do roteiro (o número-choque, a virada). No máximo 4 por vídeo, senão perde a força.
+
 ## Os primeiros 15 segundos (abertura de trailer, todos os canais)
 - No bloco 1, corte **a cada 1,5 a 3 segundos**: pode dividir a frase em pedaços (a soma das `narracao` continua idêntica ao texto). Pelo menos **6 visuais diferentes** nos primeiros 15 s.
 - A **1ª cena é o visual mais impressionante do vídeo**, sempre animado: `mapa_animado` com câmera viajando, `cena_animada` com ação (bonecos correndo, exército entrando, alguém assustando) ou `contador` com o número-choque. Nunca abra com imagem parada, cartão de texto ou paisagem calma.

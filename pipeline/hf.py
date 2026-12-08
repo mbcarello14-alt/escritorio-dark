@@ -98,12 +98,13 @@ def _pagina(dur: float, css: str, corpo: str, js: str) -> str:
     return f"""<!doctype html>
 <html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=1920, height=1080">
 <script src="assets/gsap.min.js"></script>
-<style>{CSS_BASE}{css}{TEMA["css"]}</style></head>
+<style>{CSS_BASE}{css}{TEMA["css"]}
+#flashI {{ position:absolute; inset:0; background:#fff; opacity:0; pointer-events:none; }}</style></head>
 <body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="{dur:.3f}" data-width="1920" data-height="1080">
   <div id="cena" class="clip" data-start="0" data-duration="{dur:.3f}" data-track-index="0" data-layout-allow-overflow data-layout-allow-overlap data-layout-allow-occlusion>
 {corpo}
-    <div id="vinheta"></div><div id="grao"></div>
+    <div id="vinheta"></div><div id="grao"></div>{'<div id="flashI"></div>' if CENA.get("impacto") else ""}
   </div>
 </div>
 <script>
@@ -111,6 +112,7 @@ const D = {dur:.3f};
 const em = x => x * D;
 const tl = gsap.timeline({{ paused: true }});
 {js}
+{_impacto_js() if CENA.get("impacto") else ""}
 window.__timelines["main"] = tl;
 </script>
 </body></html>"""
@@ -151,6 +153,18 @@ TEMAS = {"padrao": {"css": "", "fontes": []},
          "livros": {"css": _TEMA_LIVROS, "fontes": ["DMSerifDisplay-Regular.ttf"]},
          "quadro": {"css": _TEMA_QUADRO, "fontes": ["PatrickHand.ttf"]}}
 TEMA = TEMAS["padrao"]
+CENA: dict = {}   # cena sendo montada (para efeitos comuns a todos os modelos, como o "impacto")
+
+
+def _impacto_js() -> str:
+    """Abertura de choque: clarão, soco de zoom e câmera tremendo no começo da cena."""
+    return """
+tl.fromTo('#flashI', { opacity: 0.85 }, { opacity: 0, duration: 0.45, ease: 'power2.out' }, 0);
+tl.fromTo('#cena', { scale: 1.18 }, { scale: 1, duration: 0.55, ease: 'expo.out' }, 0);
+const tremer = { k: 1 };
+tl.to(tremer, { k: 0, duration: 0.7, ease: 'power2.out', onUpdate: () => {
+  const a = tremer.k * 14; gsap.set('#cena', { x: (Math.sin(tl.time() * 90) * a), y: (Math.cos(tl.time() * 77) * a) }); } }, 0.05);
+"""
 
 
 def tema_do_canal(cfg: dict | None) -> str:
@@ -514,8 +528,9 @@ class AnimadorHF:
         if proj.exists():
             shutil.rmtree(proj)
         (proj / "assets" / "fonts").mkdir(parents=True)
-        global TEMA
+        global TEMA, CENA
         TEMA = self.tema
+        CENA = cena
         for f in ("Oswald-Bold.ttf", "Oswald-Medium.ttf", *self.tema["fontes"]):
             shutil.copy(RAIZ / "assets" / "fonts" / f, proj / "assets" / "fonts" / f)
         gsap = DIR / "node_modules" / "gsap" / "dist" / "gsap.min.js"

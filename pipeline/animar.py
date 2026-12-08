@@ -186,14 +186,14 @@ def cena_de(v: dict, imagem: Path | None = None) -> dict:
         cena["modelo"] = MODELOS[t]
         return cena
     cena = {"modelo": "imagem", "imagem": str(imagem.resolve()) if imagem else None, "movimento": v.get("movimento") or "zoom_in"}
-    for k in ("particulas", "neblina", "luzes", "titulo_inferior"):
+    for k in ("particulas", "neblina", "luzes", "titulo_inferior", "impacto"):
         if v.get(k):
             cena[k] = v[k]
     return cena
 
 
 def tem_extras(v: dict) -> bool:
-    return any(v.get(k) for k in ("particulas", "neblina", "luzes", "titulo_inferior"))
+    return any(v.get(k) for k in ("particulas", "neblina", "luzes", "titulo_inferior", "impacto"))
 
 
 def numero_para_contador(v: dict) -> dict | None:
