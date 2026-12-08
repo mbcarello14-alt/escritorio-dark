@@ -1,0 +1,192 @@
+comando: /longo-escrever canais/historia/longos/2026-12-07-japao-dos-samurais 3
+🔧 Bash {"command": "cd canais/historia/longos/2026-12-07-japao-dos-samurais && cat estado.json && ls blocos 2>/dev/null; python3 -c \"\nimport json;p=json.load(open('plano.json'));print(json.dumps(p,ensure_a
+🔧 Bash {"command": "grep -H '\"checado\"' blocos/*.json; python3 -c \"\nimport json;p=json.load(open('plano.json'))\nfor c in p['capitulos'][6:9]:print(json.dumps(c,ensure_ascii=False))\nprint(p.keys())\"; h
+💬 Blocos 7, 8 e 9 são os próximos. Chamo o roteirista.
+🔧 Agent {"description": "Escrever blocos 7-9", "subagent_type": "roteirista-longo-historia", "prompt": "Etapa 2 (/longo-escrever): na pasta /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/lo
+💬 O roteirista está escrevendo os blocos 7 a 9. Aguardo o aviso de conclusão.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/plano.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_06.json"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_07.json", "content": "{\n  \"n\": 7,\n  \"capitulo\": \"Templos, chá 
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_08.json", "content": "{\n  \"n\": 8,\n  \"capitulo\": \"Um país em mu
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_09.json", "content": "{\n  \"n\": 9,\n  \"capitulo\": \"Castelos, vil
+💬 Escrevi os blocos 7, 8 e 9 em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/`: `bloco_07.json`, `bloco_08.json` e `bloco_09.json`. Todos estão com `checado: false` e seguem o formato do bloco 6, com 4 imagens e as fontes de cada um.
+
+- **Bloco 7, "Templos, chá e teatro":** cobre o zen de Eisai e Dōgen, a cerimônia do chá, o Kinkaku-ji, o Ginkaku-ji, o jardim de Ryōan-ji e o teatro Nô de Kan'ami e Zeami.
+- **Bloco 8, "Um país em muitos pedaços":** cobre a guerra de Ōnin, o gekokujō, os daimyō, as aldeias autogovernadas, a liga de 
+💬 Agora chamo o checador para os três blocos, em paralelo.
+🔧 Agent {"description": "Checar bloco 7", "subagent_type": "checador", "prompt": "Confira os fatos do `texto` de /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-s
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_07.json"}
+🔧 Agent {"description": "Checar bloco 8", "subagent_type": "checador", "prompt": "Confira os fatos do `texto` de /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-s
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_08.json"}
+🔧 Agent {"description": "Checar bloco 9", "subagent_type": "checador", "prompt": "Confira os fatos do `texto` de /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-s
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Ry%C5%8Dan-ji", "prompt": "Date of the rock garden (late 15th c.? c.1500?), number of stones, claim that one stone is always hidden from any viewpoint (except fr
+💬 Os três checadores estão rodando. Aguardo os resultados.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_09.json"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Ginkaku-ji", "prompt": "Construction start year (1482?), Yoshimasa relation to Yoshimitsu (grandson), silver plan legend, Yoshimasa death 1490 and temple."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Kaga_Ikk%C5%8D-ikki", "prompt": "Dates of the Kaga Ikko-ikki rule (1488 start, end 1580), how long, who was expelled (Togashi Masachika), governance structure."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Kinkaku-ji", "prompt": "Year villa built (1397?), floors styles, gold leaf on which floors, arson year 1950, reconstruction 1955, Yoshimitsu rule dates, temple a
+🔧 WebFetch {"url": "https://whc.unesco.org/en/list/661/", "prompt": "Himeji Castle: inscription year, construction dates, Ikeda Terumasa, restoration, WWII, fire protection plaster, Horyu-ji first Japanese sites
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/%C5%8Cnin_War", "prompt": "Start year, end year (1477), deaths of Hosokawa Katsumoto and Yamana Sozen (1473), succession dispute details: Yoshimasa, Yoshimi, Yos
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Zeami_Motokiyo", "prompt": "Year Yoshimitsu saw Kan'ami and Zeami perform (1374 at Imagumano?), Zeami's age, concept of hana (flower)."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Sakai,_Osaka", "prompt": "Sakai self-governing council of merchants (egoshu / Ten Elders) in Sengoku period, near Osaka, independence."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Himeji_Castle", "prompt": "Construction dates 1601-1609, Ikeda Terumasa, restoration 2009-2015 (what was done), white plaster fire protection, WWII bombing, UNES
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Sessh%C5%AB_T%C5%8Dy%C5%8D", "prompt": "Was Sesshū a Zen monk, traveled to China (1467-69), ink painting style, dates."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Koku", "prompt": "Definition of koku, one person's rice for a year, how daimyo wealth measured"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Sengoku_period", "prompt": "Origin of name Sengoku (Warring States China), dating, ashigaru, daimyo, sō village self-government and punishments (kenmon / jikenmo
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Ashikaga_Takauji", "prompt": "Year appointed shogun (1338), Muromachi district, Eisai return 1191, Dogen 1227, Eisai Kissa Yojoki year (1211), Murata Juko and Ta
+🔧 WebSearch {"query": "Kaga Ikkō-ikki 1488 Togashi Masachika province governed by peasants until 1580 Oda Nobunaga", "mode": "standard"}
+🔧 WebSearch {"query": "Himeji Castle Heisei restoration main keep 2009 2015 started reopened March 2015 roof plaster", "mode": "standard"}
+🔧 WebSearch {"query": "sō village self-government Muromachi jikenmon punishment villagers communal law", "mode": "standard"}
+🔧 WebSearch {"query": "UNESCO 1993 first World Heritage sites Japan Horyu-ji Himeji Shirakami Yakushima", "mode": "standard"}
+🔧 WebSearch {"query": "Kyoto founded 794 Heian-kyō Ōnin War 1467 age of city years", "mode": "standard"}
+🔧 WebFetch {"url": "https://www.britannica.com/event/Muromachi-period", "prompt": "Why called Muromachi? When did the shogunate headquarters move to Muromachi district in Kyoto (Takauji vs Yoshimitsu)? Zen patro
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Muromachi_period", "prompt": "Why is it called Muromachi? When was the shogunate seat in Muromachi district (Yoshimitsu 1378 Palace of Flowers)? Where did Takauj
+🔧 WebSearch {"query": "Ryōan-ji rock garden date built 1500 fifteen stones cannot see all at once from veranda", "mode": "standard"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/checagem_08.md", "content": "# Checagem do bloco 8 - \"Um país em muitos pe
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/checagem_09.md", "content": "# Checagem do bloco 9 (Castelos, vilas e campo
+💬 **Veredito: REPROVADO.** Salvei a checagem em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/checagem_08.md` e não editei o bloco.
+
+Os itens que você pediu:
+- **Guerra de Ōnin:** o fim em 1477 confere. Os Ōuchi deixaram Quioto em 17/12/1477. Início em 1467 e mortes de Katsumoto e Sōzen em 1473 também conferem.
+- **Liga de Kaga:** a revolta de 1488 confere. A liga durou de 1488 a 1580 ou 1582, conforme a fonte (Hakusan City e Wikipedia), ou seja, cerca de 92 a 94 anos. "Quase cem anos" é impreciso.
+- **Governante de Kaga:** Togashi
+💬 Bloco 8 reprovado. Devolvo ao roteirista com as correções e sigo esperando os outros dois checadores.
+🔧 SendMessage {"to": "aa57b801549408279", "summary": "Corrigir bloco 8 (volta 1)", "message": "Bloco 8 reprovado pelo checador (veja blocos/checagem_08.md). Corrija em blocos/bloco_08.json: 1) trocar \"um búfalo\" 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_08.json", "old_string": "leva um búfalo de volt
+💬 Aguardo o roteirista e os checadores dos blocos 7 e 9.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/checagem_07.md", "content": "# Checagem do bloco 07 — Templos, chá e teatro
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_08.json", "old_string": "leading a water buffal
+💬 **Veredito: REPROVADO.** As correções são pequenas, mas obrigatórias. Salvei as observações em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/checagem_09.md`. Não editei o bloco.
+
+A página da UNESCO devolveu 403, então não consegui abri-la. Também não abri Britannica nem as páginas da Wikipedia sobre castelos japoneses e cidades-castelo. A checagem usou a Wikipedia sobre Himeji e sobre o koku, a placa de restauração do Ministério de Terras do Japão (MLIT) e fontes oficiais japonesas sobre o patrimônio de 1993.
+
+Os quatro pontos qu
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_08.json", "old_string": "expulsou o governante 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_08.json", "old_string": "criados derrubavam sen
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_08.json", "old_string": "quase sem vencedor e s
+🔧 SendMessage {"to": "aa57b801549408279", "summary": "Corrigir bloco 9 (volta 1)", "message": "Bloco 9 reprovado (veja blocos/checagem_09.md). Corrija em blocos/bloco_09.json: 1) abertura: trocar \"sobreviveu a gue
+💬 Apliquei as quatro correções no `blocos/bloco_08.json`. O bloco continua com `checado: false`, e não o reli depois das edições.
+
+1. **Boi:** troquei "um búfalo" por "um boi" no texto e "water buffalo" por "ox" no prompt da imagem 4.
+2. **Kaga:** o trecho agora diz "derrotou o governante da região, que acabou morrendo". Depois vem "por cerca de noventa anos, até Oda Nobunaga acabar com ela, a província viveu com o poder real nas mãos da liga".
+3. **Vassalos:** "criados derrubavam senhores" virou "vassalos derrubavam senhores".
+4. **Estopim:** a frase "sem um motivo claro" saiu. No lugar, o text
+💬 **Veredito: REPROVADO.** São quatro correções obrigatórias, todas curtas, e uma recomendada. O resto confere. O relatório completo, com a tabela de afirmações, está em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/checagem_07.md`. Não editei o bloco.
+
+**Os quatro pontos que você pediu**
+- **Ryōan-ji (~1500):** a redação "meados do século quinze ou início do dezesseis" cobre a faixa. A Wikipedia dá fim do século XV, a Britannica dá c. 1500 e há fontes que chegam ao início do XVI ou ao período Edo. A datação é incerta de fato. Sugi
+💬 Aguardo o roteirista e o checador do bloco 7.
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_09.json", "old_string": "sobreviveu a guerras, 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_09.json", "old_string": "entrou na lista de pat
+🔧 SendMessage {"to": "aa57b801549408279", "summary": "Corrigir bloco 7 (volta 1)", "message": "Bloco 7 reprovado (veja blocos/checagem_07.md). Corrija em blocos/bloco_07.json: 1) Muromachi: foi Yoshimitsu, em 1378,
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_09.json", "old_string": "E ainda passou por ref
+💬 Aguardo o roteirista terminar as correções dos três blocos.
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_09.json", "old_string": "As paredes eram cobert
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_09.json", "old_string": "dizia-se que equivalia
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_09.json", "old_string": "    \"https://en.wikip
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_07.json", "old_string": "Instalou o governo em 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_07.json", "old_string": "construiu uma residênc
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_07.json", "old_string": "de cerca de meados do 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_07.json", "old_string": "Diz-se que, de onde qu
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_07.json", "old_string": "que viajou até a China
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_07.json", "old_string": "Os xoguns de Kamakura 
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_08.json", "limit": 0}
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_08.json", "old_string": "vassalos derrubavam se
+💬 Os blocos 7, 8 e 9 estão prontos, com todas as correções pedidas aplicadas. Os três seguem com `checado: false`, aguardando nova checagem. Conferi relendo só o bloco 8. Nos blocos 7 e 9, os edits foram aceitos, mas não reli os arquivos.
+
+**Bloco 7**
+- **Muromachi:** o texto agora diz que Takauji instalou o governo em Quioto. Foi o neto, Yoshimitsu, que em 1378 levou a sede ao bairro de Muromachi, no Palácio das Flores.
+- **Kinkaku-ji:** em 1397 Yoshimitsu comprou e adaptou a propriedade, e o pavilhão de três andares veio por volta de 1399.
+- **Ryōan-ji:** a data do jardim é dita como incerta, 
+💬 Segunda rodada de checagem, com os três em paralelo.
+🔧 Agent {"description": "Rechecar bloco 7", "subagent_type": "checador", "prompt": "Segunda checagem do bloco /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samu
+🔧 Agent {"description": "Rechecar bloco 8", "subagent_type": "checador", "prompt": "Segunda checagem do bloco /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samu
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/checagem_07.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_07.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/checagem_08.md"}
+🔧 Agent {"description": "Rechecar bloco 9", "subagent_type": "checador", "prompt": "Segunda checagem do bloco /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samu
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_08.json"}
+💬 Aguardo a segunda checagem.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_09.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/checagem_09.md"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Himeji_Castle", "prompt": "Does the castle survive earthquakes (e.g., 1995 Kobe/Hanshin earthquake)? Quote exact statements about earthquakes, and bombing in 194
+🔧 WebFetch {"url": "https://whc.unesco.org/en/list/661/", "prompt": "Mention of earthquakes, bombing, survival; inscription year."}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/checagem_07.md", "content": "# Checagem do bloco 07 — Templos, chá e teatro
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/checagem_08.md", "content": "# Checagem do bloco 8 - \"Um país em muitos pe
+💬 **APROVADO.** As 5 correções da 1ª volta foram aplicadas, e não achei erros novos no bloco 7.
+
+Conferi cada correção no texto de `bloco_07.json`:
+- **Muromachi:** Takauji instala o governo em Quioto. Foi Yoshimitsu, em 1378, quem levou a sede ao bairro de Muromachi, no "Palácio das Flores", e daí vem o nome do período.
+- **Kinkaku-ji:** em 1397 ele comprou e adaptou a propriedade, e o pavilhão veio por volta de 1399.
+- **Ryōan-ji:** a data ficou incerta, "entre o fim do século quinze e o início do dezesseis". Sobre as pedras, o texto diz "Diz-se que, da varanda, não se veem as quinze ao mesmo 
+💬 Bloco 7 aprovado. Marco `checado: true`.
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos && grep -n '\"checado\"' bloco_07.json && sed -i 's/\"checado\": false/\"c
+💬 Aguardo os blocos 8 e 9.
+💬 **APROVADO.** O bloco 8 passou na segunda checagem. Atualizei `blocos/checagem_08.md` com a 2ª volta e não editei o bloco.
+
+As quatro correções pedidas na 1ª volta foram aplicadas:
+- **Búfalo:** virou "boi" no texto e "ox" no prompt da imagem 4.
+- **Kaga:** o texto agora diz "derrotou o governante da região, que acabou morrendo", "por cerca de noventa anos, até Oda Nobunaga acabar com ela" e "com o poder real nas mãos da liga". De 1488 a 1580 dão cerca de 92 anos. A menção a Nobunaga é factual, porque a liga acabou em 1580/1582 pelas forças dele.
+- **Gekokujō:** "criados" virou "vassalos".
+- *
+🔧 Bash {"command": "sed -i 's/\"checado\": false/\"checado\": true/' bloco_08.json && grep -n '\"checado\"' bloco_08.json"}
+💬 Bloco 8 aprovado e marcado. Falta o bloco 9.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/checagem_09.md", "content": "# Checagem do bloco 9 (Castelos, vilas e campo
+💬 **APROVADO.** Atualizei `blocos/checagem_09.md` com a 2ª volta.
+
+- **"Terremotos" tem fonte.** A Wikipedia (Himeji Castle) diz que o castelo sobreviveu "praticamente sem danos" ao terremoto de Hanshin (Kobe) de 1995. A abertura pode ficar como está.
+- **As seis correções da 1ª volta foram aplicadas:**
+  - A abertura não cita mais guerras nem incêndios.
+  - O trecho da UNESCO diz que foi um dos primeiros sítios, junto com Hōryū-ji e duas áreas naturais.
+  - A reforma da torre aparece como 2009–2015, com reabertura em março de 2015, e "na década passada".
+  - O gesso vale para "muitos castelos".
+🔧 Bash {"command": "sed -i 's/\"checado\": false/\"checado\": true/' bloco_09.json && cd .. && cd /home/runner/work/escritorio-dark/escritorio-dark && python -m pipeline.longo validar canais/historia/longos/
+❌ This Bash command contains multiple operations. The following part requires approval: sed -i 's/"checado": false/"checado": true/' bloco_09.json && cd .. && cd /home/runner/work/escritorio-dark/escritorio-dark && python -m pipeline.longo validar canais/historia/longos/2026-12-07-japao-dos-samurais 2>&1
+🔧 Bash {"command": "sed -i 's/\"checado\": false/\"checado\": true/' /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-07-japao-dos-samurais/blocos/bloco_09.json; grep -n '\"ch
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && python -m pipeline.longo validar canais/historia/longos/2026-12-07-japao-dos-samurais 2>&1 | tail -20"}
+💬 Escrevi e chequei os blocos 7, 8 e 9 do vídeo longo "Japão dos samurais". O `python -m pipeline.longo validar` retornou OK.
+
+- **Bloco 7 (Templos, chá e teatro):** aprovado na 2ª volta do checador. Corrigi Muromachi (Yoshimitsu, 1378), Kinkaku-ji, Ryōan-ji, Sesshū e os regentes Hōjō.
+- **Bloco 8 (Um país em muitos pedaços):** aprovado na 2ª volta. Troquei o búfalo por boi, ajustei Kaga (cerca de noventa anos, governante derrotado) e troquei "criados" por "vassalos". O texto agora cita Oda Nobunaga, que só entra no capítulo 10. O checador aceitou, e dá para tirar se você preferir.
+- **Bloco 9 (
+
+=== resultado: success | turnos 4 | 8s | erro=False
+O roteirista está escrevendo os blocos 7 a 9. Aguardo o aviso de conclusão.
+
+=== resultado: success | turnos 4 | 7s | erro=False
+Os três checadores estão rodando. Aguardo os resultados.
+
+=== resultado: success | turnos 2 | 4s | erro=False
+Aguardo o roteirista e os checadores dos blocos 7 e 9.
+
+=== resultado: success | turnos 2 | 7s | erro=False
+Aguardo o roteirista e o checador do bloco 7.
+
+=== resultado: success | turnos 0 | 0s | erro=False
+
+
+=== resultado: success | turnos 2 | 4s | erro=False
+Aguardo o roteirista terminar as correções dos três blocos.
+
+=== resultado: success | turnos 4 | 6s | erro=False
+Aguardo a segunda checagem.
+
+=== resultado: success | turnos 2 | 2s | erro=False
+Aguardo os blocos 8 e 9.
+
+=== resultado: success | turnos 2 | 2s | erro=False
+Bloco 8 aprovado e marcado. Falta o bloco 9.
+
+=== resultado: success | turnos 4 | 9s | erro=False
+Escrevi e chequei os blocos 7, 8 e 9 do vídeo longo "Japão dos samurais". O `python -m pipeline.longo validar` retornou OK.
+
+- **Bloco 7 (Templos, chá e teatro):** aprovado na 2ª volta do checador. Corrigi Muromachi (Yoshimitsu, 1378), Kinkaku-ji, Ryōan-ji, Sesshū e os regentes Hōjō.
+- **Bloco 8 (Um país em muitos pedaços):** aprovado na 2ª volta. Troquei o búfalo por boi, ajustei Kaga (cerca de noventa anos, governante derrotado) e troquei "criados" por "vassalos". O texto agora cita Oda Nobunaga, que só entra no capítulo 10. O checador aceitou, e dá para tirar se você preferir.
+- **Bloco 9 (Castelos, vilas e campos):** aprovado na 2ª volta. Corrigi a abertura, a UNESCO, a reforma de Himeji (2009 a 2015), o gesso, o koku e as fontes. O checador achou fonte para o terremoto de Kobe de 1995.
+
+Nos três blocos, marquei `"checado": true`, e as observações estão em `blocos/checagem_07.md`, `checagem_08.md` e `checagem_09.md`.
+
+O checador sugeriu uma melhoria que não bloqueia: trocar "carpinteiros sem pregos" por "quase sem pregos" no bloco 9. Não apliquei.
+
+Não escrevi mais blocos do que o pedido. Já existem 9 de 15, então faltam os blocos 10 a 15. Os dois arquivos de log em `canais/logs/` continuam sem commit, e eu não fiz commit de nada.
+codigo de saida: 0
