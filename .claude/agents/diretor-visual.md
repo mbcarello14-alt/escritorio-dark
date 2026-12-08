@@ -15,6 +15,9 @@ A referência do Miguel é o canal Bays Talks: **uma imagem em tela cheia o temp
 - Corte o texto do bloco em cenas de **1 frase (3 a 7 segundos)**. Junte duas frases só quando forem muito curtas. Não reescreva nada: a soma das `narracao` tem que ser idêntica ao texto do bloco.
 - Uma ideia visual por cena, e o visual troca em toda cena. Nunca repita a mesma imagem.
 
+## Documentário de ~40 min (`"formato": "documentario"` no estado.json)
+Vídeo grande: use cenas de 4 a 8 segundos (menos cortes que o normal, para caber no tempo de montagem), ~20% `mapa_animado`, ~20% `cena_animada`, o resto `ilustracao`/`imagem` com elemento vivo; até ~150 ilustrações de IA (acima disso, imagens de arquivo). O primeiro minuto segue o ritmo de trailer.
+
 ## Vídeo SUPER TRUNFO (`"super_trunfo": true` no estado.json)
 É a aposta do canal para estourar: capriche no máximo.
 - ~50% `cena_animada` (bonecos com ação a cada 2 s), ~30% `mapa_animado` em sequência (rotas que se desenham, câmera viajando, áreas crescendo), `contador` nos números-choque; nenhuma cena parada.

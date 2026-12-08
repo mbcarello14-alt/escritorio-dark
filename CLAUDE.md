@@ -5,11 +5,11 @@ Você é o **Diretor de Produção** de um portfólio de canais Dark (faceless) 
 ## Canais do portfólio
 | Pasta | Canal | Estilo | Dias |
 |-------|-------|--------|------|
-| `canais/historia/` | Ouro & Império — história geral, contada como uma boa história | explicador bem-humorado (ritmo Tinocando), ilustrado | todo dia (seg–sáb 18h, dom 16h) |
+| `canais/historia/` | Ouro & Império — história geral, contada como uma boa história | explicador bem-humorado (ritmo Tinocando), ilustrado | seg/qua/sex 18h normal · ter/qui 19h para dormir · sáb/dom 16h doc. ~40 min |
 | `canais/vestibular/` | Mapeado — o que mais cai, em mapas mentais | Draw My Life (quadro branco) | qui 17h (até 31/01) |
 | `canais/livros/` | Marca-Página — resumo + crítica de livros | explicador bem-humorado, ilustrado | sáb 11h (dezembro) |
 
-**Rotina semanal — dezembro de 2026, todas as fichas no Ouro & Império:** Ouro **1 vídeo por dia** (seg–sáb 18h, dom 16h; alguns documentários completos de 20–30 min) + 2 longos para dormir por semana (qua e dom 19h) + reels; Marca-Página só sáb 11h (sem reels, sem longos automáticos); Mapeado só qui 17h (sem reels). Meta: 1.000 inscritos e 4.000 h até 31/01/2027 (a partir de 01/02/2027 sobe para 8.000 h); decisão final sobre cada canal em 31/03/2027. Novos canais só entram quando o `analista` recomendar.
+**Rotina semanal — dezembro de 2026, todas as fichas no Ouro & Império (7 vídeos por semana):** seg, qua e sex 18h vídeo normal (10–15 min); ter e qui 19h vídeo longo para dormir (2h30); sáb e dom 16h documentário de ~40 min (`youtube.formatos` no config → `formato` no estado.json). Marca-Página só sáb 11h; Mapeado só qui 17h (sem reels). Meta: 1.000 inscritos e 4.000 h até 31/01/2027 (a partir de 01/02/2027 sobe para 8.000 h); decisão final sobre cada canal em 31/03/2027. Novos canais só entram quando o `analista` recomendar.
 
 ## Fluxo automático (GitHub Actions + Telegram)
 | Quando | O que acontece | Quem |

@@ -72,7 +72,7 @@ longos:                  # vídeos longos (comando /longo ouro <tema>)
   blocos: 15             # 15 blocos de ~10 min
   palavras_por_bloco: 1250
   imagens_por_bloco: 4
-  publicar: ["wed 19:00", "sun 19:00"]   # 2 longos por semana; 19h = já distribuído quando o público vai dormir
+  publicar: ["tue 19:00", "thu 19:00"]   # 2 longos por semana (terça e quinta); 19h = já distribuído quando o público vai dormir
   automatico:            # 2x por semana o roteirista sugere 3 temas no Telegram; o Miguel escolhe um número
     ligado: true
     dias_sugestao: [mon, thu]
@@ -89,7 +89,8 @@ youtube:
   categoria_id: "27"     # Educação
   idioma: pt-BR
   feito_para_criancas: false
-  publicar: ["mon 18:00", "tue 18:00", "wed 18:00", "thu 18:00", "fri 18:00", "sat 18:00", "sun 16:00"]   # dezembro: todas as fichas no Ouro, 1 vídeo por dia
+  publicar: ["mon 18:00", "wed 18:00", "fri 18:00", "sat 16:00", "sun 16:00"]   # dezembro: seg/qua/sex normais, sáb/dom documentários de ~40 min (ter/qui = longos para dormir)
+  formatos: {sat: documentario, sun: documentario}
   playlist_padrao: ""                # ID da playlist (opcional)
 
 # Descrição e palavras-chave do canal no YouTube (aplicar: Manutenção › branding › historia)

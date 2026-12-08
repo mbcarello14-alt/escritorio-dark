@@ -46,6 +46,13 @@ def _cabecalho(pasta: Path) -> str:
 
 
 # ---------------------------------------------------------------- planejamento
+def _formato_do_dia(canal: str, dia: str) -> str:
+    """Formato do vídeo pelo dia da semana (youtube.formatos no config): 'normal' ou 'documentario' (~40 min)."""
+    from datetime import date
+    from .comum import carregar_config
+    nome = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"][date.fromisoformat(dia).weekday()]
+    return ((carregar_config(canal).get("youtube") or {}).get("formatos") or {}).get(nome, "normal")
+
 def planejar(canal: str | None = None, dias: int = 4) -> list[Path]:
     slots = [s for s in E.proximos_slots(dias) if not canal or s["canal"] == canal]
     if canal and not slots:  # pedido manual: pega o próximo dia livre desse canal
@@ -53,7 +60,7 @@ def planejar(canal: str | None = None, dias: int = 4) -> list[Path]:
     pastas = []
     for s in slots:
         E.salvar_estado(s["pasta"], canal=s["canal"], dia=s["dia"], rotulo=s["rotulo"],
-                        publicar_em_utc=s["publicar_em_utc"], etapa="pauta")
+                        publicar_em_utc=s["publicar_em_utc"], etapa="pauta", formato=_formato_do_dia(s["canal"], s["dia"]))
         pastas.append(s["pasta"])
     _saida(pastas=" ".join(E.rel(p) for p in pastas))
     if pastas:
