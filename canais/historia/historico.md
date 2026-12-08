@@ -12,6 +12,8 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 | 2026-11-16 | 2026-11-16 | Conquista do Império Inca: Pizarro, Atahualpa e Cajamarca | Pergunta "quem escreveu essa história?" | Dúvida sobre as fontes ao longo de 11 blocos | ver 09-thumbnail.md | n/d | n/d (6 views; tempo assistido 0 na coleta, provável atraso) | Título descritivo, sem contradição nem comparação com hoje; reler em 28 dias e testar o molde "8 mil ou 80 mil?" no título |
 | 2026-11-20 | 2026-11-20 | Nuremberg: por que os Aliados desistiram de fuzilar | n/d | Longo (~17m35), tema pesado | ver 09-thumbnail.md | n/d | 2,5% (2 views) | Dados insuficientes; reler em 28 dias |
 | 2026-11-23 | 2026-11-23 | Napoleão na Rússia: não foi só o inverno | Pergunta: foi o inverno? | Inquérito com suspeitos, 10 blocos, ~13 min vistos | ver 09-thumbnail.md (A/B Napoleão vs Berezina) | n/d | 28,6% (273 views, 3m40; 251 vindas de inscritos, dado suspeito) | Corte de 40% nos primeiros 40 s e depois curva estável; conferir no Studio a origem das views antes de copiar o molde |
+| 2026-11-27 | 2026-11-27 | Primeira Cruzada: "Deus o quer", o grito que só 1 de 5 relatos registra | n/d | Cinco relatos lado a lado, contradição no título | ver 09-thumbnail.md | n/d | 21,4% (13 views, 3m08; 9 de relacionados) | Contradição no título deu 13 views (média ~6), puxadas por relacionados: manter Short irmão no mesmo dia |
+| 2026-12-02 | 2026-12-02 | Brasil Holandês (parcial, sem janela de 7 dias) | n/d | n/d | ver 09-thumbnail.md | n/d | 28,9% (32 views parciais, 3m55, 1 inscrito) | Dados parciais; reler a janela de 7 dias em 09/12 |
 
 ## Ideias vindas da audiência
 

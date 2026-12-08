@@ -11,6 +11,9 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 | 2026-11-12 | 2026-11-12 | Escala no mapa (Geografia) | Questão em aberto, depois história do bairro | 5 ramos, questão Unicamp 2013 | ver 09-thumbnail.md | n/d | 8,8% (6 views, 1m00) | Título com número chegou, mas o público saiu em 1 min: dar a conta/primeiro passo até 0:30, historinha depois |
 | 2026-11-17 | 2026-11-17 | Soro ou vacina (Biologia) | n/d | Mapa mental | ver 09-thumbnail.md | n/d | 0% (2 views, provável atraso) | Dados insuficientes; reler em 28 dias |
 | 2026-11-19 | 2026-11-19 | Filosofia no ENEM: Sócrates, Platão, Aristóteles | n/d | Mapa mental | ver 09-thumbnail.md | n/d | 4,1% (2 views, 31 s) | Título de lista sem pegadinha, zero busca; abrir com a questão e a regra até 0:30 |
+| 2026-11-24 | 2026-11-24 | Terras raras e Ormuz no Enem (Geografia) | n/d | Mapa mental | ver 09-thumbnail.md | n/d | 0% (2 views, 2 por busca; provável atraso) | Dados insuficientes; reler em 28 dias |
+| 2026-11-26 | 2026-11-26 | Redação da Fuvest / Simulado Fuvest 2027 | n/d | Mapa mental | ver 09-thumbnail.md | n/d | 8,0% (10 views, 50 s; 7 por busca) | Tema com data de prova trouxe busca, mas saiu em 50 s: entregar a regra que zera a nota até 0:30 |
+| 2026-12-01 | 2026-12-01 | Funções da linguagem (Português) | n/d | Mapa mental | ver 09-thumbnail.md | n/d | 11,5% (7 views, 1m10; 5 de relacionados) | Molde "o erro que a banca deixa pronto" atrai, mas a abertura precisa ir direto à pegadinha |
 
 ## Ideias vindas da audiência
 
