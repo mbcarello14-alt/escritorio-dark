@@ -1,0 +1,80 @@
+comando: /roteiro canais/historia/videos/2026-12-13 — SUPER TRUNFO (leia 01-pauta.md): é o vídeo-aposta do canal para estourar. Pesquisa mais funda que o normal (pelo menos 10 fontes, incluindo planos reais dos EUA para o Nordeste e o nazismo no Brasil), 12 a 15 minutos, abertura de trailer impecável (cena alternativa acontecendo: tanques alemães desembarcando em Natal), um gancho novo a cada minuto, toques humanos fortes, flash-forward, e um final que responde de verdade o que mudaria no Brasil. Hipótese sempre sinalizada; seriedade nas partes de horror real.
+🔧 Bash {"command": "cd canais/historia/videos/2026-12-13 && ls && cat estado.json && cat 01-pauta.md && cat pautas.json | head -60"}
+🔧 Agent {"description": "Dossiê Hitler Brasil", "subagent_type": "pesquisador-historia", "prompt": "Monte o dossiê (etapa 2) do vídeo em /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/video
+💬 O pesquisador está montando o dossiê em segundo plano. Só continuo quando ele terminar, porque o roteiro depende do que ele entregar.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/01-pauta.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/estado.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/pautas.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/briefing.md"}
+🔧 WebSearch {"query": "Operation Pot of Gold plano EUA ocupar Nordeste brasileiro Natal Rainbow 5 Victory Program", "mode": "extended"}
+🔧 WebSearch {"query": "partido nazista no Brasil NSDAP/AO número de membros 1936 Hamburgo Ana Maria Dietrich maior seção fora da Alemanha", "mode": "extended"}
+🔧 WebSearch {"query": "Baependi U-507 Harro Schacht agosto 1942 mortos navios afundados declaração de guerra Brasil 22 de agosto", "mode": "extended"}
+🔧 WebSearch {"query": "Natal Parnamirim Field Trampolim da Vitória história base aérea 1942 Dakar distância Roosevelt Vargas encontro 1943", "mode": "extended"}
+🔧 WebFetch {"url": "https://www.usni.org/magazines/proceedings/1999/october/invade-brazil", "prompt": "Extraia fatos: planos alemães ou americanos de invasão do Brasil/Nordeste, Pot of Gold, números de tropas, d
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Plan_Rubber", "prompt": "Resuma fatos: datas, números de tropas, alvos (Natal, Belém, Salvador, Fernando de Noronha), contexto Rainbow 5, Pot of Gold, Dakar-Nata
+🔧 WebFetch {"url": "https://www.redalyc.org/journal/1346/134651133005/", "prompt": "Extraia: cronologia dos ataques do U-507 (datas, navios, mortos, sobreviventes), histórias de pessoas reais (passageiros, famíl
+🔧 WebFetch {"url": "https://www.redalyc.org/journal/3381/338160583004/html/", "prompt": "Extraia: número de membros do NSDAP no Brasil, onde (cidades/estados), líderes (Hans Henning von Cossel), ano de proibição
+🔧 WebFetch {"url": "https://sixtant.net/2011/artigos.php?cat=brazil-the-forgotten-ally-&sub=brazil-x-usa-9-pages&tag=2)military-involvement", "prompt": "Extraia fatos sobre planos dos EUA para ocupar Nordeste, P
+🔧 WebSearch {"query": "Hitler plano invadir Brasil Dakar Natal alemães nunca tiveram capacidade invasão Nordeste historiadores Kriegsmarine Raeder Hitler 1940 Dakar Atlântico Sul", "mode": "extended"}
+🔧 WebSearch {"query": "Nova Suábia mito plano nazista Santa Catarina Rio Grande do Sul Hitler colônia mapa falso Brasil nazismo mito", "mode": "extended"}
+🔧 WebSearch {"query": "campanha de nacionalização Vargas Estado Novo proibição língua alemã escolas fechadas 1938 1939 teuto-brasileiros decreto-lei 406 prisões", "mode": "extended"}
+🔧 WebFetch {"url": "https://www.jornalopcao.com.br/colunas-e-blogs/imprensa/a-verdadeira-historia-do-mapa-que-revela-que-hitler-pretendia-conquistar-o-brasil-376976/", "prompt": "Resuma a história do mapa falso 
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Nazism_in_Brazil", "prompt": "Extraia: números de membros do partido, população alemã, proibição, relações Vargas-Alemanha, espionagem (rede Bolivar, Albrecht En
+🔧 WebFetch {"url": "https://www.historiamilitar.com.br/wp-content/uploads/2024/09/RBHM-Ed34_cap4.pdf", "prompt": "Extraia: o \"perigo alemão\" no Brasil na Segunda Guerra, o temor de invasão, autoridades brasile
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Brazil_in_World_War_II", "prompt": "Extraia: neutralidade/equidistância de Vargas, acordos com EUA (Volta Redonda, bases), navios afundados totais e mortos, decl
+🔧 WebSearch {"query": "FEB Força Expedicionária Brasileira 25.334 homens 454 mortos Monte Castelo Montese Ministério da Defesa", "mode": "standard"}
+🔧 WebSearch {"query": "Roosevelt Vargas Natal janeiro 1943 encontro destróier Humboldt Volta Redonda acordo 1940 Washington siderúrgica Vargas discurso Minas Gerais \"Marcha para o Oeste\"", "mode": "standard"}
+🔧 WebSearch {"query": "Hitler Atlantic islands Azores Canaries Dakar Operation Felix Operation Isabella Amerikabomber capacity to invade South America Kriegsmarine surface fleet limits", "mode": "extended"}
+🔧 WebSearch {"query": "Albrecht Engels rede Bolívar espionagem nazista Recife rádio clandestina Brasil 1941 1942 Hamburgo submarinos informações", "mode": "standard"}
+🔧 WebFetch {"url": "https://webdoc.sub.gwdg.de/ebook/p/2005/CMH_2/www.army.mil/cmh-pg/books/wwii/framework/ch03.htm", "prompt": "Extraia tudo sobre Brasil, Nordeste brasileiro, Natal, Dakar, Pot of Gold, temor d
+🔧 WebFetch {"url": "https://www12.senado.leg.br/noticias/especiais/arquivo-s/veteranos-da-feb-viveram-anos-de-abandono-apos-vitoria-em-monte-castelo", "prompt": "Extraia números da FEB (efetivo, mortos, feridos)
+🔧 WebFetch {"url": "https://history.state.gov/historicaldocuments/frus1943v05/ch24", "prompt": "Resuma a conferência Roosevelt-Vargas em Natal (data, o que foi discutido, quem estava presente, o que foi decidido
+🔧 WebFetch {"url": "https://pt.wikipedia.org/wiki/Atentado_nazista_contra_embarca%C3%A7%C3%B5es_brasileiras", "prompt": "Extraia: cronologia, mortos, reações, Rio de Janeiro manifestações, quebra-quebra contra a
+🔧 WebFetch {"url": "https://aventurasnahistoria.com.br/noticias/reportagem/massacre-no-atlantico-pearl-harbor-brasileiro.phtml", "prompt": "Extraia: cronologia dos primeiros ataques de 1942 (Buarque, Olinda, Cab
+🔧 WebFetch {"url": "https://aventurasnahistoria.com.br/noticias/reportagem/nazistas-brasil.phtml", "prompt": "Extraia: nazismo no Brasil, número de membros, colônias, Vargas, relações Brasil-Alemanha, plano de i
+🔧 WebFetch {"url": "https://nephs.com.br/wp-content/uploads/2022/06/O-partido-nazista-e-o-mito-da-quinta-coluna-no-Brasil-paginas.pdf", "prompt": "Extraia: tese sobre mito da quinta coluna nazista no Brasil, núm
+🔧 WebFetch {"url": "https://www.megacurioso.com.br/artes-cultura/127117-1942-o-ano-em-que-os-nazistas-atacaram-o-nordeste-brasileiro.htm", "prompt": "Extraia cronologia de ataques a navios em 1942 no Nordeste, C
+🔧 WebFetch {"url": "https://defesanet.com.br/aviacao/noticia/18926/operacao-brasil-u-507-o-lobo-solitario-ataca", "prompt": "Extraia: Operação Brasil (plano alemão de ataque de submarinos a portos brasileiros), 
+🔧 WebSearch {"query": "navio Buarque primeiro navio brasileiro afundado fevereiro 1942 Cabedelo afundado 1942 Olinda torpedeado Estados Unidos mortos", "mode": "standard"}
+🔧 WebSearch {"query": "Pot of Gold 1940 invasão preventiva Nordeste Brasil Estados Unidos planos Natal Marshall Góes Monteiro Dutra bases acordo Brasil Estados Unidos 1941 Parnamirim Pan American Airports", "mode
+🔧 WebFetch {"url": "https://orbisdefense.blogspot.com/2020/05/resgate-historico-de-parnamirim-field.html", "prompt": "Extraia: história de Parnamirim Field, construção 1941-42, números de aviões, homens, pousos,
+🔧 WebFetch {"url": "https://ibiblio.org/hyperwar/USA/USA-WH-Frame/USA-WH-Frame-11.html", "prompt": "Extraia tudo sobre Brasil/Nordeste: Pot of Gold, temor de agressão alemã via Dakar, Natal, Pan American Airport
+🔧 WebFetch {"url": "https://ibiblio.org/hyperwar/USA/USA-WH-Frame/USA-WH-Frame-12.html", "prompt": "Extraia tudo sobre Brasil/Nordeste: planos de ocupação, Natal, Rubber, Lilac, janeiro 1942, Vargas, Brasil acei
+🔧 WebFetch {"url": "https://airandspace.si.edu/stories/editorial/latin-america-air-war", "prompt": "Extraia fatos sobre Natal/Brasil, Pan Am airports, números de aviões/pessoal, rota para África, Dakar, ameaça a
+🔧 WebFetch {"url": "https://forcaaerea.com.br/historia-base-aerea-de-natal-o-trampolim-da-vitoria-na-2a-guerra-mundial/", "prompt": "Extraia números (pousos, aviões, soldados americanos), datas, curiosidades, Ro
+🔧 WebSearch {"query": "Vargas discurso 11 de junho 1940 encouraçado Minas Geraes \"regimes fracos\" passou o tempo Hitler Brasil neutralidade", "mode": "standard"}
+🔧 WebSearch {"query": "Natal na Segunda Guerra população 1942 americanos soldados 10 mil Natal 40 mil habitantes Parnamirim Field cotidiano Coca-Cola namoro", "mode": "standard"}
+🔧 WebSearch {"query": "René Gertz Hitler invadir Sul do Brasil plano nunca existiu \"perigo alemão\" Santa Catarina Rio Grande do Sul historiador entrevista", "mode": "standard"}
+🔧 WebSearch {"query": "Olga Benário deportada 1936 Vargas Alemanha Sônia Braun Harry Berger Gestapo campo Ravensbrück Bernburg 1942", "mode": "standard"}
+🔧 WebFetch {"url": "https://tribunadonorte.com.br/?p=832687", "prompt": "Extraia o relato do alerta de bombardeio alemão em Natal: data, o que aconteceu, quem, números, medo da população, blecaute, defesas."}
+🔧 WebFetch {"url": "https://www.correiobraziliense.com.br/cbradar/com-300-dias-de-sol-essa-cidade-do-nordeste-tem-um-forte-militar-de-estrela-e-em-1942-foi-base-de-mais-de-20-mil-aeronaves-americanas/", "prompt"
+🔧 WebFetch {"url": "https://www.cartacapital.com.br/?p=36666", "prompt": "Extraia: Natal na Segunda Guerra, Roosevelt-Vargas 1943, Parnamirim, números, cotidiano com americanos, medo de ataque alemão, citações."
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/02-dossie.md", "content": "# Dossiê — \"E se Hitler tivesse invadido o Brasil?\" (SUPER TRUNFO, dom 1
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/02-dossie.md", "offset": 1, "limit": 20}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/02-dossie.md", "content": "# Dossiê — \"E se Hitler tivesse invadido o Brasil?\" (SUPER TRUNFO, dom 1
+💬 O dossiê está gravado em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/02-dossie.md`. Ele tem 38 referências com URL, e todo fato vem com fonte e nível de confiança. A hipótese fica separada, na seção 6.
+
+**O que o dossiê mostra**
+- **Não há prova de que Hitler planejou invadir o Brasil.** A história oficial do Exército dos EUA diz isso, e René Gertz concorda (li só o resumo de Gertz, não o artigo). O dossiê recomenda avisar isso cedo no vídeo, para o "e se" não parecer enganoso.
+- **Quem tinha plano de invasão eram os americanos.** Foram o Pot of Gold (m
+🔧 Agent {"description": "Roteiro Hitler Brasil", "subagent_type": "roteirista-historia", "prompt": "Escreva o roteiro do vídeo em /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-
+💬 O dossiê está pronto e o roteirista está escrevendo o roteiro em segundo plano. Depois disso vêm a checagem e a originalidade, e eu retomo quando ele terminar.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/02-dossie.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/estado.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/01-pauta.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/briefing.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/historico.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/.claude/commands/roteiro.md"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/roteiro.json", "content": "{\n  \"titulo_provisorio\": \"E se Hitler tivesse invadido o Brasil? O úni
+💬 You've hit your 5-hour limit · resets 3am (UTC)
+💬 You've hit your 5-hour limit · resets 3am (UTC)
+
+=== resultado: success | turnos 3 | 8s | erro=False
+O pesquisador está montando o dossiê em segundo plano. Só continuo quando ele terminar, porque o roteiro depende do que ele entregar.
+
+=== resultado: success | turnos 2 | 6s | erro=False
+O dossiê está pronto e o roteirista está escrevendo o roteiro em segundo plano. Depois disso vêm a checagem e a originalidade, e eu retomo quando ele terminar.
+
+=== resultado: success | turnos 1 | 0s | erro=True
+You've hit your 5-hour limit · resets 3am (UTC)
+codigo de saida: 1
