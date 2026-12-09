@@ -1,0 +1,35 @@
+comando: /longo-plano canais/historia/longos/2026-12-09-astecas-e-maias
+🔧 Bash {"command": "cd canais/historia/longos/2026-12-09-astecas-e-maias && ls && cat estado.json && grep -n -A3 \"longos\" /home/runner/work/escritorio-dark/escritorio-dark/pipeline/config/historia.yaml | h
+🔧 Agent {"subagent_type": "roteirista-longo-historia", "description": "Planejar longo Astecas e Maias", "prompt": "Faça a etapa 1 (plano) do vídeo longo em /home/runner/work/escritorio-dark/escritorio-dark/ca
+💬 O roteirista está planejando o vídeo em segundo plano. Quando ele terminar, eu confiro o `plano.json` (capítulos, nicho, título) e rodo a validação.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/estado.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/.claude/commands/longo-plano.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/briefing.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/pipeline/config/historia.yaml"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/plano.json", "content": "{\n  \"titulo\": \"Astecas e Maias: dois povos da Mesoaméric
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/pipeline/longo.py", "limit": 5}
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/plano.json", "old_string": "A Codex Mendoza, manuscrito", "new_
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/plano.json", "old_string": "Cuidado com as palavras, o canto e 
+💬 Escrevi o `plano.json` em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/plano.json`. Não rodei `python -m pipeline.longo validar`, porque não tenho acesso a terminal aqui. Também não pesquisei na web: os fatos vêm do meu conhecimento prévio e as fontes são links gerais que não abri para conferir. O `checador` precisa conferir cada bloco quando eles forem escritos.
+
+- **Título:** `titulo_youtube` é "Astecas e Maias: 2h30 de História para Dormir | Duas civilizações, uma noite", com cerca de 76 caracteres.
+- **Capítulos:** são 15, batendo com
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && python -m pipeline.longo validar canais/historia/longos/2026-12-09-astecas-e-maias 2>&1 | tail -20; python -c \"\nimport json;p=jso
+💬 O plano de "Astecas e Maias" está pronto em `canais/historia/longos/2026-12-09-astecas-e-maias/plano.json`, e `python -m pipeline.longo validar` retornou OK.
+
+- **Capítulos:** são 15, o mesmo número de `longos.blocos` no config.
+- **Título:** `titulo_youtube` tem 76 caracteres, dentro do limite de 100.
+- **Nicho:** o plano é narrativa e curiosidades, sem ENEM nem prova, como o Ouro & Império pede. Os maias ocupam os capítulos 2 a 8, os astecas os capítulos 9 a 14, e o capítulo 15 fecha a noite desacelerando.
+- **Fontes:** o roteirista não pesquisou na web nem rodou a validação. Os fatos vêm do
+
+=== resultado: success | turnos 3 | 5s | erro=False
+O roteirista está planejando o vídeo em segundo plano. Quando ele terminar, eu confiro o `plano.json` (capítulos, nicho, título) e rodo a validação.
+
+=== resultado: success | turnos 2 | 4s | erro=False
+O plano de "Astecas e Maias" está pronto em `canais/historia/longos/2026-12-09-astecas-e-maias/plano.json`, e `python -m pipeline.longo validar` retornou OK.
+
+- **Capítulos:** são 15, o mesmo número de `longos.blocos` no config.
+- **Título:** `titulo_youtube` tem 76 caracteres, dentro do limite de 100.
+- **Nicho:** o plano é narrativa e curiosidades, sem ENEM nem prova, como o Ouro & Império pede. Os maias ocupam os capítulos 2 a 8, os astecas os capítulos 9 a 14, e o capítulo 15 fecha a noite desacelerando.
+- **Fontes:** o roteirista não pesquisou na web nem rodou a validação. Os fatos vêm do conhecimento prévio dele, e as fontes são links gerais que ele não abriu. O `checador` precisa conferir cada bloco quando eles forem escritos.
+codigo de saida: 0
