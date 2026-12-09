@@ -1,0 +1,212 @@
+comando: /longo-escrever canais/historia/longos/2026-12-09-astecas-e-maias 3
+🔧 Bash {"command": "cd canais/historia/longos/2026-12-09-astecas-e-maias && cat estado.json && ls blocos 2>/dev/null && head -c 3000 plano.json"}
+🔧 Bash {"command": "grep -H '\"checado\"' blocos/*.json; head -c 600 blocos/bloco_01.json; cd /home/runner/work/escritorio-dark/escritorio-dark && git status --short | head"}
+❌ This command changes directory before running a version-control command, which can pick up untrusted hooks or repository configuration from the target directory. Approve only if you trust it.
+🔧 Grep {"pattern": "\"checado\"", "path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos", "output_mode": "content"}
+🔧 Bash {"command": "python3 -c \"\nimport json;p=json.load(open('plano.json'))\nprint([k for k in p])\nfor c in p['capitulos'][3:6]:print(json.dumps(c,ensure_ascii=False,indent=1))\n\"; python3 -c \"\nimport
+🔧 Agent {"description": "Escrever blocos 4 a 6", "subagent_type": "roteirista-longo-historia", "prompt": "Etapa 2 (/longo-escrever). Pasta: /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/lo
+💬 Estou esperando o roteirista terminar de escrever os blocos 4 a 6. Depois chamo o checador em cada um e rodo a validação.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/plano.json"}
+🔧 Bash {"command": "sleep 240; ls /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos"}
+❌ <tool_use_error>Blocked: sleep 240 followed by: ls /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos. To wait for a condition, use Monitor with an until-loop (e.g. `until <check>; do sleep 2; done`). To wait for a command you started, use run_in_background: true. Do not chain shorter sleeps to work around this block.</tool_use_error>
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_03.json"}
+💬 O agente roda em segundo plano e vou ser avisado quando ele terminar. Fico aguardando a notificação.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_04.json", "content": "{\n  \"n\": 4,\n  \"capitulo\": \"Os glifos e os l
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_05.json", "content": "{\n  \"n\": 5,\n  \"capitulo\": \"O céu, o calendá
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_06.json", "content": "{\n  \"n\": 6,\n  \"capitulo\": \"Casas, milharais
+💬 Escrevi os blocos 4, 5 e 6, cada um com `"checado": false`. Não rodei validação nem contei as palavras, então o tamanho de cada bloco está por conferir. Escrevi os textos a partir do que eu já sabia dos temas e não pesquisei na web. A conferência das afirmações e dos links de `fontes` fica com o `checador`.
+
+- **Bloco 4, "Os glifos e os livros de casca de árvore":** cobre a escrita maia mista, o papel de casca de figueira e o auto de fé de Landa em Maní, em 1562. Passa pelos quatro códices, incluindo o de Dresden e a dúvida sobre o Grolier, pelo artigo de Knorozov em 1952 e pelo de Proskouriak
+🔧 Agent {"description": "Checar bloco 4", "subagent_type": "checador", "prompt": "Confira os fatos do campo \"texto\" de /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-ast
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_04.json"}
+🔧 Agent {"description": "Checar bloco 5", "subagent_type": "checador", "prompt": "Confira os fatos do campo \"texto\" de /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-ast
+🔧 Agent {"description": "Checar bloco 6", "subagent_type": "checador", "prompt": "Confira os fatos do campo \"texto\" de /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-ast
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_05.json"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Dresden_Codex", "prompt": "Where/when was it bought in Vienna (year, by whom)? 1945 bombing damage details (water in basement). Current location."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Maya_codices", "prompt": "Grolier Codex authenticity status (Mexican government, 2018 study Coe/Stuart/Carter), when it appeared, which codices exist, bark paper
+💬 Os três checadores estão rodando em paralelo, um para cada bloco (4, 5 e 6). Espero os resultados antes de aplicar correções e marcar `checado`.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_06.json"}
+🔧 WebFetch {"url": "https://www.britannica.com/biography/Yuri-Knorozov", "prompt": "Birth year, 1952 article, first visit to Guatemala/Maya ruins year, Landa alphabet, Thompson."}
+🔧 WebFetch {"url": "https://www.britannica.com/topic/Maya-calendar", "prompt": "Confirm: Tzolk'in 260 days; Haab 365 (18x20+5); Calendar Round 52 years; Long Count epoch 3114 BCE; units k'in, winal, tun, katun, 
+🔧 WebFetch {"url": "https://www.britannica.com/biography/Tatiana-Proskouriakoff", "prompt": "Born where, education (architecture), Piedras Negras, 1960 publication, drawings."}
+🔧 WebFetch {"url": "https://www.britannica.com/biography/Diego-de-Landa", "prompt": "Auto-da-fé at Maní 1562, books burned, return to Spain, Relación de las cosas de Yucatán (when written), alphabet."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Mesoamerican_ballgame", "prompt": "Largest ball court Chichen Itza dimensions (length, total length); I-shape; rubber ball; hands not allowed; protective gear."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Maya_calendar", "prompt": "Confirm: Long Count epoch 11 Aug 3114 BCE; baktun 144,000 days; 13th baktun ended 21 Dec 2012; inscriptions projecting dates far into 
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Bonampak", "prompt": "Year of discovery of the murals, location, what the murals show, Room 1 2 3."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Dresden_Codex", "prompt": "Venus table: 584 days synodic period, accuracy, eclipse tables, how it relates to Tzolk'in, and whether it allows prediction years ahe
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Cacao_in_Maya_civilization", "prompt": "Cacao as currency, kakaw on vessels, chemical residue in tomb vessels, preparation (fermented, roasted, ground), froth, v
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/2012_phenomenon", "prompt": "What does it say about the end of 13th baktun date, Maya inscriptions projecting beyond 2012 (Tortuguero, Palenque 4772 AD, Coba), a
+🔧 WebSearch {"query": "Columbus 1502 fourth voyage Guanaja large canoe cacao beans Maya trading canoe", "mode": "standard"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/El_Caracol,_Chichen_Itza", "prompt": "Alignments with Venus and the Sun/equinox; scholarly debate on intentionality; date of construction."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Maya_numerals", "prompt": "Zero glyph (shell), earliest zero in Americas/Olmec, Mesoamerica; base-20; dot=1 bar=5; earliest Maya zero at Uaxactun / Long Count ea
+🔧 WebFetch {"url": "https://www.metmuseum.org/toah/hd/maya/hd_maya.htm", "prompt": "Does this page exist, and what does it say about calendar, astronomy, zero?"}
+🔧 WebFetch {"url": "https://www.britannica.com/topic/Maya-people", "prompt": "Does this page exist; what does it say about calendar and astronomy?"}
+🔧 WebFetch {"url": "https://pt.wikipedia.org/wiki/Civiliza%C3%A7%C3%A3o_maia", "prompt": "Does this page exist; what does it say about calendar, astronomy, zero, Tzolk'in?"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Yuri_Knorozov", "prompt": "Birth year; 1952 article and its content (Drevnyaya pis'mennost' Tsentral'noi Ameriki); use of Landa alphabet; Thompson's reaction; wh
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Tatiana_Proskouriakoff", "prompt": "Born where/when; studied architecture; Piedras Negras; 1960 paper; drawings; dates of publication."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Diego_de_Landa", "prompt": "Auto-de-fé Maní 1562 details; Landa's own account of burning books; return to Spain year; when Relación was written; the alphabet inf
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Maya_script", "prompt": "Reading order (double columns, left to right top to bottom), scribes' status and signing, logosyllabic, Knorozov, Proskouriakoff, Thomps
+🔧 WebSearch {"query": "Great Ballcourt Chichen Itza 168 m long 70 m wide largest ball court total length", "mode": "standard"}
+🔧 WebSearch {"query": "Maya cacao beans as currency Mesoamerica Aztec tribute; Maya \"kakaw\" vessel; residue theobromine tomb Rio Azul", "mode": "standard"}
+🔧 WebFetch {"url": "https://www.metmuseum.org/toah/hd/maya/hd_maya.htm", "prompt": "Does it mention ballgame, cacao, trade, Bonampak? Is the page available?"}
+🔧 WebFetch {"url": "https://www.britannica.com/topic/Maya-people", "prompt": "Does it cover milpa, houses, cacao currency, trade, stingless bees? Is page available?"}
+🔧 WebSearch {"query": "Maya zero Long Count earliest Chiapa de Corzo 36 BC Isthmian first zero Americas Maya regular use", "mode": "standard"}
+🔧 WebSearch {"query": "britannica Maya calendar Tzolkin Haab Long Count 3114 BCE", "mode": "standard", "allowed_domains": ["britannica.com"]}
+🔧 WebFetch {"url": "https://www.metmuseum.org/toah/hd/maya/hd_maya.htm", "prompt": "Does the page exist? Title and does it mention scribes, writing, codices?"}
+🔧 WebFetch {"url": "https://pt.wikipedia.org/wiki/Civiliza%C3%A7%C3%A3o_maia", "prompt": "Does the page exist? Title; anything on escrita, códices, Landa?"}
+🔧 WebSearch {"query": "Grolier Codex authentic Maya Codex of Mexico 2018 Coe Stuart Houston Carter study", "mode": "standard"}
+🔧 WebSearch {"query": "Britannica Yuri Knorozov Diego de Landa Tatiana Proskouriakoff biography", "mode": "standard", "allowed_domains": ["britannica.com"]}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/checagem_06.md", "content": "# Checagem do bloco 06 (Casas, milharais e cacau:
+💬 **CORRIGIR.** O bloco tem 6 correções pequenas e nenhum erro grave. Salvei as notas em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/checagem_06.md`.
+
+**Correções (trecho -> correção)**
+
+1. "A maior que se conhece fica em Chichén Itzá, com cerca de cento e setenta metros de comprimento." -> "…fica em Chichén Itzá. O conjunto, com os templos nas pontas, passa de cento e sessenta metros, e a área de jogo tem uns noventa e seis."
+   - O conjunto mede cerca de 166 a 168 m, segundo a World History Encyclopedia, a Cornell e o Guinness.
+  
+💬 Bloco 6 voltou com 6 correções. Aguardo os outros dois checadores antes de mandar tudo de volta ao roteirista.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/checagem_05.md", "content": "# Checagem do bloco 05 (O céu, o calendário e o t
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/checagem_04.md", "content": "# Checagem do bloco 04 (Os glifos e os livros de 
+💬 **Veredito: CORRIGIR.** O bloco tem quatro correções obrigatórias. As observações completas estão em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/checagem_05.md`. Não editei o bloco.
+
+**Correções (trecho -> correção)**
+
+1. "Para os maias, o tempo não era uma linha que corre em uma só direção."
+   -> "Para os maias, o tempo não era só uma linha. Era também uma roda, ou melhor, várias rodas de tamanhos diferentes, girando juntas."
+   - A Contagem Longa, descrita no mesmo bloco, é uma contagem linear de dias. O trecho original contrad
+💬 **CORRIGIR.** Os fatos centrais conferem e as correções são pequenas. Salvei as observações em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/checagem_04.md`. Não editei o bloco.
+
+**Pontos que você pediu para checar**
+- **Dresden:** a compra em Viena confere. O diretor da biblioteca real de Dresden, Götze, comprou o códice de um particular em Viena em 1739. A enchente do porão em fevereiro de 1945 também confere.
+- **Grolier:** a redação atual está certa, mas pode ser mais firme. Ele surgiu no México em 1965. Um estudo de 2016 (Coe, 
+💬 Bloco 5 também voltou com 4 correções. Falta o checador do bloco 4.
+
+=== resultado: success | turnos 7 | 13s | erro=False
+O agente roda em segundo plano e vou ser avisado quando ele terminar. Fico aguardando a notificação.
+
+=== resultado: success | turnos 4 | 6s | erro=False
+Os três checadores estão rodando em paralelo, um para cada bloco (4, 5 e 6). Espero os resultados antes de aplicar correções e marcar `checado`.
+
+=== resultado: success | turnos 1 | 1s | erro=False
+Bloco 6 voltou com 6 correções. Aguardo os outros dois checadores antes de mandar tudo de volta ao roteirista.
+
+=== resultado: success | turnos 1 | 1s | erro=False
+Bloco 5 também voltou com 4 correções. Falta o checador do bloco 4.
+🔧 SendMessage {"to": "a894d1877627897c6", "message": "Volta 1: o checador pediu correções nos blocos 4, 5 e 6. Leia blocos/checagem_04.md, checagem_05.md e checagem_06.md (pasta 2026-12-09-astecas-e-maias) e apliqu
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/checagem_04.md"}
+💬 Mandei as correções dos três blocos de volta ao roteirista (volta 1 de no máximo 2). Quando ele terminar, o checador confere de novo.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/checagem_05.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/checagem_06.md"}
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_04.json", "old_string": "Pediu a um informante ind
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_04.json", "old_string": "foi comprado em Viena no 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_04.json", "old_string": "profecias de cada ano", "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_04.json", "old_string": "Em mil novecentos e quare
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_04.json", "old_string": "    \"https://www.britann
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_05.json", "old_string": "o tempo não era uma linha
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_05.json", "old_string": "corresponde ao ano três m
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_05.json", "old_string": "Os maias não foram os úni
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_05.json", "old_string": "Mas os próprios maias sab
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_05.json", "old_string": "Faz uma marca na cera, de
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_05.json", "old_string": "    \"https://en.wikipedi
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_06.json", "old_string": "O cacau era uma bebida de
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_06.json", "old_string": "serviam como uma espécie 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_06.json", "old_string": "encontrou, perto de umas 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_06.json", "old_string": "Em Bonampak, no sul do Mé
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_06.json", "old_string": "A bola não podia ser toca
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_06.json", "old_string": "A maior que se conhece fi
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_06.json", "old_string": "em formato de um grande I
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_06.json", "old_string": "    \"https://en.wikipedi
+💬 Apliquei as correções dos três relatórios nos blocos 4, 5 e 6. Todos continuam com `"checado": false`. Não reli os JSON depois das edições nem validei, mas cada edição passou sem erro.
+
+**Bloco 4**
+- Landa: os informantes agora estão no plural, e o texto diz que ele foi julgado e absolvido em 1569.
+- Dresden: o texto diz "mil setecentos e trinta e nove", "considerado por muitos o mais belo" e "fevereiro de mil novecentos e quarenta e cinco".
+- Grolier: "nos anos mil novecentos e sessenta", autêntico, hoje guardado pelo governo mexicano como Códice Maia do México.
+- Profecias: agora são "de gra
+💬 Segunda checagem, dos três blocos em paralelo.
+🔧 Agent {"description": "Rechecar bloco 4", "subagent_type": "checador", "prompt": "Recheque (volta 2) /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/bloco
+🔧 Agent {"description": "Rechecar bloco 5", "subagent_type": "checador", "prompt": "Recheque (volta 2) /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/bloco
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/checagem_04.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_04.json"}
+🔧 Agent {"description": "Rechecar bloco 6", "subagent_type": "checador", "prompt": "Recheque (volta 2) /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/bloco
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_05.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/checagem_05.md"}
+💬 Os três checadores da volta 2 estão rodando. Quando terminarem, marco `checado` nos blocos aprovados e rodo a validação.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/checagem_06.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_06.json"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/checagem_04.md", "content": "# Checagem do bloco 04 (Os glifos e os livros de 
+💬 **APROVADO**
+
+As 5 correções da volta 1 foram aplicadas em `bloco_04.json`:
+1. **Fontes:** o link de Knorozov foi para `Yury-Valentinovich-Knorozov`. Landa e Proskouriakoff foram trocados pelos links `topic/Relacion-de-las-cosas-de-Yucatan` e `topic/Maya-hieroglyphic-writing`. A fonte do Grolier (brown.edu) foi incluída.
+2. **Informantes:** o texto agora diz "informantes indígenas… Eles, sem entender bem".
+3. **Dresden:** "considerado por muitos o mais belo".
+4. **Grolier:** "estudos recentes mostraram que é autêntico… Códice Maia do México".
+5. **Profecias:** "profecias de grandes ciclos de t
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/checagem_06.md", "content": "# Checagem do bloco 06 (Casas, milharais e cacau:
+💬 Bloco 4 aprovado. Aguardo os blocos 5 e 6.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/checagem_05.md", "content": "# Checagem do bloco 05 (O céu, o calendário e o t
+💬 **APROVADO**
+
+Conferi o `bloco_06.json` com a lista de `checagem_06.md`. As seis correções da volta 1 foram aplicadas e não achei erros novos. Não consegui abrir a Britannica nem o Met Museum nesta volta. Contei com a checagem anterior e com o consenso sobre o conteúdo.
+
+- **Quadra de Chichén Itzá:** agora diz que o conjunto passa de 160 m e que a área de jogo tem uns 96 m.
+- **Canoa de Colombo:**
+  - O texto diz 1502, última viagem, ilhas de Honduras e "provavelmente de comerciantes maias".
+  - A carga é de algodão, cerâmica, machados de cobre e cacau.
+  - O tamanho (uns 15 m, cerca de 25 pes
+💬 **APROVADO.** Não há correções restantes no bloco 05.
+
+- **Correções da volta 1:** as quatro foram aplicadas.
+  - O tempo agora é "não só uma linha, também uma roda".
+  - O zero já não aparece como invenção dos "primeiros da América". O texto diz que ele surgiu na Mesoamérica antes dos maias, na região do istmo, e que os maias o levaram adiante, de forma independente da Índia.
+  - O trecho de 2012 foi reescrito conforme o pedido.
+  - A cera virou "papel de casca de árvore".
+- **Recomendações:** a da correlação "mais aceita" para 3114 a.C. e a das fontes (Thompson 1972, Aveni, Temple of the Ins
+💬 Bloco 6 aprovado. Falta o bloco 5.
+
+=== resultado: success | turnos 2 | 4s | erro=False
+Mandei as correções dos três blocos de volta ao roteirista (volta 1 de no máximo 2). Quando ele terminar, o checador confere de novo.
+
+=== resultado: success | turnos 4 | 5s | erro=False
+Os três checadores da volta 2 estão rodando. Quando terminarem, marco `checado` nos blocos aprovados e rodo a validação.
+
+=== resultado: success | turnos 1 | 1s | erro=False
+Bloco 4 aprovado. Aguardo os blocos 5 e 6.
+
+=== resultado: success | turnos 1 | 0s | erro=False
+Bloco 6 aprovado. Falta o bloco 5.
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && sed -i 's/\"checado\": false/\"checado\": true/' canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_0{4,5,6}.json && py
+❌ Brace expansion
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos && sed -i 's/\"checado\": false/\"checado\": true/' bloco_04.json bloco_05.js
+❌ Multiple directory changes in one command require approval for clarity
+🔧 Bash {"command": "D=/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias; sed -i 's/\"checado\": false/\"checado\": true/' $D/blocos/bloco_04.json $D/blocos/b
+❌ sed command requires approval (contains potentially dangerous operations)
+💬 Vou usar Edit em cada bloco.
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_04.json", "old_string": "\"checado\": false", "new
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_05.json", "old_string": "\"checado\": false", "new
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_06.json", "old_string": "\"checado\": false", "new
+🔧 Bash {"command": "python -m pipeline.longo validar /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias"}
+❌ Exit code 1
+/opt/hostedtoolcache/Python/3.12.16/x64/bin/python: Error while finding module specification for 'pipeline.longo' (ModuleNotFoundError: No module named 'pipeline')
+💬 Preciso rodar da raiz do repositório (o diretório atual é a pasta do vídeo).
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && python -m pipeline.longo validar canais/historia/longos/2026-12-09-astecas-e-maias"}
+💬 Escrevi e chequei os blocos 4, 5 e 6 de "Astecas e Maias", e `python -m pipeline.longo validar` retornou OK.
+
+- **Escrita:** o `roteirista-longo-historia` escreveu os três blocos. Os blocos 1 a 3 já estavam checados antes.
+- **Checagem:** o `checador` pediu correções nos três blocos na primeira volta, e o roteirista aplicou todas. Na segunda volta, o `checador` aprovou os três. As observações estão em `blocos/checagem_04.md`, `checagem_05.md` e `checagem_06.md`.
+- **Marcação:** os três blocos estão com `"checado": true`.
+
+O `checador` não conseguiu abrir os links da Britannica e do Met Museum 
+
+=== resultado: success | turnos 9 | 13s | erro=False
+Escrevi e chequei os blocos 4, 5 e 6 de "Astecas e Maias", e `python -m pipeline.longo validar` retornou OK.
+
+- **Escrita:** o `roteirista-longo-historia` escreveu os três blocos. Os blocos 1 a 3 já estavam checados antes.
+- **Checagem:** o `checador` pediu correções nos três blocos na primeira volta, e o roteirista aplicou todas. Na segunda volta, o `checador` aprovou os três. As observações estão em `blocos/checagem_04.md`, `checagem_05.md` e `checagem_06.md`.
+- **Marcação:** os três blocos estão com `"checado": true`.
+
+O `checador` não conseguiu abrir os links da Britannica e do Met Museum (erros 403 e 429), então esses links não foram confirmados à mão. Nenhuma afirmação dos blocos depende só deles.
+
+Não fiz commit. Os dois logs de `longoescrever` continuam sem rastreio no git.
+codigo de saida: 0
