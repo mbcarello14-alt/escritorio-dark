@@ -28,5 +28,5 @@ Faça 3 conceitos fortes e escolha o de maior contraste e curiosidade; a `altern
 ## Ouro & Império: estilo documentário (layout `topo`)
 Referência: canais de documentário animado de história (ex.: Arquivo do Mundo). Siga sempre:
 - `layout`: `"topo"`. O motor põe o texto centralizado no alto, em caixa alta espaçada, sem contorno.
-- `texto`: **o nome do assunto**, 1 a 3 palavras, e nada mais: "CHERNOBYL", "SANTOS DUMONT", "MURO DE BERLIM", "PRIMEIRA GUERRA MUNDIAL". O gancho fica no título do vídeo, não na thumb.
+- `texto`: 1 a 3 palavras que **não repetem o título** (regra da skill `yt-package`). Se o título já traz o nome do assunto, a thumb traz o complemento que dá curiosidade (lugar, ano, número, consequência: "NATAL, 1942", "600 MIL MORTOS", "O FIM"). Só use o nome do assunto quando ele não estiver no título.
 - `cena`: o **elemento icônico** do assunto, grande, no centro e nos dois terços de baixo (o dirigível sobre Paris, a roda-gigante de Pripyat, soldados na trincheira), com cenário de época, céu aberto e calmo no terço de cima (onde entra o texto). Pode ter pessoas pequenas de época, nunca rosto realista de pessoa real em close. O estilo (pintura digital detalhada, luz de fim de tarde) o motor acrescenta sozinho; não descreva estilo, descreva a cena.

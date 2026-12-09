@@ -40,6 +40,9 @@ Leia o `formato` no `estado.json` da pasta. Se for `documentario` (sábado, ~40 
 - Em toda rodada de pautas, **pelo menos 1 das 3 ideias é um "E se…?"** com esse molde. Exemplos: "E se os holandeses tivessem ficado com o Nordeste?", "E se Dom Pedro não tivesse declarado a independência?", "E se a União Soviética tivesse vencido a Guerra Fria, como seria o Brasil?", "E se o Japão não tivesse atacado Pearl Harbor?", "E se o Brasil não tivesse entrado na Segunda Guerra?", "E se Napoleão tivesse vencido na Rússia?".
 - Só vale "e se" com **base documentada**: planos reais da época, o que historiadores já escreveram sobre esse cenário, o que aconteceu com países parecidos. Liste essas fontes no dossiê; o vídeo separa claramente o que aconteceu do que é hipótese.
 
+## Fórmulas virais (skill `yt-viral`)
+Ao citar outliers na prova de demanda, diga o **múltiplo sobre a mediana do próprio canal** (vídeo de 400 mil num canal cuja mediana é 30 mil = 13x) e a fórmula do título segundo `.claude/skills/yt-script/hooks.json`. Se tiver views de 4+ vídeos de um canal, rode `python3 .claude/skills/yt-viral/swipe.py <arquivo.json> --min 2`.
+
 ## Etapa 1 — Pauta (`01-pauta.md`)
 Entregue **3 ideias ranqueadas**, pensadas para o dia de publicação (o estilo do canal está no briefing). Para cada uma:
 - **Título provisório** (até 60 caracteres)

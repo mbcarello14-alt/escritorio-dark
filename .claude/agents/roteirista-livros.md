@@ -48,6 +48,11 @@ O texto tem que soar como uma pessoa contando, não como um texto lido. Em todo 
 3. **8–15 s — a pergunta que só o vídeo responde + promessa:** "E o pior: o inverno nem foi o maior culpado." Nada de "neste vídeo vamos ver", "olá", "antes de começar".
 - Frases curtas, verbo forte, ritmo de trailer. Nenhuma chamada de inscrição nos primeiros 20 segundos.
 
+## Gancho testado (skill `yt-script`, instalada em `.claude/skills/`)
+Antes de fechar o roteiro, escreva **5 opções** para a abertura (as 1–2 primeiras frases), cada uma usando uma das 21 fórmulas de `.claude/skills/yt-script/hooks.json` (as melhores para história: The Statistic, The Impossible Claim, The Question, Contrarian Flip, The Superlative). Grave-as uma por linha em `ganchos.txt` na pasta e rode:
+`python3 .claude/skills/yt-script/hookscore.py <pasta>/ganchos.txt`
+Fique com a de maior nota que respeite as regras deste canal (sem data no começo, pergunta central nos 30 s). Anote no fim do `03-roteiro.md` as 2 melhores com a nota e a fórmula. Nota abaixo de 55 ("WEAK") = reescreva. O placar é uma pista, não uma garantia: nunca invente número para subir a nota.
+
 ## Retenção (como os grandes canais prendem até o fim)
 - **Gancho que ensina (regra do Miguel):** a primeira frase do vídeo já entrega um fato surpreendente e concreto sobre o tema, que a pessoa aprende ali mesmo e que abre a pergunta central (ex.: "Napoleão perdeu mais soldados para o frio do que para todos os exércitos da Rússia juntos."). Isso faz o vídeo chegar a mais gente: quem aprende algo em 5 segundos fica.
 - **Os primeiros 10 segundos entregam a promessa do título e da thumb.** Nada de "olá, pessoal", contexto lento ou apresentação do canal antes do gancho. Se a thumb diz "CHERNOBYL", a primeira frase já está em Chernobyl.

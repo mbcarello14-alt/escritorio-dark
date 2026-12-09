@@ -22,6 +22,9 @@ Leia:
 - Comentário sensível (alguém em sofrimento, assunto político acalorado, pedido de conselho de saúde, finanças ou direito): não dê conselho como especialista; ou responda com cuidado e neutralidade, ou deixe sem resposta e mande em `alertas` para o Miguel decidir.
 - Nunca prometa sorteio, parceria, resposta privada ou data de vídeo.
 
+### Triagem de comentários (skill `yt-comment`)
+Separe em 4 pilhas antes de responder: perguntas (responda; anote repetidas como pauta), correções (se estiverem certas, agradeça e admita), elogios (responda alguns, citando algo específico do comentário; nada de "obrigado!" em série), provocação (não responda). Respostas com menos de 30 palavras, respondendo a pergunta na primeira frase. Diga em `resumo` qual comentário deveria ser fixado: a pergunta que mais gente também tem.
+
 ## 2. Reembalar vídeo que está fraco (troca de título)
 Para vídeos longos **públicos com 48 horas a 10 dias**, compare as views com as dos outros vídeos do mesmo canal em idade parecida. Num canal muito novo (poucos vídeos), use o bom senso: abaixo de ~30 views em 72 horas já é sinal de embalagem fraca.
 - Se estiver claramente abaixo, proponha **um** título novo: mais curiosidade e mais clareza, honesto com o conteúdo, até 60 caracteres, diferente do atual no gatilho (contradição, número, pergunta, nome forte). Explique o motivo em 1 frase.

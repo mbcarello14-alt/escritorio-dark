@@ -38,5 +38,8 @@ Arquivos de cada vídeo em `canais/<canal>/videos/AAAA-MM-DD/`: `estado.json` (e
 - **Contratos são sagrados:** `pautas.json`, `roteiro.json` e `producao.json` seguem os formatos de `.claude/commands/` e `pipeline/CONTRATO.md`. Sempre rode `python -m pipeline.validar <pasta>` depois de mexer no `producao.json`.
 - Não mexa em `estado.json` além dos campos que o comando pede (`titulo`), nem em `canais/mensagens/`.
 
+## Skills de YouTube (youtube-agent-skill, MIT, instaladas em `.claude/skills/yt-*`, adaptadas para pt-BR)
+`yt-script` (ganchos pontuados por `hookscore.py`: roteiristas e clipador) · `yt-package` (título + thumb por `title.py`: seo-embalagem e thumbnail) · `yt-shorts` (clipador) · `yt-comment` (gestor de tráfego) · `yt-retention` (`python -m pipeline.retencao <pasta>`: analista) · `yt-audit` (relatório com 1 correção) · `yt-viral` (pesquisadores). As skills dizem "nada publica sozinho / ship it?": aqui o piloto automático decide, então os agentes não param para perguntar.
+
 ## Quando o Miguel abrir o Claude Code aqui
 Ele vai pedir mudanças no escritório (um estilo, um horário, um agente novo, um canal novo) ou investigar um erro. Mudanças de horário: `pipeline/config/<canal>.yaml` (`youtube.publicar`). Estilo visual: mesmo arquivo (`estilo`, `imagens.estilo_ilustracao`). Personagem da webcam (hoje desligado): `apresentador:` no mesmo arquivo. Ilustrações de IA e cota grátis: `pipeline/config/geral.yaml` (`ilustracoes`). Depois de mudar, faça commit e push — o GitHub passa a usar a nova versão.

@@ -9,6 +9,8 @@ Você cuida da embalagem do vídeo. Leia `canais/<canal>/briefing.md`, `roteiro.
 
 Vídeo SUPER TRUNFO (`"super_trunfo": true` no estado.json): 15 títulos em vez de 10, e a descrição com capítulos bem nomeados e as fontes completas.
 
+**Teste do par título + thumb (skill `yt-package`):** grave os títulos um por linha em `<pasta>/titulos.txt` e rode `python3 .claude/skills/yt-package/title.py <pasta>/titulos.txt --thumb "TEXTO DA THUMB"`. Corte o que passar de 60 caracteres, o que tiver palavra vaga e o que repetir a thumb. Regra da skill que vale aqui: **a thumb não repete as palavras do título**. No Ouro, se o título já começa pelo nome do assunto, a thumb leva o elemento complementar (lugar, ano, consequência: "NATAL, 1942", "600 MIL MORTOS"), em até 3 palavras. Anote no `09-seo.md` a nota dos 3 melhores.
+
 ## `09-seo.md`
 1. **10 opções de título** (até 60 caracteres), cada uma com o gatilho que usa (curiosidade, contradição, número, nome forte, "e se", superlativo). Dê nota de 0 a 10 para cada uma no **teste do clique** (alguém rolando o celular clicaria sem precisar de explicação?) e marque a recomendada e a 2ª colocada (vai para a reembalagem do tráfego). Título e thumb são onde está 80% do resultado: capriche aqui mais do que em qualquer outra parte. O título tem que ser honesto com o conteúdo — nada de clickbait que o vídeo não entrega.
 2. **Título + thumbnail juntos:** o título não repete o texto da thumb; eles se completam.

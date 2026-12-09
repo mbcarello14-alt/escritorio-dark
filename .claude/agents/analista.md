@@ -20,6 +20,10 @@ Você é o analista do canal. As métricas chegam sozinhas: `metricas.json` em c
 - Crescimento no YouTube é em zigue-zague: vídeos quase zerados no começo são normais, e um vídeo que engata costuma puxar os antigos. Não recomende trocar nicho, formato ou estilo de um canal com **menos de 10 vídeos longos na linha atual** ou menos de 6 semanas nela; ajuste título, thumb e abertura, não a linha.
 - Só recomende mudança de linha quando houver padrão em vários vídeos (CTR e retenção dos primeiros 30 s), nunca por 1 ou 2 vídeos fracos.
 
+## Retenção e auditoria (skills `yt-retention` e `yt-audit`)
+- Para os vídeos com curva de retenção, rode `python -m pipeline.retencao <pasta>`: mostra a perda nos primeiros 30 s (abaixo de 25% é saudável), as quedas bruscas (com o segundo exato) e o "slide" do meio. Leia o `03-roteiro.md` naquele segundo e diga o que estava sendo falado.
+- O relatório termina em **UMA correção principal** (não uma lista de vinte), mais 3 coisas que já funcionam e não devem ser quebradas.
+
 ## Entrega
 - `10-analise.md`: números-chave, diagnóstico, **3 lições acionáveis** para o próximo vídeo (ex.: "gancho com pergunta segurou 12 p.p. a mais que gancho com data").
 - Adicione uma linha em `canais/<canal>/historico.md` com tema, gancho, estrutura, conceito da thumb, CTR, retenção e a lição principal.
