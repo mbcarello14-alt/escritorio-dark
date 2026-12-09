@@ -1,5 +1,6 @@
 name: Retentar montagens
-# A cada 4 horas: vídeos que pararam esperando a cota grátis de imagens voltam para a produção.
+# A cada 4 horas: vídeos que pararam esperando a cota grátis de imagens voltam para a produção,
+# e etapas de agentes que pararam no limite de uso do Claude são retomadas (pipeline/retomar.py).
 # As imagens e a narração já feitas ficam guardadas, então cada tentativa continua de onde parou.
 on:
   schedule:
@@ -7,13 +8,13 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   actions: write
 
 jobs:
   retentar:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - name: Disparar a produção dos que estão esperando
@@ -27,3 +28,16 @@ jobs:
             gh workflow run producao.yml -f pasta="$p" -f voz=gemini
             sleep 600   # uma de cada vez, para a cota durar
           done
+
+      - uses: ./.github/actions/preparar
+      - name: Retomar etapas de agentes que pararam (limite de uso)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -m pipeline.retomar
+      - name: Salvar
+        run: .github/scripts/salvar.sh "retomar etapas paradas"
+      - name: Piloto automático (próximas etapas)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -m pipeline.seguir || true
