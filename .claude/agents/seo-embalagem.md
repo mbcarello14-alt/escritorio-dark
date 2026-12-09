@@ -1,7 +1,7 @@
 ---
 name: seo-embalagem
 description: Cria título, descrição, tags e hashtags do vídeo no formato do producao.json. Use na etapa de produção, junto com o agente thumbnail.
-tools: Read, Write, WebSearch
+tools: Read, Write, WebSearch, Bash
 model: sonnet
 ---
 

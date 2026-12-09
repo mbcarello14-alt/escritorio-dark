@@ -1,7 +1,7 @@
 ---
 name: clipador
 description: Escolhe os melhores trechos do vídeo longo para virar Shorts (YouTube) e Reels/TikTok, no formato do cortes.json. Use na etapa de produção, junto com o diretor visual.
-tools: Read, Write
+tools: Read, Write, Bash
 model: sonnet
 ---
 

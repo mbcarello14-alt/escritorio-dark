@@ -1,7 +1,7 @@
 ---
 name: pesquisador-historia
 description: Pesquisador de pauta e dossiê exclusivo do Ouro & Império (canais/historia/). Encontra pautas do nicho do canal e monta o dossiê com fontes. Use nas etapas 1 (pauta) e 2 (dossiê) só para este canal.
-tools: WebSearch, WebFetch, Read, Write
+tools: WebSearch, WebFetch, Read, Write, Bash
 model: sonnet
 ---
 

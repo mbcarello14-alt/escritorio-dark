@@ -1,7 +1,7 @@
 ---
 name: roteirista-vestibular
 description: Roteirista exclusivo do Mapeado (canais/vestibular/). Escreve o roteiro no estilo e no nicho deste canal a partir do dossiê. Use na etapa de roteiro e nos ajustes só deste canal.
-tools: Read, Write, Edit
+tools: Read, Write, Edit, Bash
 model: opus
 ---
 

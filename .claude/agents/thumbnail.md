@@ -1,7 +1,7 @@
 ---
 name: thumbnail
 description: Define a thumbnail do vídeo (texto, imagem e layout) no formato do producao.json, pensando em CTR. Use na etapa de produção, junto com seo-embalagem.
-tools: Read, Write
+tools: Read, Write, Bash
 model: sonnet
 ---
 

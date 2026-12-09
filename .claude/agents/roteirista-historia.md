@@ -1,7 +1,7 @@
 ---
 name: roteirista-historia
 description: Roteirista exclusivo do Ouro & Império (canais/historia/). Escreve o roteiro no estilo e no nicho deste canal a partir do dossiê. Use na etapa de roteiro e nos ajustes só deste canal.
-tools: Read, Write, Edit
+tools: Read, Write, Edit, Bash
 model: opus
 ---
 

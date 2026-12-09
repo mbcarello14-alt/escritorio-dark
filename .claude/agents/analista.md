@@ -1,7 +1,7 @@
 ---
 name: analista
 description: Analisa as métricas dos vídeos publicados (7 e 28 dias, coletadas sozinhas da API do YouTube), tira lições, atualiza o histórico e compara os canais. Use no relatório semanal.
-tools: Read, Write, Edit
+tools: Read, Write, Edit, Bash
 model: sonnet
 ---
 
