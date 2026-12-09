@@ -121,6 +121,10 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 - Short e longo sobre por que o Brasil não se partiu como a América espanhola (o Short "A América espanhola virou 18 países. E o Brasil?" fez 809 views em 37 h), com a contradição no título e fechamento citando o título exato do longo da Independência; checar fontes antes.
 - Short de "não foi bem assim" sobre outra troca ou negócio famoso da história, no molde de Nova York x Suriname (204 views em 37 h); checar fontes antes.
 
+### 2026-12-09
+- Série sobre desastres em que a medida de segurança piorou o problema (como o botão de emergência de Chernobyl), com a contradição no título; o longo de Chernobyl fez 39 views em 53 h, acima dos outros longos do canal nessa idade. Checar fontes antes.
+- Short de pergunta com número e personagem real sobre o fim de impérios ou países ("e o Brasil?"), no molde do Short da América espanhola (810 views), apontando para o longo do mesmo tema; checar fontes antes.
+
 ## Padrões (após 6 longos com dados, 23/11)
 
 **Funcionando**
