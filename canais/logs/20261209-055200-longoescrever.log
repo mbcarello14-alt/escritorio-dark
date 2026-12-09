@@ -1,0 +1,178 @@
+comando: /longo-escrever canais/historia/longos/2026-12-09-astecas-e-maias 3
+🔧 Bash {"command": "cd canais/historia/longos/2026-12-09-astecas-e-maias && cat estado.json && ls blocos 2>/dev/null; head -c 3000 plano.json"}
+🔧 Agent {"description": "Escrever blocos 1-3", "subagent_type": "roteirista-longo-historia", "prompt": "Etapa 2 (escrever blocos). Pasta: /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/long
+💬 O roteirista está escrevendo os blocos 1 a 3 em segundo plano. Aguardo o aviso de conclusão para seguir com a checagem.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/plano.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/estado.json"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_01.json", "content": "{\n  \"n\": 1,\n  \"capitulo\": \"Dois povos, dois
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_02.json", "content": "{\n  \"n\": 2,\n  \"capitulo\": \"O milho e as pri
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_03.json", "content": "{\n  \"n\": 3,\n  \"capitulo\": \"Tikal, Calakmul 
+💬 Arquivos criados, todos com `"checado": false`:
+- /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_01.json
+- /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_02.json
+- /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_03.json
+
+Não contei as palavras de cada bloco nem pesquisei na web. Escrevi a partir dos pontos do plano e do que eu já sabia, e as fontes listadas vêm do plano ou são páginas da Wikipédia em
+💬 Agora chamo o checador para os três blocos em paralelo.
+🔧 Agent {"description": "Checar bloco 1", "subagent_type": "checador", "prompt": "Cheque os fatos do campo \"texto\" de /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-aste
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_01.json"}
+🔧 Agent {"description": "Checar bloco 2", "subagent_type": "checador", "prompt": "Cheque os fatos do campo \"texto\" de /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-aste
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_02.json"}
+🔧 Agent {"description": "Checar bloco 3", "subagent_type": "checador", "prompt": "Cheque os fatos do campo \"texto\" de /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-aste
+💬 Os três checadores estão rodando em segundo plano. Aguardo os resultados para aplicar as correções e marcar os blocos como checados.
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/El_Mirador", "prompt": "La Danta pyramid: volume, size, \"largest\" claims, dates (Preclassic), Nakbé dates, builders, Mirador Basin."}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_03.json"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Teosinte", "prompt": "Domestication of maize from teosinte: how many years ago, where (Balsas River), earliest evidence dates, how teosinte kernels look."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Popol_Vuh", "prompt": "Creation of humans: mud, wood, maize; twins Hunahpu and Xbalanque; ball game; K'iche' ; date written (16th century); colors of maize."}
+🔧 WebSearch {"query": "Maya Preclassic period dates begins 2000 BCE ends 250 CE; earliest Maya villages Cuello 1000 BCE", "mode": "standard"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Tikal", "prompt": "Height of Temple IV (metres, and tallest pre-Columbian structure claim); 562 defeat of Tikal (by whom, Caracol/Calakmul); hiatus length; Jasaw
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Calakmul", "prompt": "Distance from Tikal; Snake/Kaan dynasty; 562 Tikal defeat; 695 Jasaw defeat of Calakmul (Yuknoom Yich'aak K'ahk'); location relative to Tik
+🔧 WebSearch {"query": "Tikal Temple IV height 64.6 m or 70 m measurement", "mode": "standard"}
+🔧 WebSearch {"query": "maize domestication teosinte about 9,000 years ago Balsas River Piperno Matsuoka earliest cobs size", "mode": "standard"}
+🔧 WebFetch {"url": "https://www.metmuseum.org/toah/hd/maya/hd_maya.htm", "prompt": "Preclassic period dates; Olmec relationship; limestone, cenotes, stucco, red paint; El Mirador; villages."}
+🔧 WebSearch {"query": "La Danta El Mirador largest pyramid by volume world Hansen 2.8 million cubic meters built Late Preclassic", "mode": "standard"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/checagem_01.md", "content": "# Checagem do bloco 1 (Dois povos, dois mundos)\n
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/checagem_03.md", "content": "# Checagem do bloco 03 (Tikal, Calakmul e as cida
+💬 **CORRIGIR.** As observações estão em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/checagem_01.md`. Não consultei as fontes na web nesta rodada. Conferi o texto pelo que sei de Britannica, Met Museum e da literatura sobre os maias, então vale uma conferência rápida nas fontes antes da versão final.
+
+1. "Maias e astecas nunca foram vizinhos de um mesmo tempo." está errado. Chichén Itzá, Mayapán e os reinos k'iche' e kaqchikel existiam em 1519, e o próprio bloco cita a conquista em 1697. Troque por algo como: "Os dias de glória das c
+💬 Bloco 1 voltou com correções. Aguardo os blocos 2 e 3 para mandar tudo de uma vez ao roteirista.
+💬 **CORRIGIR.** As observações estão em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/checagem_03.md`. Não editei o bloco.
+
+Conferi principalmente com a Wikipedia (Tikal e Calakmul) e com uma busca sobre a altura do Templo Quatro. As páginas da Britannica e do Met listadas nas fontes do bloco não foram abertas.
+
+Os três pontos que você pediu:
+- **Templo Quatro:** "passa dos sessenta metros" confere. Há dois números em uso: 64,6 m medidos a partir da plataforma e 70 m no infobox da Wikipedia. A fonte do 70 m não ficou clara. A Wikipedi
+💬 Falta só o bloco 2. Aguardo.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/checagem_02.md", "content": "# Checagem do bloco 2 (O milho e as primeiras ald
+💬 **CORRIGIR.** Salvei as observações em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/checagem_02.md`. Não consegui abrir a página do Met (erro 429), então a datação do Pré-Clássico (item 2) se apoia na Wikipedia, no Britannica e no consenso. Vale conferir antes de publicar.
+
+Sobre os dois pontos que você pediu:
+- **Teosinto e milho:** os "cerca de nove mil anos" conferem. A evidência mais antiga no vale do Balsas é de uns 8.700 anos (Piperno et al. 2009), mas é amido e fitólitos, não espigas. As espigas mais antigas achadas têm uns 
+💬 Os três blocos voltaram com correções. Mando a lista de cada um ao roteirista (volta 1 de 2).
+🔧 Agent {"description": "Corrigir blocos 1-3", "subagent_type": "roteirista-longo-historia", "prompt": "Pasta: /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-mai
+💬 O roteirista está aplicando as correções dos três blocos. Quando terminar, mando os blocos de volta ao checador (nova checagem) antes de marcar `checado: true`.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_01.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_02.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_03.json"}
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_01.json", "old_string": "as grandes cidades maias 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_01.json", "old_string": "se inscreve no canal e de
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_01.json", "old_string": "do ano duzentos ao ano no
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_01.json", "old_string": "É mais ou menos o tempo q
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_01.json", "old_string": "Cada cidade importante er
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_01.json", "old_string": "Os livros escolares e os 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_02.json", "old_string": "As primeiras espigas de m
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_02.json", "old_string": "Os pesquisadores falam em
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_02.json", "old_string": "redes de fibra, e um chão
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_02.json", "old_string": "ninguém discute que os ol
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_02.json", "old_string": "Já no fim do Pré-Clássico
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_02.json", "old_string": "sem animais de carga, sem
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_02.json", "old_string": "Os maias tinham, e têm, u
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_02.json", "old_string": "Só na terceira tentativa,
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_02.json", "old_string": "desceram ao mundo dos mor
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_02.json", "old_string": "impulsionado pela comida 
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_02.json", "old_string": "Se eu pudesse voltar no t
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_02.json", "old_string": "Uma civilização que ainda
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_02.json", "old_string": "É dessa base calma e paci
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_02.json", "old_string": "    \"https://en.wikipedi
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_03.json", "old_string": "derrotada por inimigos al
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_03.json", "old_string": "derrotou Calakmul, por vo
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_03.json", "old_string": "sem metal, sem rodas para
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_03.json", "old_string": "de pouco mais de cem quil
+💬 feito
+
+Apliquei todas as correções dos blocos 01, 02 e 03, e os três continuam com `"checado": false`.
+
+Ressalvas:
+- **Links novos no bloco 02:** o DOI do artigo de Piperno 2009 (PNAS) e a URL do recorde Guinness "Largest Maya pyramid" foram adicionados sem abrir as páginas. Vale o checador confirmar que os dois abrem.
+- **Duração:** não recontei as palavras. Os blocos 01 e 03 ficaram um pouco mais longos, e o bloco 02 ficou praticamente igual.
+🔧 Agent {"description": "Rechecar bloco 1", "subagent_type": "checador", "prompt": "Segunda checagem (volta 1 de 2) de /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astec
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_01.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/checagem_01.md"}
+🔧 Agent {"description": "Rechecar bloco 2", "subagent_type": "checador", "prompt": "Segunda checagem (volta 1 de 2) de /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astec
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_02.json"}
+🔧 Agent {"description": "Rechecar bloco 3", "subagent_type": "checador", "prompt": "Segunda checagem (volta 1 de 2) de /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astec
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/checagem_02.md"}
+💬 As três rechecagens estão rodando. Aguardo os resultados.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/bloco_03.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/checagem_03.md"}
+🔧 WebFetch {"url": "https://www.pnas.org/doi/10.1073/pnas.0812525106", "prompt": "What is the title, authors, year, and key finding about maize age (years) at Xihuatoxtla?"}
+🔧 WebFetch {"url": "https://www.guinnessworldrecords.com/world-records/largest-maya-pyramid", "prompt": "What does this page say: structure name, volume in cubic meters, height, location, date built?"}
+🔧 WebSearch {"query": "Maya Classic period c. 250 to 900 CE; Nojpetén Itza conquered 1697; Triple Alliance 1428", "mode": "standard"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Tikal", "prompt": "Confirm: Tikal defeated 562 by Caracol (ally of Calakmul); hiatus length; Jasaw Chan K'awiil defeated Calakmul 695; Temple IV date ~741 and he
+💬 Guinness retorna 404. Vou buscar a URL correta e confirmar o DOI por outro caminho.
+🔧 WebSearch {"query": "Guinness World Records largest Maya pyramid La Danta El Mirador volume", "mode": "standard"}
+🔧 WebSearch {"query": "Piperno 2009 PNAS 10.1073/pnas.0812525106 Starch grain and phytolith evidence early ninth millennium B.P. maize Central Balsas River Valley", "mode": "standard"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/checagem_01.md", "content": "# Checagem do bloco 1 (Dois povos, dois mundos)\n
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/checagem_03.md", "content": "# Checagem do bloco 03 (Tikal, Calakmul e as cida
+💬 **APROVADO**
+
+O bloco 03 passou na segunda checagem. Não há correções obrigatórias.
+
+- **Correções da primeira volta:** as seis foram aplicadas. São elas: Caracol aliada de Calakmul, hiato de "mais de um século", a data "em 695", o Templo Quatro por volta de 741 no reinado do filho, "sem ferramentas de metal e sem animais de carga" e "cerca de cem quilômetros".
+- **Web:** conferi a página de Tikal na Wikipedia. A derrota de 562, o hiato de cerca de 120 anos até 682, a vitória de 695, o Templo Quatro em 741, o enterro sob o Templo Um em 734 e a distância de cerca de 100 km até Calakmul batem co
+💬 **APROVADO**
+
+As 7 correções da primeira rodada foram aplicadas no bloco 1:
+1. O trecho errado "nunca foram vizinhos de um mesmo tempo" foi reescrito. Agora o bloco diz que ainda havia reinos maias quando Cortés chegou.
+2. O trecho continua dizendo "terras baixas do sul".
+3. O pedido de comentário entrou no começo do bloco.
+4. O período Clássico agora vai de 250 a 900.
+5. A comparação de séculos foi corrigida: cerca de 425 anos contra cerca de 526.
+6. A frase sobre as cidades maias agora diz "um reino, uns pequenos, outros bem poderosos".
+7. A frase sobre livros e filmes foi suavizada para "é 
+💬 Bloco 3 aprovado. Aguardo os blocos 1 e 2.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-09-astecas-e-maias/blocos/checagem_02.md", "content": "# Checagem do bloco 2 (O milho e as primeiras ald
+💬 Bloco 1 aprovado. Falta o bloco 2.
+💬 **Veredito: CORRIGIR.** Restam dois itens pequenos. Todas as correções de texto da volta 1 foram aplicadas e não surgiu nenhum erro factual novo.
+
+1. **URL do Guinness quebrada.** A URL em "fontes" (`.../world-records/largest-maya-pyramid`) abre uma página 404. A página certa é `https://www.guinnessworldrecords.com/world-records/779448-largest-maya-pyramid`. Ela confirma La Danta, em El Mirador, como a maior pirâmide maia, com 2.800.000 m³, e é isso que o bloco afirma.
+2. **Frase final ainda contradiz o bloco.** "Uma civilização que já levantava pirâmides gigantescas, mas ainda sem as cidades 
+🔧 Bash {"command": "cd blocos && grep -o 'largest-maya-pyramid[^\"]*' bloco_02.json; grep -o '.\\{80\\}ainda sem as cidades de pedra.\\{120\\}' bloco_02.json"}
+🔧 Bash {"command": "python3 - <<'E'\nimport json\nfor n in (\"01\",\"02\",\"03\"):\n    p=f\"bloco_{n}.json\"\n    d=json.load(open(p))\n    if n==\"02\":\n        d[\"texto\"]=d[\"texto\"].replace(\"gigante
+❌ Exit code 1
+1
+0
+/opt/hostedtoolcache/Python/3.12.16/x64/bin/python: Error while finding module specification for 'pipeline.longo' (ModuleNotFoundError: No module named 'pipeline')
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && python -m pipeline.longo validar canais/historia/longos/2026-12-09-astecas-e-maias"}
+💬 Os blocos 1, 2 e 3 de "Astecas e Maias" estão escritos, checados e marcados com `"checado": true`. `python -m pipeline.longo validar` retornou OK.
+
+- **Bloco 1:** o checador aprovou na 2ª volta, depois de 7 correções.
+- **Bloco 2:** o checador pediu na 2ª volta duas correções menores, que eu mesmo apliquei sem uma 3ª checagem. Troquei a URL do Guinness (estava quebrada) e cortei a frase final, que contradizia o bloco sobre El Mirador.
+- **Bloco 3:** o checador aprovou na 2ª volta, depois de 6 correções.
+- **Checagens:** as observações estão em `blocos/checagem_01.md`, `checagem_02.md` e `checa
+
+=== resultado: success | turnos 3 | 5s | erro=False
+O roteirista está escrevendo os blocos 1 a 3 em segundo plano. Aguardo o aviso de conclusão para seguir com a checagem.
+
+=== resultado: success | turnos 4 | 6s | erro=False
+Os três checadores estão rodando em segundo plano. Aguardo os resultados para aplicar as correções e marcar os blocos como checados.
+
+=== resultado: success | turnos 1 | 1s | erro=False
+Bloco 1 voltou com correções. Aguardo os blocos 2 e 3 para mandar tudo de uma vez ao roteirista.
+
+=== resultado: success | turnos 1 | 0s | erro=False
+Falta só o bloco 2. Aguardo.
+
+=== resultado: success | turnos 2 | 12s | erro=False
+O roteirista está aplicando as correções dos três blocos. Quando terminar, mando os blocos de volta ao checador (nova checagem) antes de marcar `checado: true`.
+
+=== resultado: success | turnos 4 | 5s | erro=False
+As três rechecagens estão rodando. Aguardo os resultados.
+
+=== resultado: success | turnos 1 | 0s | erro=False
+Bloco 3 aprovado. Aguardo os blocos 1 e 2.
+
+=== resultado: success | turnos 1 | 3s | erro=False
+Bloco 1 aprovado. Falta o bloco 2.
+
+=== resultado: success | turnos 4 | 8s | erro=False
+Os blocos 1, 2 e 3 de "Astecas e Maias" estão escritos, checados e marcados com `"checado": true`. `python -m pipeline.longo validar` retornou OK.
+
+- **Bloco 1:** o checador aprovou na 2ª volta, depois de 7 correções.
+- **Bloco 2:** o checador pediu na 2ª volta duas correções menores, que eu mesmo apliquei sem uma 3ª checagem. Troquei a URL do Guinness (estava quebrada) e cortei a frase final, que contradizia o bloco sobre El Mirador.
+- **Bloco 3:** o checador aprovou na 2ª volta, depois de 6 correções.
+- **Checagens:** as observações estão em `blocos/checagem_01.md`, `checagem_02.md` e `checagem_03.md`. O checador deixou sugestões opcionais nos blocos 1 e 3 (por exemplo, "tradicionalmente associado a sacerdotes e reis"), que não apliquei.
+- **Duração:** ninguém contou as palavras dos blocos, então os ~10 min por bloco não foram confirmados.
+- **Não commitado:** não fiz commit nem push.
+codigo de saida: 0
