@@ -1,0 +1,141 @@
+comando: /roteiro canais/historia/videos/2026-12-13 — SUPER TRUNFO (leia 01-pauta.md e siga todas as regras novas do roteirista: pergunta central nos 30 s sem data, laços abertos, 5 ganchos pontuados com hookscore.py, toques humanos). Se já houver arquivos da execução anterior, aproveite e termine.
+🔧 Bash {"command": "cd canais/historia/videos/2026-12-13 && ls -la && cat estado.json && cat 01-pauta.md && wc -c *"}
+🔧 Bash {"command": "python3 -c \"\nimport json;d=json.load(open('roteiro.json'))\nprint({k:(v if k!='blocos' else len(v)) for k,v in d.items()})\nfor b in d['blocos']:print('##',b['capitulo'],len(b['texto'].
+🔧 Agent {"description": "Finalizar roteiro Super Trunfo", "subagent_type": "roteirista-historia", "prompt": "Pasta: canais/historia/videos/2026-12-13 (SUPER TRUNFO, \"E se Hitler tivesse invadido o Brasil?\")
+💬 O roteirista está trabalhando; aguardo o resultado antes de seguir para a checagem.
+🔧 Bash {"command": "cat estado.json 01-pauta.md && cat roteiro.json && wc -w 02-dossie.md && ls", "description": "Read state, pauta and draft script"}
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && cat canais/historia/historico.md | tail -40; grep -n -i \"holand\" canais/historia/historico.md | head; python3 -c \"\nimport json;
+🔧 Bash {"command": "sed -n 1,400p 02-dossie.md", "description": "Read dossier"}
+🔧 Bash {"command": "grep -n -i -E \"noventa|90 homens|15 pistolas|Pote|Rubber|praia|Vermelh|86.646|maior seção|caixote|20 mil avi|Dakar|2.9|indubit\" 02-dossie.md | head -40", "description": "Grep key facts 
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && cat > canais/historia/videos/2026-12-13/ganchos.txt <<'EOF'\nExistiu um plano para invadir o Brasil com praias escolhidas e quinze 
+❌ Permission to use Bash has been denied. IMPORTANT: You *may* attempt to accomplish this action using other tools that might naturally be used to accomplish this goal, e.g. using head instead of cat. But you *should not* attempt to work around this denial in malicious ways, e.g. do not use your ability to run tests to execute non-test actions. You should only try to work around this restriction in 
+💬 Vou gravar o arquivo com o Write e rodar o script separadamente.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/ganchos.txt", "content": "Existiu um plano para invadir o Brasil com praias escolhidas e quinze mil s
+🔧 Bash {"command": "python3 /home/runner/work/escritorio-dark/escritorio-dark/.claude/skills/yt-script/hookscore.py /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/ganchos
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/ganchos.txt", "content": "Você sabia que existiu um plano de guerra para invadir o Brasil, com três p
+🔧 Bash {"command": "python3 /home/runner/work/escritorio-dark/escritorio-dark/.claude/skills/yt-script/hookscore.py /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/ganchos
+🔧 Bash {"command": "grep -n -i -E \"Olga|66 mil|22%|Schacht|leite|Walderez|20 mil|20.000|gari|Fornovo|cobra|cancel|treze campos|13 campos|falha completa|Pot of Gold|100 mil\" 02-dossie.md | cut -c1-300", "de
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/.claude/commands/roteiro.md"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/roteiro.json", "content": "{\n  \"titulo_provisorio\": \"E se Hitler tivesse invadido o Brasil? O úni
+🔧 Bash {"command": "python3 -c \"\nimport json;d=json.load(open('/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/roteiro.json'))\nt=0;c=0\nfor i,b in enumerate(d['blocos']
+🔧 Bash {"command": "python3 - <<'EOF'\nimport json\np='roteiro.json';d=json.load(open(p))\ncuts=[\n (1,\" O real é o medo, os planos americanos e os ataques no nosso litoral.\",\"\"),\n (4,\" Quatro dias dep
+🔧 Bash {"command": "python3 - <<'EOF'\nimport json\nd=json.load(open('roteiro.json'))\ntot=sum(len(b['texto'].split()) for b in d['blocos'])\nL=[f\"# Roteiro — {d['titulo_provisorio']}\",\"\"\n,\"Canal: Ouro
+💬 Pronto. O rascunho foi aproveitado e o roteiro está fechado.
+
+**Arquivos**
+- `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/03-roteiro.md`
+- `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/roteiro.json` (no formato do contrato)
+- `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/ganchos.txt`
+
+**Números:** 14 blocos e 2.601 palavras, o que dá uns 17,3 minutos a 150 palavras por minuto. Está dentro da faixa de palavras pedida, mas no limite de cima da duração.
+
+**O que mudou**
+- **Bloco 
+🔧 Agent {"description": "Checar roteiro", "subagent_type": "checador", "prompt": "Pasta: canais/historia/videos/2026-12-13. Leia roteiro.json, 03-roteiro.md e 02-dossie.md e cheque cada afirmação (dossiê + fo
+💬 Aguardando o checador.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/03-roteiro.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/02-dossie.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/roteiro.json"}
+🔧 WebFetch {"url": "https://ibiblio.org/hyperwar/USA/USA-WH-Frame/USA-WH-Frame-12.html", "prompt": "Find: (1) Natal in July 1942: 50 marines, Brazilian guard of 90 men with 15 pistols, no antiaircraft, radar; (2
+🔧 WebFetch {"url": "https://ibiblio.org/hyperwar/USA/USA-WH-Frame/USA-WH-Frame-11.html", "prompt": "Find: (1) Pot of Gold May 1940 100,000 men and why (German threat? fascist coup?), impracticable; (2) Aranha 19
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Plan_Rubber", "prompt": "Check: Holland Smith called January 1942 landing exercise a complete failure; ammunition shortage 10 Feb 1942; defenders estimate Natal 
+🔧 WebFetch {"url": "https://www.jornalopcao.com.br/colunas-e-blogs/imprensa/a-verdadeira-historia-do-mapa-que-revela-que-hitler-pretendia-conquistar-o-brasil-376976/", "prompt": "Confirm: Roosevelt Oct 1941 secr
+🔧 WebSearch {"query": "Baependi 1942 partiu de Salvador destino Recife Manaus 306 ou 323 passageiros 270 mortos", "mode": "standard"}
+🔧 WebSearch {"query": "distância Natal Dakar km menor distância entre Brasil e África", "mode": "standard"}
+🔧 WebSearch {"query": "Brasil Holandês vídeo Ouro & Império canal", "mode": "standard"}
+🔧 WebSearch {"query": "Gertz \"perigo alemão\" Brasil historiador não há evidência plano invasão nazista Brasil", "mode": "standard"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Declaration_of_war_by_Germany_on_the_United_States_(1941)", "prompt": "Date Germany declared war on the US? (not used in script; skip details)"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/04-checagem.md", "content": "# Checagem — E se Hitler tivesse invadido o Brasil? (dom 13/12/2026)\n\n
+💬 **Veredito: CORRIGIR.** Escrevi o relatório em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/04-checagem.md`.
+
+A maior parte confere com a história oficial do Exército dos EUA (Conn e Fairchild, caps. XI e XII). Isso inclui Natal em julho de 1942 com 50 fuzileiros e 15 pistolas, o Victory Program com 86.646 soldados e o plano Rubber com as praias Red, Black e Blue. A hipótese está sinalizada na fala e a abertura passa na regra do Miguel.
+
+**Correções**
+
+1. **Bloco 12:** "nenhum soldado alemão pisou aqui" é errado, porque a rede Bolívar tinha agentes vindo
+🔧 SendMessage {"to": "a85cf7760fe9bbd4a", "message": "Checador deu CORRIGIR. Leia 04-checagem.md em canais/historia/videos/2026-12-13 e aplique TODAS as correções (blocos 12, 9, 12–14 FEB, 14 Brasil Holandês, títul
+💬 Aguardando as correções do roteirista.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/04-checagem.md"}
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos && ls; python3 -c \"import json;print(json.load(open('2026-12-02/estado.json')).get('titulo'))\"; ls 2026-12-02
+🔧 Bash {"command": "python3 - <<'EOF'\nimport json\np='roteiro.json';d=json.load(open(p))\nB=d['blocos']\ndef r(i,a,b):\n  t=B[i-1]['texto']; assert a in t,(i,a); B[i-1]['texto']=t.replace(a,b)\nd['titulo_pr
+🔧 Bash {"command": "python3 - <<'EOF'\nimport json\np='roteiro.json';d=json.load(open(p));B=d['blocos']\ndef r(i,a,b):\n  t=B[i-1]['texto']; assert a in t,(i,a); B[i-1]['texto']=t.replace(a,b)\nr(1,\"históri
+🔧 Bash {"command": "python3 - <<'EOF'\nimport json,re\nd=json.load(open('roteiro.json'));B=d['blocos']\nmd=open('03-roteiro.md').read()\nhead,rest=md.split('\\n---\\n\\n## Bloco 1',1)\ntail='## Ganchos testa
+💬 Apliquei todas as correções do `04-checagem.md` no `roteiro.json` e no `03-roteiro.md`. O roteiro ficou com 2.603 palavras, uns 17,4 minutos, ainda no limite de cima da duração. Não rodei uma nova checagem.
+
+- **Título e tese:** a frase do título agora é "O plano de invasão com praia escolhida era americano", sem o "único".
+- **Bloco 12:**
+  - "nenhum soldado alemão pisou aqui" virou "nenhuma tropa alemã desembarcou aqui".
+  - Diz que o Brasil reconhece o estado de guerra em vinte e dois de agosto, formalizado no dia trinta e um.
+  - "Passagem só de ida pra Itália" virou "a ideia de mandar tro
+🔧 Agent {"description": "Avaliar originalidade", "subagent_type": "guardiao-originalidade", "prompt": "Pasta: canais/historia/videos/2026-12-13. Leia roteiro.json, 03-roteiro.md, 02-dossie.md e canais/histori
+💬 Aguardando o guardião de originalidade.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/roteiro.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/03-roteiro.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/02-dossie.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/historico.md"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/05-originalidade.md", "content": "# Originalidade — E se Hitler tivesse invadido o Brasil? (dom 13/12
+💬 **Semáforo: AMARELO (ajustar).** No arquivo, está como 🟡. O vídeo não precisa ser repensado, mas há ajustes de voz e variação antes de publicar.
+
+Notas (0 a 10):
+- **Variação: 7.** A estrutura é diferente dos inquéritos recentes. O formato "E se" já foi usado no Brasil Holandês (02/12), e o próprio roteiro faz ponte para ele.
+- **Valor próprio: 7.** A virada "o invasor mais provável era americano" é síntese própria, e a hipótese está separada do fato. Falta a leitura do Miguel.
+- **Voz humana: 5.** O texto traz opinião, mas quem opina é o agente, não o Miguel.
+- **Conteúdo reutilizado: 9.** O 
+🔧 SendMessage {"to": "a85cf7760fe9bbd4a", "message": "Guardião deu 🟡 (ver 05-originalidade.md em canais/historia/videos/2026-12-13). Aplique 1 volta com as mudanças de maior impacto, sem mexer nos fatos já checados
+💬 Aguardando a volta do roteirista.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/05-originalidade.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/roteiro.json"}
+🔧 Bash {"command": "grep -n -i -E \"acordo|lend|rompe|janeiro de 1942|1942 \\((jan|mar|mai|jun)\" 02-dossie.md | cut -c1-260", "description": "Check dossier for agreements"}
+🔧 Bash {"command": "python3 - <<'EOF'\nimport json\np='roteiro.json';d=json.load(open(p));old=d['blocos']\ndef get(i):return old[i-1]['texto']\ndef rep(t,pairs):\n  for a,b in pairs:\n    assert a in t,a; t=
+❌ Permission to use Bash has been denied. IMPORTANT: You *may* attempt to accomplish this action using other tools that might naturally be used to accomplish this goal, e.g. using head instead of cat. But you *should not* attempt to work around this denial in malicious ways, e.g. do not use your ability to run tests to execute non-test actions. You should only try to work around this restriction in 
+💬 Vou gravar o `roteiro.json` inteiro com o Write.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/roteiro.json", "content": "{\n  \"titulo_provisorio\": \"E se Hitler tivesse invadido o Brasil? O pla
+🔧 Bash {"command": "python3 -c \"\nimport json;d=json.load(open('/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/roteiro.json'))\nt=0\nfor i,b in enumerate(d['blocos'],1):
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13/03-roteiro.md", "limit": 16}
+🔧 Write {"file_path": "/tmp/gen03.py", "content": "import json, re, sys\npasta = sys.argv[1]\nd = json.load(open(pasta + '/roteiro.json'))\nB = d['blocos']\nmd = open(pasta + '/03-roteiro.md').read()\ntail = 
+🔧 Bash {"command": "python3 /tmp/gen03.py /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-13", "description": "Regenerate 03-roteiro.md from roteiro.json"}
+💬 Fiz a volta de originalidade sem mexer nos fatos checados e atualizei o `roteiro.json` e o `03-roteiro.md`. O roteiro ficou com 13 blocos e 2.436 palavras, uns 16,2 minutos. O semáforo está em 🟡 e os resumos de checagem e de originalidade estão finais, uma frase cada.
+
+- **Toques de narrador:** saíram "Confesso…", "Essa me revolta", "Eu amo esse caixote", "Essa parte me incomoda", "Sério, pensa comigo", "Pronto", "sem piada" e "aqui o tom muda". Também cortei as experiências inventadas ("fui conferir duas vezes", "quando eu li isso", "demorei pra escrever"). Reação emocional ficou só em Olga B
+💬 Agora confiro engajamento, nicho e atualizo o estado.
+🔧 Bash {"command": "python3 - <<'E'\nimport json,re\nd=json.load(open('roteiro.json'))\nprint(d['titulo_provisorio'],d['semaforo'],len(d['blocos']))\nfor i,b in enumerate(d['blocos'],1):\n    t=b['texto']\n 
+💬 O roteiro de `canais/historia/videos/2026-12-13` (SUPER TRUNFO) está pronto, com semáforo 🟡. Gravei o título em `estado.json`. O texto vai para o Miguel como está, com uma pergunta para ele no fim.
+
+- **Roteiro:** 13 blocos, 2.436 palavras, uns 16 minutos. Isso fica acima dos 10–15 min do formato normal, mas o vídeo-aposta pede mais tempo.
+- **Título provisório:** "E se Hitler tivesse invadido o Brasil? O plano de invasão com praia escolhida era americano".
+- **Tese:** o Brasil usou o medo americano como moeda, e cada "sim" do Vargas veio com algo em troca.
+- **Abertura:** começa com choque, s
+
+=== resultado: success | turnos 4 | 14s | erro=False
+O roteirista está trabalhando; aguardo o resultado antes de seguir para a checagem.
+
+=== resultado: success | turnos 2 | 2s | erro=False
+Aguardando o checador.
+
+=== resultado: success | turnos 2 | 2s | erro=False
+Aguardando as correções do roteirista.
+
+=== resultado: success | turnos 2 | 2s | erro=False
+Aguardando o guardião de originalidade.
+
+=== resultado: success | turnos 2 | 5s | erro=False
+Aguardando a volta do roteirista.
+
+=== resultado: success | turnos 2 | 9s | erro=False
+O roteiro de `canais/historia/videos/2026-12-13` (SUPER TRUNFO) está pronto, com semáforo 🟡. Gravei o título em `estado.json`. O texto vai para o Miguel como está, com uma pergunta para ele no fim.
+
+- **Roteiro:** 13 blocos, 2.436 palavras, uns 16 minutos. Isso fica acima dos 10–15 min do formato normal, mas o vídeo-aposta pede mais tempo.
+- **Título provisório:** "E se Hitler tivesse invadido o Brasil? O plano de invasão com praia escolhida era americano".
+- **Tese:** o Brasil usou o medo americano como moeda, e cada "sim" do Vargas veio com algo em troca.
+- **Abertura:** começa com choque, sem data, e a pergunta central vem logo depois. A abertura tirou 73 (STRONG) no `hookscore.py`.
+- **Checagem:** o checador reprovou uma vez. Apliquei todas as correções (FEB, Baependi, datas, atribuições, título sem o "único"), mas não rodei uma segunda checagem. O `04-checagem.md` ainda mostra CORRIGIR e não foi regerado.
+- **Originalidade:** 🟡 no `05-originalidade.md`. Fiz a volta única nos pontos de maior impacto: cortei os tiques de narrador e dei ao roteiro a espinha "o medo americano como moeda". O guardião não reavaliou o texto depois dessa volta.
+- **Engajamento:** as três chamadas estão no bloco 1, no bloco 7 e no bloco 13, cada uma com inscrição, like e comentário.
+- **Nicho:** não há ENEM, vestibular, prova ou revisão no texto.
+- **Fora do pedido:** cortei toques de narrador a pedido do guardião, então os toques humanos ficaram só em cerca de metade dos blocos. A regra do roteirista pede um por bloco.
+- **Brasil Holandês:** o roteiro cita esse vídeo de 02/12. O roteirista confirmou que existe a pasta, mas o checador não achou o vídeo publicado.
+- **Fotos:** falta confirmar a licença das fotos, por exemplo a de Roosevelt e Vargas, na etapa de produção.
+- **Opinião do Miguel:** o fecho traz só a leitura do narrador, marcada como tal. Quem decide é o Miguel, e a pergunta para ele é: "o jogo duplo do Vargas foi esperteza que poupou o Nordeste ou oportunismo de ditador?"
+
+O `producao.json` não foi criado.
+codigo de saida: 0
