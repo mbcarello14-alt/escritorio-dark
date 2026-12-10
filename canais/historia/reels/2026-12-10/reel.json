@@ -1,0 +1,73 @@
+{
+  "canal": "historia",
+  "titulo": "O soldado que lutou 29 anos depois da guerra acabar",
+  "descricao": "Hiroo Onoda foi enviado à ilha filipina de Lubang em dezembro de 1944 e só parou de lutar em março de 1974, quando o antigo comandante foi até lá lhe dar a ordem. Depois, comprou uma fazenda no Brasil. Algumas datas exatas variam entre as fontes.",
+  "hashtags": ["#historia", "#segundaguerra", "#curiosidades"],
+  "legenda_reels": "Um soldado japonês ficou na selva por 29 anos depois do fim da Segunda Guerra, só por falta de uma ordem. Depois foi criar gado no Brasil. Comenta ONODA. #historia #segundaguerra #curiosidades",
+  "isca": "Comenta ONODA",
+  "cenario": {"ceu": "#f2b46d", "chao": "#6fa85a", "cidade": false, "arvores": 5, "nuvens": true, "sol": true},
+  "camera": {"pos": [0, 5, 15], "olha": [0, 3.2, 0]},
+  "objetos": [
+    {"id": "soldado", "tipo": "boneco", "cor": "#6b7a3a", "pele": "#e0b48a", "cabelo": "#1a1a1a", "calca": "#4f5a2a", "pos": [0.2, 0, 0.5], "oculto": true},
+    {"id": "arv1", "tipo": "arvore", "pos": [-2.4, 0, -1], "escala": 1.4, "oculto": true},
+    {"id": "arv2", "tipo": "arvore", "pos": [2.4, 0, -1.5], "escala": 1.6, "oculto": true},
+    {"id": "chefe", "tipo": "boneco", "cor": "#ffffff", "pele": "#e0b48a", "cabelo": "#888888", "calca": "#333333", "pos": [3.0, 0, 0.5], "oculto": true},
+    {"id": "anos", "tipo": "numero", "valor": 0, "sufixo": " ANOS", "casas": 0, "cor": "#ffffff", "fundo": "#7a1f2b", "tam": 1.3, "pos": [0, 0.72], "oculto": true},
+    {"id": "tx", "tipo": "texto", "texto": "GUERRA ACABOU!", "cor": "#fff3c4", "fundo": "#7a1f2b", "tam": 1, "pos": [0, 0.72], "oculto": true}
+  ],
+  "falas": [
+    {
+      "texto": "Um soldado japonês continuou lutando na selva por vinte e nove anos depois do fim da guerra.",
+      "acoes": [
+        {"t": 0.1, "alvo": "tx", "acao": "aparecer", "som": "pop"},
+        {"t": 0.3, "alvo": "arv1", "acao": "aparecer", "som": "pop"},
+        {"t": 0.5, "alvo": "soldado", "acao": "aparecer", "som": "pop"},
+        {"t": 0.9, "alvo": "arv2", "acao": "aparecer", "som": "pop"},
+        {"t": 3.0, "alvo": "tx", "acao": "sumir"},
+        {"t": 3.2, "alvo": "anos", "acao": "aparecer", "som": "pop"},
+        {"t": 3.3, "alvo": "anos", "acao": "contar", "para": 29, "dur": 1.8}
+      ]
+    },
+    {
+      "texto": "Hiroo Onoda foi mandado a uma ilha das Filipinas, em mil novecentos e quarenta e quatro, sem poder se render.",
+      "acoes": [
+        {"t": 0.0, "alvo": "anos", "acao": "contar", "para": 0, "dur": 0.6},
+        {"t": 0.3, "alvo": "soldado", "acao": "olhar", "para": -90},
+        {"t": 1.0, "alvo": "soldado", "acao": "mover", "para": [-1.0, 0, 0.5], "som": "whoosh"},
+        {"t": 3.0, "alvo": "arv1", "acao": "escalar", "para": 1.2},
+        {"t": 4.3, "alvo": "soldado", "acao": "pular", "altura": 0.5}
+      ]
+    },
+    {
+      "texto": "Como ninguém lhe dava uma ordem nova, ele ficou. Ano após ano.",
+      "acoes": [
+        {"t": 0.0, "alvo": "anos", "acao": "contar", "para": 29, "dur": 2.4},
+        {"t": 0.4, "alvo": "soldado", "acao": "olhar", "para": 90},
+        {"t": 1.4, "alvo": "soldado", "acao": "mover", "para": [0.6, 0, 0.5], "som": "whoosh"},
+        {"t": 2.6, "alvo": "anos", "acao": "cor", "cor": "#ffd23f"}
+      ]
+    },
+    {
+      "texto": "Só parou em mil novecentos e setenta e quatro, quando o antigo comandante voou até lá e mandou parar.",
+      "acoes": [
+        {"t": 0.2, "alvo": "chefe", "acao": "aparecer", "som": "pop"},
+        {"t": 0.5, "alvo": "chefe", "acao": "mover", "para": [1.6, 0, 0.5], "som": "whoosh"},
+        {"t": 1.6, "alvo": "soldado", "acao": "olhar", "para": 90},
+        {"t": 3.8, "alvo": "soldado", "acao": "pular", "altura": 0.9},
+        {"t": 4.0, "acao": "tremer", "forca": 0.4, "som": "boom"}
+      ]
+    },
+    {
+      "texto": "Depois, criou gado no Brasil. Você obedeceria até o fim? Comenta ONODA.",
+      "acoes": [
+        {"t": 0.0, "alvo": "anos", "acao": "sumir"},
+        {"t": 0.2, "alvo": "tx", "acao": "aparecer", "som": "pop"},
+        {"t": 0.3, "alvo": "tx", "acao": "texto", "texto": "FOI CRIAR GADO NO BRASIL!"},
+        {"t": 0.6, "alvo": "soldado", "acao": "acenar"},
+        {"t": 0.8, "alvo": "chefe", "acao": "sumir"},
+        {"t": 2.8, "alvo": "tx", "acao": "texto", "texto": "COMENTA ONODA!"},
+        {"t": 2.9, "alvo": "soldado", "acao": "pular", "altura": 0.6, "som": "ding"}
+      ]
+    }
+  ]
+}
