@@ -1,0 +1,78 @@
+09:33:59 INFO ilustrações: higgsfield desligado (sem chave)
+09:34:12 INFO HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+09:34:12 INFO HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+09:34:13 INFO Processing audio with duration 00:51.912
+[0;93m2026-12-10 09:34:13.759328132 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+09:34:13 INFO VAD filter removed 00:00.000 of audio
+09:34:24 INFO Processing audio with duration 00:51.912
+09:34:24 INFO VAD filter removed 00:00.000 of audio
+09:34:34 WARNING narração REPROVADA (tentativa 1): instrução lida: 'com um sotaque brasileiro neutro, como um youtuber jovem e carismático explicand'; palavras da instrução: com sotaque brasileiro neutro como youtuber jovem carismatico explicando historia com bom; 33 de 157 palavras ouvidas não estão no roteiro; falou 131% do tamanho do roteiro (sobrou fala) — refazendo
+09:34:46 INFO Processing audio with duration 00:44.132
+09:34:46 INFO VAD filter removed 00:00.000 of audio
+09:34:54 INFO Processing audio with duration 00:44.132
+09:34:54 INFO VAD filter removed 00:00.000 of audio
+09:35:03 INFO narração aprovada na tentativa 2
+09:35:25 INFO narrador gemini (Charon): bloco 1/10
+09:35:43 INFO Processing audio with duration 01:09.092
+09:35:43 INFO VAD filter removed 00:00.000 of audio
+09:35:57 INFO Processing audio with duration 01:09.092
+09:35:58 INFO VAD filter removed 00:00.000 of audio
+09:36:34 INFO narrador gemini (Charon): bloco 2/10
+09:36:34 WARNING Gemini TTS: cota do modelo gemini-3.8-flash-tts acabou — trocando de modelo
+09:37:03 INFO Processing audio with duration 01:25.800
+09:37:03 INFO VAD filter removed 00:00.000 of audio
+09:37:18 INFO Processing audio with duration 01:25.800
+09:37:18 INFO VAD filter removed 00:00.000 of audio
+09:37:56 INFO narrador gemini (Charon): bloco 3/10
+09:38:24 WARNING Gemini TTS devolveu resposta sem áudio (gemini-3.1-flash-tts-preview, SAFETY) — tentando de novo
+09:39:00 WARNING Gemini TTS devolveu resposta sem áudio (gemini-3.1-flash-tts-preview, SAFETY) — tentando de novo
+09:40:14 INFO Processing audio with duration 01:15.171
+09:40:14 INFO VAD filter removed 00:00.000 of audio
+09:40:30 INFO Processing audio with duration 01:15.171
+09:40:30 INFO VAD filter removed 00:00.000 of audio
+09:41:08 INFO narrador gemini (Charon): bloco 4/10
+09:42:15 INFO Processing audio with duration 01:34.651
+09:42:15 INFO VAD filter removed 00:00.000 of audio
+09:42:32 INFO Processing audio with duration 01:34.651
+09:42:32 INFO VAD filter removed 00:00.000 of audio
+09:43:11 INFO narrador gemini (Charon): bloco 5/10
+09:44:28 INFO Processing audio with duration 01:33.811
+09:44:28 INFO VAD filter removed 00:00.000 of audio
+09:44:47 INFO Processing audio with duration 01:33.811
+09:44:47 INFO VAD filter removed 00:00.000 of audio
+09:45:29 INFO narrador gemini (Charon): bloco 6/10
+09:45:29 WARNING Gemini TTS: cota do modelo gemini-2.5-flash-preview-tts acabou — trocando de modelo
+09:45:38 INFO Processing audio with duration 01:16.952
+09:45:38 INFO VAD filter removed 00:00.000 of audio
+09:45:54 INFO Processing audio with duration 01:16.952
+09:45:54 INFO VAD filter removed 00:00.000 of audio
+09:46:31 INFO narrador gemini (Charon): bloco 7/10
+09:46:39 INFO Processing audio with duration 01:00.432
+09:46:39 INFO VAD filter removed 00:00.000 of audio
+09:46:51 INFO Processing audio with duration 01:00.432
+09:46:51 INFO VAD filter removed 00:00.000 of audio
+09:47:25 INFO narrador gemini (Charon): bloco 8/10
+09:47:26 WARNING Gemini TTS: cota do modelo gemini-3.8-flash-lite-tts acabou — trocando de modelo
+09:47:26 WARNING Gemini TTS: cota do modelo gemini-2.5-pro-preview-tts acabou — trocando de modelo
+09:47:26 WARNING Gemini indisponível (Gemini TTS: todos os modelos de voz bateram a cota grátis do dia)
+09:47:26 WARNING voz [google] falhou: segredo GOOGLE_TTS_API_KEY não configurado
+09:47:26 WARNING motor google indisponível: Nenhum motor de voz funcionou: google: segredo GOOGLE_TTS_API_KEY não configurado
+09:47:26 INFO voz [edge] teste_edge.wav
+09:47:26 INFO narrador do vídeo: edge
+09:47:35 INFO voz [edge] bloco_09.wav
+09:47:35 WARNING narração com a voz reserva (edge) para não arriscar instrução lida
+09:47:57 INFO narrador edge (Charon): bloco 9/10
+09:47:57 WARNING Gemini indisponível (Gemini TTS: todos os modelos de voz bateram a cota grátis do dia)
+09:47:57 WARNING motor google indisponível: Nenhum motor de voz funcionou: 
+09:47:57 INFO voz [edge] teste_edge.wav
+09:47:57 INFO narrador do vídeo: edge
+09:48:05 INFO voz [edge] bloco_10.wav
+09:48:05 WARNING narração com a voz reserva (edge) para não arriscar instrução lida
+09:48:27 INFO narrador edge (Charon): bloco 10/10
+09:48:27 INFO gerando 110 ilustrações…
+09:48:27 WARNING Flux: cota grátis do dia acabou (4006: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if)
+09:48:27 WARNING Flux: cota grátis do dia acabou (4006: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if)
+09:48:28 WARNING Flux: cota grátis do dia acabou (4006: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if)
+09:48:28 WARNING Flux: cota grátis do dia acabou (4006: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if)
+09:48:28 INFO ilustrações prontas: 0 geradas (110 pedidas)
+09:48:28 WARNING cota de imagens: -1 de 131 desenhos prontos — montagem adiada
