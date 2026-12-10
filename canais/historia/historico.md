@@ -125,6 +125,10 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 - Série sobre desastres em que a medida de segurança piorou o problema (como o botão de emergência de Chernobyl), com a contradição no título; o longo de Chernobyl fez 39 views em 53 h, acima dos outros longos do canal nessa idade. Checar fontes antes.
 - Short de pergunta com número e personagem real sobre o fim de impérios ou países ("e o Brasil?"), no molde do Short da América espanhola (810 views), apontando para o longo do mesmo tema; checar fontes antes.
 
+### 2026-12-10
+- Série "países que quase existiram" (separações e fusões que não aconteceram): o Short "A América espanhola virou 18 países. E o Brasil?" fez 816 views e "O Brasil pagou 2 milhões de libras pela independência" só 8, então pergunta com contraste vence afirmação seca; Short com contradição e longo repetindo a pergunta no título; checar fontes antes.
+- Shorts do longo de Pearl Harbor ("e o Brasil?") abrindo com pergunta de contraste ou número disputado em vez de fato descritivo, e fechando com o título exato do longo; os Shorts descritivos de Chernobyl ficaram em 1 a 2 views. Checar fontes antes.
+
 ## Padrões (após 6 longos com dados, 23/11)
 
 **Funcionando**
