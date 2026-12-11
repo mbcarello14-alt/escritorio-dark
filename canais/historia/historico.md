@@ -131,6 +131,7 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 
 ### 2026-12-11
 - Formato interativo "qual império ou civilização você escolheria?" (Short ou vídeo curto que pede a escolha nos comentários): a audiência respondeu espontaneamente com Roma, Império Mongol e até dragão. Cada resposta pode virar pauta; checar fontes antes.
+- Short de pergunta com contraste sobre a ligação entre Chernobyl e Goiânia (dois acidentes radioativos, um pó azul), apontando para o longo e repetindo o novo título; os Shorts descritivos de Chernobyl fizeram 1 a 2 views. Checar fontes antes.
 
 ## Padrões (após 6 longos com dados, 23/11)
 
