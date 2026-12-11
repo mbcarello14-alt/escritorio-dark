@@ -129,6 +129,9 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 - Série "países que quase existiram" (separações e fusões que não aconteceram): o Short "A América espanhola virou 18 países. E o Brasil?" fez 816 views e "O Brasil pagou 2 milhões de libras pela independência" só 8, então pergunta com contraste vence afirmação seca; Short com contradição e longo repetindo a pergunta no título; checar fontes antes.
 - Shorts do longo de Pearl Harbor ("e o Brasil?") abrindo com pergunta de contraste ou número disputado em vez de fato descritivo, e fechando com o título exato do longo; os Shorts descritivos de Chernobyl ficaram em 1 a 2 views. Checar fontes antes.
 
+### 2026-12-11
+- Formato interativo "qual império ou civilização você escolheria?" (Short ou vídeo curto que pede a escolha nos comentários): a audiência respondeu espontaneamente com Roma, Império Mongol e até dragão. Cada resposta pode virar pauta; checar fontes antes.
+
 ## Padrões (após 6 longos com dados, 23/11)
 
 **Funcionando**
