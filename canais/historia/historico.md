@@ -133,6 +133,10 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 - Formato interativo "qual império ou civilização você escolheria?" (Short ou vídeo curto que pede a escolha nos comentários): a audiência respondeu espontaneamente com Roma, Império Mongol e até dragão. Cada resposta pode virar pauta; checar fontes antes.
 - Short de pergunta com contraste sobre a ligação entre Chernobyl e Goiânia (dois acidentes radioativos, um pó azul), apontando para o longo e repetindo o novo título; os Shorts descritivos de Chernobyl fizeram 1 a 2 views. Checar fontes antes.
 
+### 2026-12-12
+- Short de pergunta com contraste ou número disputado em cada tema (molde "A América espanhola virou 18 países. E o Brasil?", 820 views), com o título do longo repetindo a contradição; Shorts descritivos de 1 a 10 views mostram que o fato seco não puxa.
+- Série sobre episódios famosos em que a versão popular e os documentos divergem (como Napoleão e o inverno, 274 views), com contradição no título; checar fontes antes.
+
 ## Padrões (após 6 longos com dados, 23/11)
 
 **Funcionando**
