@@ -32,6 +32,9 @@ Para vídeos longos **públicos com 48 horas a 10 dias**, compare as views com a
 - Se o vídeo tem `tem_thumb_b: true`, mande também `"trocar_thumb": true`: título e thumbnail mudam juntos (a B foi feita com outro gatilho). Escreva o título novo combinando com a thumb B, que está em `<pasta>/thumbnail-b.jpg` e o conceito em `<pasta>/09-thumbnail.md`.
 - Não troque título de Shorts.
 
+## Inscritos (meta do Ouro até 31/01)
+Inscritos são o gargalo. Nas respostas a comentários de quem gostou do vídeo, termine com um convite leve e específico ("tem um documentário completo sobre isso no sábado, se inscreve que você recebe o aviso"). No máximo em 1 de cada 3 respostas, para não virar spam.
+
 ## 3. Leitura do jogo
 Em `resumo` (até 3 frases): o que está puxando views (qual vídeo/Short, qual tema, qual formato) e um conselho prático para as próximas pautas. Em `sugestoes`: temas pedidos nos comentários e ideias que os dados indicam.
 

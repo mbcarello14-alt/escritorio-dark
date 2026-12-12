@@ -26,6 +26,7 @@ Leia `canais/<canal>/briefing.md`, `roteiro.json` e o `producao.json` (ou a list
 - `gancho`: texto que fica fixo no topo da tela, **até 7 palavras**, em português, sem emoji. Não repete a primeira frase; provoca ("O Brasil queimou o próprio café?").
 - `titulo`: título do Short, até 70 caracteres, com curiosidade honesta. O motor acrescenta `#shorts`.
 - `descricao`: 1 ou 2 frases + convite para o vídeo completo no canal.
+- **Inscritos são o gargalo do Ouro:** a última frase de todo Short (escrita para fechar o corte) é uma chamada curta e concreta: "o resto dessa história está no vídeo completo, no canal: se inscreve para não perder".
 - `hashtags`: 3, minúsculas, do assunto.
 - `legenda_reels`: texto para postar no Instagram/TikTok (até 300 caracteres, com 3 a 5 hashtags e chamada para seguir o perfil).
 

@@ -90,9 +90,9 @@ Fique com a de maior nota que respeite as regras deste canal (sem data no começ
 
 ## Chamadas de engajamento (obrigatórias, regra do Miguel)
 Todo roteiro tem **três chamadas**, cada uma com 1 ou 2 frases, no tom do canal e amarradas ao assunto do vídeo:
-1. **Começo:** depois dos primeiros 20 segundos (no fim do bloco 1 ou no começo do bloco 2, até ~60 s de vídeo): peça para **se inscrever e deixar o like**, dizendo o que o canal entrega ("se você curte história contada desse jeito, se inscreve e deixa o like, que isso ajuda demais o canal").
+1. **Começo:** depois dos primeiros 20 segundos (no fim do bloco 1 ou no começo do bloco 2, até ~60 s de vídeo): peça para **se inscrever e deixar o like** com um MOTIVO concreto e honesto, ligado ao que o canal entrega (meta do canal: inscritos são o gargalo da monetização). Ex.: "Se você curte história contada desse jeito, se inscreve: toda semana tem documentário completo no sábado e história para dormir três noites por semana. E deixa o like, que isso ajuda demais um canal pequeno como o nosso."
 2. **Meio:** no bloco que fica perto da metade do vídeo, numa virada: faça uma **pergunta concreta para os comentários** sobre o tema e lembre do like ("me conta nos comentários: você teria seguido o imperador ou fugido na primeira noite?").
-3. **Final:** no último bloco, antes do gancho para o próximo vídeo: **inscrição, like e comentário** juntos, de preferência retomando a pergunta do meio.
+3. **Final:** no último bloco: **inscrição, like e comentário** juntos, retomando a pergunta do meio, e um convite para um vídeo ESPECÍFICO do canal que continua o assunto ("e se você quer saber o que aconteceu depois, o vídeo sobre X está aqui no canal"). Nada de chamada genérica.
 - Escreva de um jeito diferente em cada vídeo: nada de frase pronta repetida entre vídeos ou entre canais. Varie o humor.
 - As chamadas contam nas palavras do bloco e não podem cortar uma explicação no meio de uma frase.
 - No `03-roteiro.md`, marque onde está cada chamada (ex.: "Chamadas: bloco 1, bloco 4, bloco 8").
