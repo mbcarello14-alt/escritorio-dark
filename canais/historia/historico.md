@@ -137,6 +137,10 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 - Short de pergunta com contraste ou número disputado em cada tema (molde "A América espanhola virou 18 países. E o Brasil?", 820 views), com o título do longo repetindo a contradição; Shorts descritivos de 1 a 10 views mostram que o fato seco não puxa.
 - Série sobre episódios famosos em que a versão popular e os documentos divergem (como Napoleão e o inverno, 274 views), com contradição no título; checar fontes antes.
 
+### 2026-12-13
+- Natal na Segunda Guerra pelo lado do cotidiano: a cidade com soldados americanos e a história da Maria Boa e do seu cabaré. Pedido de @louroadiodato1265 no longo "Brasil na Segunda Guerra: dava para ficar neutro?"; checar fontes antes.
+- Minerais estratégicos que o Brasil vendeu aos Aliados na guerra (tungstênio do Rio Grande do Norte, quartzo, borracha) e o que as fontes dizem sobre urânio e a bomba de Hiroshima; ponto levantado em comentário, checar fontes antes de afirmar.
+
 ## Padrões (após 6 longos com dados, 23/11)
 
 **Funcionando**
