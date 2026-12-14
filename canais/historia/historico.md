@@ -141,6 +141,10 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 - Natal na Segunda Guerra pelo lado do cotidiano: a cidade com soldados americanos e a história da Maria Boa e do seu cabaré. Pedido de @louroadiodato1265 no longo "Brasil na Segunda Guerra: dava para ficar neutro?"; checar fontes antes.
 - Minerais estratégicos que o Brasil vendeu aos Aliados na guerra (tungstênio do Rio Grande do Norte, quartzo, borracha) e o que as fontes dizem sobre urânio e a bomba de Hiroshima; ponto levantado em comentário, checar fontes antes de afirmar.
 
+### 2026-12-14
+- Short de pergunta com contraste sobre outro objeto-símbolo de um episódio famoso (como a bola da trégua de 1914), no molde do Short da trincheira que cantou (602 views em 37 h), apontando para o longo; checar fontes antes.
+- Série "a lenda e os documentos" sobre episódios em que a versão popular diverge das fontes (o jogo de bola da trégua, o grito de Deodoro), com a dúvida no título do longo; checar fontes antes.
+
 ## Padrões (após 6 longos com dados, 23/11)
 
 **Funcionando**
