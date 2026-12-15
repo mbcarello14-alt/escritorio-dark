@@ -116,8 +116,9 @@ def problemas(palavras: list[dict], roteiro: str, cfg: dict) -> list[str]:
     do_roteiro = {_norm(p) for p in roteiro.split()}
     ouvidas = [_norm(w["palavra"]) for w in palavras]
     instr = _vocab_instrucao(cfg)
-    suspeitas = [o for o in ouvidas if o and o in instr and o not in do_roteiro]
-    if len(suspeitas) >= 2:
+    comuns = {"meio", "tom", "voz", "leve", "calmo", "calma", "como", "fala", "sem", "mais", "pouco", "brasil", "bem"}
+    suspeitas = sorted({o for o in ouvidas if o and len(o) > 3 and o in instr and o not in do_roteiro and o not in comuns})
+    if len(suspeitas) >= 3:   # palavras soltas comuns ("meio") não reprovam; instrução lida traz várias juntas
         erros.append("palavras da instrução: " + " ".join(suspeitas[:12]))
     fora = sum(1 for o in ouvidas if o and o not in do_roteiro)
     if fora > max(4, 0.08 * len(ouvidas)):

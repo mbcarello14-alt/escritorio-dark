@@ -453,10 +453,17 @@ def avancar(pasta: Path) -> str:
     if etapa == "imagens":
         # a cota grátis de imagens é dividida com os vídeos da rotina: eles têm prioridade
         from . import estado as E2
-        if any(ev.get("etapa") in ("producao_json", "renderizando", "aguardando_cota") for _, ev in E2.todos_videos()):
+        try:   # há quanto tempo o longo espera imagens (os longos são o que mais dá horas: não podem ficar parados)
+            espera_h = (datetime.now(timezone.utc) - datetime.fromisoformat(e["atualizado_em"].replace("Z", "+00:00"))).total_seconds() / 3600
+        except Exception:
+            espera_h = 0
+        if espera_h < 24 and any(ev.get("etapa") in ("producao_json", "renderizando", "aguardando_cota") for _, ev in E2.todos_videos()):
             log.info("um vídeo da rotina está usando a cota de imagens — o longo espera a próxima rodada")
             return etapa
         fracao = imagens(pasta, cfg)
+        if espera_h > 48 and fracao >= 0.35:
+            log.warning("longo esperando imagens há %.0fh — monta com %.0f%% das imagens (repete as que existem)", espera_h, fracao * 100)
+            os.environ["FORCAR_SEM_IMAGEM"] = "1"
         if fracao < 0.9 and not os.environ.get("FORCAR_SEM_IMAGEM"):
             log.info("imagens em %.0f%% — espera a cota voltar", fracao * 100)
             return etapa

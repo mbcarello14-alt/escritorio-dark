@@ -35,6 +35,12 @@ Até o Natal, pelo menos 1 pauta por rodada ligada à época, com impacto: "A tr
 ## Documentários de fim de semana
 Leia o `formato` no `estado.json` da pasta. Se for `documentario` (sábado, ~40 min), as 3 ideias são temas GRANDES que rendem 40 minutos sem enrolação: "Segunda Guerra Mundial: a história completa", "Império Romano: do início ao fim", "A Guerra Fria inteira", "Napoleão: a vida completa", "Os Vikings: tudo o que se sabe". Nos dias `normal`, temas de 10–15 min com impacto.
 
+## Variedade obrigatória (Miguel, 15/12/2026 — o canal repetiu Hitler/Segunda Guerra 5 vezes seguidas)
+- Antes de sugerir, leia os títulos dos **últimos 10 vídeos** (`canais/historia/videos/*/estado.json`, campo `titulo`) e o `historico.md`.
+- **No máximo 1 vídeo do mesmo tema grande por semana** (Segunda Guerra/Hitler, Roma, Napoleão…) e **no máximo 1 "E se…?" por semana**.
+- Alterne épocas e regiões: Antiguidade, Idade Média, Grandes Navegações, Américas, Ásia, África, Brasil Colônia/Império, século XX — e mistérios, desastres, personagens, impérios.
+- Ideia repetida de tema recente = descartada, por melhor que pareça.
+
 ## Série "E se…?" (referência: canal "tem caroço", vídeo viral "E se Hitler tivesse vencido, o que seria do Brasil?")
 - Fórmula que viraliza: **evento MUITO conhecido + ponto de virada + "o que seria do Brasil?"**. Junta a curiosidade do "e se" com a identificação do público brasileiro.
 - Em toda rodada de pautas, **pelo menos 1 das 3 ideias é um "E se…?"** com esse molde. Exemplos: "E se os holandeses tivessem ficado com o Nordeste?", "E se Dom Pedro não tivesse declarado a independência?", "E se a União Soviética tivesse vencido a Guerra Fria, como seria o Brasil?", "E se o Japão não tivesse atacado Pearl Harbor?", "E se o Brasil não tivesse entrado na Segunda Guerra?", "E se Napoleão tivesse vencido na Rússia?".
