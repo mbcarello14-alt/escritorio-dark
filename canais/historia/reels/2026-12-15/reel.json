@@ -1,0 +1,69 @@
+{
+  "canal": "historia",
+  "titulo": "O Brasil teve um imperador de 5 anos",
+  "descricao": "Dom Pedro II virou imperador em 1831, aos cinco anos, quando o pai abdicou. Regentes governaram até 1840, quando a maioridade foi antecipada para os 14 anos. Ele reinou até 1889. Algumas fontes divergem na idade exata da declaração.",
+  "hashtags": ["#historia", "#brasil", "#curiosidades"],
+  "legenda_reels": "O Brasil já foi governado no papel por um menino de 5 anos: Dom Pedro II. Aos 14, assumiu de verdade e reinou quase 58 anos. Comenta PEDRO. #historia #brasil #curiosidades",
+  "isca": "Comenta PEDRO",
+  "cenario": {"ceu": "#f2b46d", "chao": "#86c06c", "cidade": true, "arvores": 2, "nuvens": true, "sol": true},
+  "camera": {"pos": [0, 5, 15], "olha": [0, 3.2, 0]},
+  "objetos": [
+    {"id": "menino", "tipo": "boneco", "cor": "#2b4a8a", "pele": "#f1c27d", "cabelo": "#8a5a2a", "calca": "#222222", "escala": 0.55, "pos": [0, 0, 2], "oculto": true},
+    {"id": "coroa", "tipo": "cilindro", "tam": [0.6, 0.4], "cor": "#ffd23f", "pos": [0, 2.6, 2], "oculto": true},
+    {"id": "regente", "tipo": "boneco", "cor": "#3a2a5e", "pele": "#e0b48a", "cabelo": "#555555", "chapeu": "cartola", "pos": [-2.4, 0, 0.5], "oculto": true},
+    {"id": "idade", "tipo": "numero", "valor": 0, "sufixo": " ANOS", "casas": 0, "cor": "#ffffff", "fundo": "#7a1f2b", "tam": 1.4, "pos": [0, 0.72], "oculto": true},
+    {"id": "tx", "tipo": "texto", "texto": "IMPERADOR DO BRASIL", "cor": "#fff3c4", "fundo": "#7a1f2b", "tam": 0.8, "pos": [0, 0.84], "oculto": true}
+  ],
+  "falas": [
+    {
+      "texto": "O Brasil já teve um imperador de cinco anos de idade.",
+      "acoes": [
+        {"t": 0.1, "alvo": "tx", "acao": "aparecer", "som": "pop"},
+        {"t": 0.4, "alvo": "menino", "acao": "aparecer", "som": "pop"},
+        {"t": 1.2, "alvo": "coroa", "acao": "aparecer", "som": "ding"},
+        {"t": 2.0, "alvo": "idade", "acao": "aparecer", "som": "pop"},
+        {"t": 2.1, "alvo": "idade", "acao": "contar", "para": 5, "dur": 0.8}
+      ]
+    },
+    {
+      "texto": "Em mil oitocentos e trinta e um, o pai dele abdicou e foi embora, e o menino ficou com a coroa.",
+      "acoes": [
+        {"t": 0.3, "alvo": "tx", "acao": "texto", "texto": "1831: O PAI VAI EMBORA"},
+        {"t": 1.5, "alvo": "menino", "acao": "pular", "altura": 0.5},
+        {"t": 3.0, "alvo": "coroa", "acao": "escalar", "para": 1.4},
+        {"t": 4.2, "alvo": "menino", "acao": "acenar"}
+      ]
+    },
+    {
+      "texto": "Criança não governa, então regentes mandaram no país por nove anos, entre revoltas por todo canto.",
+      "acoes": [
+        {"t": 0.2, "alvo": "regente", "acao": "aparecer", "som": "pop"},
+        {"t": 0.6, "alvo": "tx", "acao": "texto", "texto": "REGENTES NO COMANDO"},
+        {"t": 1.0, "alvo": "regente", "acao": "mover", "para": [-1.2, 0, 0.5], "som": "whoosh"},
+        {"t": 2.6, "alvo": "idade", "acao": "contar", "para": 14, "dur": 3.0},
+        {"t": 3.5, "alvo": "regente", "acao": "girar", "voltas": 1}
+      ]
+    },
+    {
+      "texto": "Aos catorze, o Parlamento antecipou a maioridade dele, e o menino virou imperador de verdade.",
+      "acoes": [
+        {"t": 0.2, "alvo": "idade", "acao": "cor", "cor": "#ffd23f"},
+        {"t": 0.8, "alvo": "menino", "acao": "escalar", "para": 1.8, "som": "whoosh"},
+        {"t": 1.0, "alvo": "regente", "acao": "sumir"},
+        {"t": 2.8, "alvo": "tx", "acao": "texto", "texto": "MAIORIDADE ANTECIPADA!"},
+        {"t": 3.0, "acao": "tremer", "forca": 0.4, "som": "boom"},
+        {"t": 3.2, "alvo": "coroa", "acao": "pular", "altura": 0.8}
+      ]
+    },
+    {
+      "texto": "Ele reinou até mil oitocentos e oitenta e nove. Você confiaria o país a um garoto de catorze? Comenta PEDRO.",
+      "acoes": [
+        {"t": 0.3, "alvo": "idade", "acao": "sumir"},
+        {"t": 0.5, "alvo": "tx", "acao": "texto", "texto": "REINOU ATÉ 1889"},
+        {"t": 2.8, "alvo": "tx", "acao": "texto", "texto": "COMENTA: PEDRO"},
+        {"t": 3.0, "alvo": "menino", "acao": "pular", "altura": 0.8, "som": "ding"},
+        {"t": 4.0, "alvo": "menino", "acao": "girar", "voltas": 1}
+      ]
+    }
+  ]
+}
