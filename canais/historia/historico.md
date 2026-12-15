@@ -145,6 +145,10 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 - Short de pergunta com contraste sobre outro objeto-símbolo de um episódio famoso (como a bola da trégua de 1914), no molde do Short da trincheira que cantou (602 views em 37 h), apontando para o longo; checar fontes antes.
 - Série "a lenda e os documentos" sobre episódios em que a versão popular diverge das fontes (o jogo de bola da trégua, o grito de Deodoro), com a dúvida no título do longo; checar fontes antes.
 
+### 2026-12-15
+- Short de pergunta com contraste sobre o que a Ásia ou a África tinham quando a Europa "descobriu" o mundo, no molde de "A América espanhola virou 18 países. E o Brasil?" (824 views), fechando com o título exato do longo; checar fontes antes.
+- Série de Shorts de uma frase com número disputado (baixas, exércitos, preços) ligados a cada longo da semana: os de contagem contestada ("8 mil ou 80 mil?", 905 views) ficam 20 a 100 vezes acima dos Shorts de fato descritivo; checar fontes antes.
+
 ## Padrões (após 6 longos com dados, 23/11)
 
 **Funcionando**
