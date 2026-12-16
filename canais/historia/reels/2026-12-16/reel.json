@@ -1,0 +1,92 @@
+{
+  "canal": "historia",
+  "formato": "construcao",
+  "titulo": "Ninguém adivinha o que esse ferro todo vai virar",
+  "descricao": "Passo a passo de como Paris ergueu uma obra feita para durar só vinte anos: alicerces fundos, peças de ferro prontas, rebites quentes e trezentos operários. A obra: a Torre Eiffel.",
+  "hashtags": ["#historia", "#franca", "#torreeiffel"],
+  "legenda_reels": "Construção passo a passo com fatos reais: dois milhões e meio de rebites e uma obra feita para ser desmontada. Adivinhou? Comenta EIFFEL! #historia #paris #torreeiffel",
+  "isca": "Comenta EIFFEL",
+  "cenario": {"ceu": "#a9c8e8", "chao": "#8fb878", "cidade": false, "arvores": 3, "nuvens": true, "sol": true},
+  "camera": {"pos": [0, 5.5, 15], "olha": [0, 2.5, 0]},
+  "objetos": [
+    {"id": "chao", "tipo": "terreno", "pos": [0, 0, 0], "tam": [9, 9], "cor": "#b99a6a", "oculto": true},
+    {"id": "alicerce1", "tipo": "cubo", "pos": [-1.5, 0, -1.5], "tam": [1.1, 0.4, 1.1], "cor": "#9a9a9a", "oculto": true},
+    {"id": "alicerce2", "tipo": "cubo", "pos": [1.5, 0, -1.5], "tam": [1.1, 0.4, 1.1], "cor": "#9a9a9a", "oculto": true},
+    {"id": "alicerce3", "tipo": "cubo", "pos": [-1.5, 0, 1.5], "tam": [1.1, 0.4, 1.1], "cor": "#9a9a9a", "oculto": true},
+    {"id": "alicerce4", "tipo": "cubo", "pos": [1.5, 0, 1.5], "tam": [1.1, 0.4, 1.1], "cor": "#9a9a9a", "oculto": true},
+    {"id": "perna1", "tipo": "cone", "pos": [-1.5, 0.4, -1.5], "tam": [1.0, 3.2], "lados": 4, "cor": "#6b5a4a", "oculto": true},
+    {"id": "perna2", "tipo": "cone", "pos": [1.5, 0.4, -1.5], "tam": [1.0, 3.2], "lados": 4, "cor": "#6b5a4a", "oculto": true},
+    {"id": "perna3", "tipo": "cone", "pos": [-1.5, 0.4, 1.5], "tam": [1.0, 3.2], "lados": 4, "cor": "#6b5a4a", "oculto": true},
+    {"id": "perna4", "tipo": "cone", "pos": [1.5, 0.4, 1.5], "tam": [1.0, 3.2], "lados": 4, "cor": "#6b5a4a", "oculto": true},
+    {"id": "andar1", "tipo": "cubo", "pos": [0, 3.6, 0], "tam": [4.2, 0.3, 4.2], "cor": "#7a6652", "oculto": true},
+    {"id": "meio", "tipo": "cone", "pos": [0, 3.9, 0], "tam": [2.6, 4.6], "lados": 4, "cor": "#6b5a4a", "oculto": true},
+    {"id": "topo", "tipo": "cone", "pos": [0, 8.5, 0], "tam": [0.5, 3.4], "lados": 4, "cor": "#6b5a4a", "oculto": true},
+    {"id": "rebites", "tipo": "numero", "valor": 0, "sufixo": " mi de rebites", "casas": 1, "cor": "#ffffff", "tam": 0.9, "pos": [0, 0.7], "oculto": true},
+    {"id": "equipe", "tipo": "numero", "valor": 0, "sufixo": " operários", "casas": 0, "cor": "#ffffff", "tam": 0.9, "pos": [0, 0.7], "oculto": true}
+  ],
+  "falas": [
+    {
+      "texto": "Primeiro, cave quatro alicerces de concreto. Dois usaram caixões de ar comprimido até vinte e dois metros. Pronto, agora você tem quatro alicerces fundos.",
+      "pronto": "quatro alicerces fundos",
+      "acoes": [
+        {"t": 0.1, "alvo": "chao", "acao": "construir", "modo": "cresce", "som": "pop"},
+        {"t": 1.2, "alvo": "alicerce1", "acao": "construir", "modo": "sobe", "som": "pop"},
+        {"t": 1.8, "alvo": "alicerce2", "acao": "construir", "modo": "sobe", "som": "pop"},
+        {"t": 2.4, "alvo": "alicerce3", "acao": "construir", "modo": "sobe", "som": "pop"},
+        {"t": 3.0, "alvo": "alicerce4", "acao": "construir", "modo": "sobe", "som": "pop"},
+        {"t": 0.0, "acao": "orbitar", "centro": [0, 2, 0], "raio": 15, "altura": 5.5, "de": 0, "ate": 25, "dur": 8}
+      ]
+    },
+    {
+      "texto": "Agora levante quatro pernas de ferro, com peças já prontas da oficina. Pronto, agora você tem quatro pernas de ferro.",
+      "pronto": "quatro pernas de ferro",
+      "acoes": [
+        {"t": 0.4, "alvo": "perna1", "acao": "construir", "modo": "cresce", "som": "whoosh"},
+        {"t": 1.0, "alvo": "perna2", "acao": "construir", "modo": "cresce", "som": "whoosh"},
+        {"t": 1.6, "alvo": "perna3", "acao": "construir", "modo": "cresce", "som": "whoosh"},
+        {"t": 2.2, "alvo": "perna4", "acao": "construir", "modo": "cresce", "som": "whoosh"},
+        {"t": 0.0, "acao": "orbitar", "centro": [0, 2, 0], "raio": 15, "altura": 5.5, "de": 25, "ate": 55, "dur": 6}
+      ]
+    },
+    {
+      "texto": "Una tudo com rebites quentes: dois milhões e meio, só um terço no canteiro. Pronto, agora você tem um primeiro andar.",
+      "pronto": "um primeiro andar",
+      "acoes": [
+        {"t": 0.4, "alvo": "andar1", "acao": "construir", "modo": "cai", "som": "boom"},
+        {"t": 0.4, "acao": "tremer", "forca": 0.25},
+        {"t": 1.4, "alvo": "rebites", "acao": "aparecer", "som": "pop"},
+        {"t": 1.4, "alvo": "rebites", "acao": "contar", "para": 2.5, "dur": 2},
+        {"t": 0.0, "acao": "orbitar", "centro": [0, 2.5, 0], "raio": 15, "altura": 6, "de": 55, "ate": 85, "dur": 7}
+      ]
+    },
+    {
+      "texto": "Continue subindo, com só trezentos operários. Pronto, agora você tem um esqueleto de ferro.",
+      "pronto": "um esqueleto de ferro",
+      "acoes": [
+        {"t": 0.0, "alvo": "rebites", "acao": "sumir"},
+        {"t": 0.3, "alvo": "meio", "acao": "construir", "modo": "cresce", "som": "whoosh"},
+        {"t": 1.0, "alvo": "equipe", "acao": "aparecer", "som": "pop"},
+        {"t": 1.0, "alvo": "equipe", "acao": "contar", "para": 300, "dur": 1.5},
+        {"t": 0.0, "acao": "camera", "pos": [4, 6, 17], "olha": [0, 4.5, 0]},
+        {"t": 0.5, "acao": "orbitar", "centro": [0, 4.5, 0], "raio": 17, "altura": 6.5, "de": 85, "ate": 120, "dur": 6}
+      ]
+    },
+    {
+      "texto": "Por fim, encaixe a ponta. Era para durar só vinte anos e ser desmontada.",
+      "acoes": [
+        {"t": 0.0, "alvo": "equipe", "acao": "sumir"},
+        {"t": 0.4, "alvo": "topo", "acao": "construir", "modo": "cai", "som": "boom"},
+        {"t": 0.4, "acao": "tremer", "forca": 0.35},
+        {"t": 0.0, "acao": "orbitar", "centro": [0, 4.5, 0], "raio": 19, "altura": 7, "de": 120, "ate": 170, "dur": 5}
+      ]
+    },
+    {
+      "texto": "Pronto, e assim você tem a Torre Eiffel, de Paris. Qual obra vem agora? Comenta EIFFEL.",
+      "acoes": [
+        {"t": 0.0, "acao": "camera", "pos": [0, 7, 24], "olha": [0, 4.5, 0]},
+        {"t": 0.5, "alvo": "topo", "acao": "pular", "altura": 0.4, "som": "ding"},
+        {"t": 0.0, "acao": "orbitar", "centro": [0, 4.5, 0], "raio": 24, "altura": 7, "de": 170, "ate": 230, "dur": 6}
+      ]
+    }
+  ]
+}
