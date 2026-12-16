@@ -149,6 +149,10 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 - Short de pergunta com contraste sobre o que a Ásia ou a África tinham quando a Europa "descobriu" o mundo, no molde de "A América espanhola virou 18 países. E o Brasil?" (824 views), fechando com o título exato do longo; checar fontes antes.
 - Série de Shorts de uma frase com número disputado (baixas, exércitos, preços) ligados a cada longo da semana: os de contagem contestada ("8 mil ou 80 mil?", 905 views) ficam 20 a 100 vezes acima dos Shorts de fato descritivo; checar fontes antes.
 
+### 2026-12-16
+- Short de contradição numérica sobre quantos brasileiros foram à guerra e quantos voltaram (molde "8 mil ou 80 mil?", 905 views), fechando com o título exato do longo da Segunda Guerra; checar fontes antes.
+- Evitar dois longos com a mesma pergunta "E se Hitler vencesse...?" na mesma semana (os de 09/12 e 12/12 têm títulos quase idênticos): variar personagem ou objeto no título e usar o Short como ponte.
+
 ## Padrões (após 6 longos com dados, 23/11)
 
 **Funcionando**
