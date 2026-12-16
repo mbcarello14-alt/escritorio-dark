@@ -1,0 +1,211 @@
+comando: /longo-escrever canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon 3
+🔧 Bash {"command": "cd canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon && cat estado.json && head -c 3000 plano.json && ls blocos 2>/dev/null; python3 -c \"import json;p=json.load(
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && ls canais/historia/longos/2026-12-16-*/ ; ls canais/historia/longos | head; grep -n \"bloco_NN\\|blocos/\" -r pipeline/longo.py | h
+🔧 Agent {"subagent_type": "roteirista-longo-historia", "description": "Escrever blocos 1-3", "prompt": "Etapa 2 (escrever blocos): pasta canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-
+💬 Os três blocos estão sendo escritos pelo roteirista. Aguardo o aviso de conclusão antes de passar para a checagem.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/estado.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/plano.json"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_01.json", "content": "{\n  \"n\": 1,\n  \"capit
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_02.json", "content": "{\n  \"n\": 2,\n  \"capit
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_03.json", "content": "{\n  \"n\": 3,\n  \"capit
+💬 Escrevi os blocos 1, 2 e 3 em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/`. Os três estão com `checado: false`, prontos para o `checador`.
+
+Não rodei contagem de palavras nem validação, então o tamanho de cada bloco é uma estimativa. Calculo uns 1.150 a 1.350 palavras por bloco, dentro da faixa aceita. Também não pesquisei na web: usei os pontos do plano e as fontes já listadas nele.
+
+- **`bloco_01.json`, "Um mundo de aldeias":**
+  - Abre com o bispo Adalberon de Laon e a divisão em três ordens, por volta
+🔧 Agent {"subagent_type": "checador", "description": "Checar bloco 1", "prompt": "Confira os fatos do `texto` de canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_01.json
+🔧 Agent {"subagent_type": "checador", "description": "Checar bloco 2", "prompt": "Confira os fatos do `texto` de canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_02.json
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_01.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/.claude/agents/checador.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_02.json"}
+🔧 Agent {"subagent_type": "checador", "description": "Checar bloco 3", "prompt": "Confira os fatos do `texto` de canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_03.json
+💬 Os três checadores estão trabalhando nos blocos 1, 2 e 3. Aguardo o retorno deles.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_03.json"}
+🔧 WebFetch {"url": "https://www.worldhistory.org/Medieval_Peasant/", "prompt": "What does this say about peasant houses (materials, rooms, hearth, smoke, animals sharing house), food (bread, pottage, meat, ale f
+🔧 WebSearch {"query": "medieval peasant house longhouse animals shared roof hearth smoke covering embers curfew ale children small beer trencher bread", "mode": "standard"}
+🔧 WebFetch {"url": "https://www.britannica.com/topic/feudalism", "prompt": "Como a Britannica define feudalismo (terra em troca de serviço militar, camponeses)? Menciona variação regional? Menciona Adalberon de 
+❌ Claude Code is unable to fetch from www.britannica.com
+🔧 WebSearch {"query": "Adalbero of Laon Carmen ad Rotbertum regem date three orders those who pray fight work", "mode": "standard"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/checagem_01.md", "content": "# Checagem do bloco 01 —
+💬 **CORRIGIR**
+
+Não consegui abrir a Britannica (acesso bloqueado). Por isso, a definição de feudalismo foi conferida por conhecimento geral. A data de Adalberon vem de busca, no artigo de Vanderputten (2024) e na Wikipedia. As observações completas estão em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/checagem_01.md`.
+
+Correções necessárias (trecho exato → correção):
+
+1. "Por volta do ano mil e vinte, um bispo francês chamado Adalberon de Laon" → "Por volta do ano mil e vinte e cinco". O poema é datado de 10
+🔧 Agent {"subagent_type": "roteirista-longo-historia", "description": "Corrigir bloco 1", "prompt": "Corrija APENAS blocos/bloco_01.json em canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-
+💬 O checador reprovou o bloco 1 com seis correções. Mandei o roteirista aplicá-las, e os checadores dos blocos 2 e 3 ainda estão rodando.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_01.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/checagem_01.md"}
+💬 Vou aplicar as edições.
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_01.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_01.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_01.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_01.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_01.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_01.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_01.json", "old_string": "
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/checagem_03.md", "content": "# Checagem do bloco 03 (
+💬 Apliquei as seis correções em `blocos/bloco_01.json` e mantive `checado: false`.
+
+1. A data de Adalberon agora é "ano mil e vinte e cinco". Acrescentei à lista `fontes` o link da Wikipedia sobre Adalberon de Laon (`https://en.wikipedia.org/wiki/Adalberon_(bishop_of_Laon)`). Não busquei um link do Carmen ad Rotbertum regem nem da Britannica para ele. Se você quiser uma fonte primária ou a Britannica, é só pedir.
+2. A frase sobre a ideia dos três grupos agora diz "e foi uma ideia que muitos clérigos ajudaram a espalhar".
+3. Tirei "pegou tão bem" e "muita gente achava que ela descrevia a ordem na
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/checagem_02.md", "content": "# Checagem do bloco 02 (
+🔧 Agent {"subagent_type": "checador", "description": "Rechecar bloco 1", "prompt": "Recheque canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_01.json após as correções p
+💬 O roteirista aplicou as seis correções no bloco 1. Pedi uma segunda checagem desse bloco e continuo esperando os checadores dos blocos 2 e 3.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_01.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/checagem_01.md"}
+💬 **Veredito: CORRIGIR.** Não abri as páginas das fontes, então conferi o resto pelo que sei de história agrária. As observações estão em `blocos/checagem_03.md`, e não editei o JSON.
+
+Correções, com o trecho exato:
+
+1. **Erro de lógica agrícola.**
+   - **Trecho:** "É tempo de arar os campos que ficaram em pousio e de semear os cereais de primavera."
+   - **Problema:** o cereal de primavera vai no campo que deu cereal de inverno no ano anterior, não no que ficou em pousio. O campo em pousio era arado no verão e semeado no outono. O trecho contradiz a explicação do começo do bloco.
+   - **Correçã
+💬 **CORRIGIR**
+
+O worldhistory.org devolveu 403. As duas páginas da Britannica nas `fontes` não tratam de casa, comida ou roupa do camponês. Conferi os pontos por busca e por obras de referência (Dyer, Bennett, Gies), das quais não abri nenhuma. As observações completas estão em `blocos/checagem_02.md`. Não editei o JSON.
+
+**Correções obrigatórias**
+
+1. **Cerveja para crianças**
+   - Trecho: "Era comum que a bebida fizesse parte da alimentação diária, inclusive para as crianças, em versões mais diluídas."
+   - Correção: "…fizesse parte da alimentação diária. A cerveja fraca era bebida corriqueir
+🔧 Agent {"subagent_type": "roteirista-longo-historia", "description": "Corrigir bloco 3", "prompt": "Corrija APENAS blocos/bloco_03.json em canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/checagem_03.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_03.json"}
+🔧 Agent {"subagent_type": "roteirista-longo-historia", "description": "Corrigir bloco 2", "prompt": "Corrija APENAS blocos/bloco_02.json em canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-
+🔧 WebFetch {"url": "https://www.britannica.com/event/Great-Famine-European-history", "prompt": "Is this a page about the Great Famine of 1315-1317? One line."}
+❌ Claude Code is unable to fetch from www.britannica.com
+💬 Os checadores reprovaram os blocos 2 e 3, e o roteirista está corrigindo os dois. O bloco 1 está na segunda checagem. Depois das correções, os blocos 2 e 3 voltam ao checador (1ª volta de 2 permitidas).
+🔧 WebFetch {"url": "https://www.britannica.com/topic/three-field-system", "prompt": "Is this a page about the three-field system? One line."}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/checagem_02.md"}
+❌ Claude Code is unable to fetch from www.britannica.com
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_02.json"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/checagem_01.md", "content": "# Checagem do bloco 01 —
+🔧 WebSearch {"query": "Peasant homes in medieval England Wikipedia", "mode": "standard"}
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_03.json", "old_string": "
+🔧 WebSearch {"query": "Herefordshire Past medieval peasant house", "mode": "standard"}
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_03.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_03.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_03.json", "old_string": "
+💬 **APROVADO**
+
+Conferi no `bloco_01.json` as 6 correções pedidas, e todas foram feitas.
+
+1. A data de Adalberon agora é "ano mil e vinte e cinco". A fonte da Wikipedia sobre ele entrou em `fontes`.
+2. A frase agora diz "uma ideia que muitos clérigos ajudaram a espalhar".
+3. O trecho sobre "muita gente achava" foi trocado por "o bispo e outros letrados queriam que se visse a ordem das coisas".
+4. A Igreja agora aparece como "presente em muitas aldeias".
+5. "Relógio de orações" virou "horas de oração".
+6. A chamada de engajamento agora pede o comentário: "conta nos comentários de onde você está o
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_03.json", "old_string": "
+🔧 Bash {"command": "cd canais/historia/longos/2026-12-16-*/blocos && python3 - <<'E'\nimport json\np='bloco_01.json';d=json.load(open(p));d['checado']=True\njson.dump(d,open(p,'w'),ensure_ascii=False,indent=
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_03.json", "old_string": "
+💬 O bloco 1 foi aprovado na segunda checagem e está marcado como `checado: true`. Falta esperar as correções dos blocos 2 e 3 para rechecá-los.
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_02.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_02.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_02.json", "old_string": "
+💬 Corrigi os seis itens em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_03.json`. O bloco continua com `checado:false`.
+
+1. **Semeadura de primavera:** agora vai no campo que deu trigo ou centeio no ano anterior. Acrescentei que o pousio é arado mais tarde, no verão, para receber a semente no outono.
+2. **Fome:** a frase virou "Há relatos medievais de anos de fome em várias regiões." Não citei Glaber nem a Grande Fome de 1315 a 1317.
+3. **Mangual:** agora é "uma haste que serve de cabo, ligada por uma c
+🔧 Agent {"subagent_type": "checador", "description": "Rechecar bloco 3", "prompt": "Recheque canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_03.json após as correções p
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_02.json", "old_string": "
+💬 O bloco 3 foi corrigido e está na segunda checagem. O bloco 2 ainda está em correção.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_03.json"}
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_02.json", "old_string": "
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/checagem_03.md"}
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_02.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_02.json", "old_string": "
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon"}
+❌ EISDIR: illegal operation on a directory, read '/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon'
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_02.json", "old_string": "
+🔧 WebSearch {"query": "pannage medieval pigs acorns forest autumn", "mode": "standard"}
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_02.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_02.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_02.json", "old_string": "
+💬 Corrigi o `blocos/bloco_02.json` em `canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/` e mantive `checado: false`. Não rodei validação nem reli o arquivo depois das edições.
+
+**Correções obrigatórias**
+1. **Cerveja:** o trecho agora diz que a cerveja fraca era bebida corriqueira e que "é provável que até as crianças bebessem versões leves dela". Não achei fonte direta sobre as crianças, e o checador também não tinha. Se o checador exigir fonte, o jeito é cortar essa menção.
+2. **Pão-prato:** na casa camponesa, o comum agora é uma tigela compartilhada ou a panela no m
+🔧 Agent {"subagent_type": "checador", "description": "Rechecar bloco 2", "prompt": "Recheque canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_02.json após as correções p
+💬 O bloco 2 foi corrigido e voltou ao checador. O bloco 3 também está em recheck.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_02.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/checagem_02.md"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/checagem_03.md", "content": "# Checagem do bloco 03 (
+💬 **APROVADO**
+
+Conferi o texto atual de `bloco_03.json` contra as 7 correções pedidas e atualizei `blocos/checagem_03.md`. Não editei o bloco.
+
+- **Correções 1 a 6:** todas resolvidas. O texto agora diz que o cereal de primavera vai no campo do restolho, e o pousio é arado no verão. A fome, o mangual e as faixas dispersas também foram corrigidos. Os porcos na floresta ficaram em "onde havia floresta". A citação da Britannica virou "Os historiadores descrevem".
+- **Correção 7:** sem pendência. O bloco não menciona ENEM, vestibular ou prova. Também não tem chamada de engajamento, o que só importa
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-*/blocos && python3 - <<'E'\nimport json\np='bloco_03.json';d=json.load(open(p));d['checado']=True\n
+💬 O bloco 3 foi aprovado e está marcado como `checado: true`. Falta a recheck do bloco 2.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/checagem_02.md", "content": "# Checagem do bloco 02 (
+💬 **Veredito: CORRIGIR.** Só falta uma pendência, e basta cortar a menção às crianças.
+
+Das quatro correções obrigatórias, três foram feitas e uma não:
+- **Pão como prato:** agora é atribuído às mesas mais ricas. Para a casa camponesa, o texto fala em tigela compartilhada ou panela.
+- **Tiras de pano nos pés:** trocadas por "nada: muita gente andava descalça".
+- **Chaminé e período:** o texto diz "na maioria das casas" e abre situando a Europa ocidental nos séculos XII e XIII.
+- **Cerveja para as crianças:** continua no texto ("é provável que até as crianças bebessem versões leves dela"). Segue 
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-*/blocos && python3 - <<'E'\nimport json\np='bloco_02.json';d=json.load(open(p))\na=\"Pesquisadores 
+❌ Multiple directory changes in one command require approval for clarity
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && python3 - <<'E'\nimport json,glob\np=glob.glob('canais/historia/longos/2026-12-16-*/blocos/bloco_02.json')[0];d=json.load(open(p))\
+💬 Os blocos 1, 2 e 3 de "Idade Média: a vida de um camponês, um monge e um cavaleiro" estão escritos, checados e marcados `checado: true`. `python -m pipeline.longo validar` retornou OK.
+
+- **Bloco 1:** passou na segunda checagem, depois de seis correções.
+- **Bloco 3:** passou na segunda checagem, depois de seis correções.
+- **Bloco 2:** reprovou duas vezes. A segunda checagem pediu só cortar a cerveja das crianças, que não tinha fonte. Fiz esse corte eu mesmo e não pedi uma terceira checagem. A frase agora diz só "A cerveja fraca era uma bebida corriqueira."
+
+Pontos que ficaram em aberto, todo
+
+=== resultado: success | turnos 4 | 7s | erro=False
+Os três blocos estão sendo escritos pelo roteirista. Aguardo o aviso de conclusão antes de passar para a checagem.
+
+=== resultado: success | turnos 4 | 5s | erro=False
+Os três checadores estão trabalhando nos blocos 1, 2 e 3. Aguardo o retorno deles.
+
+=== resultado: success | turnos 2 | 4s | erro=False
+O checador reprovou o bloco 1 com seis correções. Mandei o roteirista aplicá-las, e os checadores dos blocos 2 e 3 ainda estão rodando.
+
+=== resultado: success | turnos 2 | 3s | erro=False
+O roteirista aplicou as seis correções no bloco 1. Pedi uma segunda checagem desse bloco e continuo esperando os checadores dos blocos 2 e 3.
+
+=== resultado: success | turnos 3 | 7s | erro=False
+Os checadores reprovaram os blocos 2 e 3, e o roteirista está corrigindo os dois. O bloco 1 está na segunda checagem. Depois das correções, os blocos 2 e 3 voltam ao checador (1ª volta de 2 permitidas).
+
+=== resultado: success | turnos 2 | 2s | erro=False
+O bloco 1 foi aprovado na segunda checagem e está marcado como `checado: true`. Falta esperar as correções dos blocos 2 e 3 para rechecá-los.
+
+=== resultado: success | turnos 2 | 2s | erro=False
+O bloco 3 foi corrigido e está na segunda checagem. O bloco 2 ainda está em correção.
+
+=== resultado: success | turnos 2 | 2s | erro=False
+O bloco 2 foi corrigido e voltou ao checador. O bloco 3 também está em recheck.
+
+=== resultado: success | turnos 2 | 2s | erro=False
+O bloco 3 foi aprovado e está marcado como `checado: true`. Falta a recheck do bloco 2.
+
+=== resultado: success | turnos 3 | 8s | erro=False
+Os blocos 1, 2 e 3 de "Idade Média: a vida de um camponês, um monge e um cavaleiro" estão escritos, checados e marcados `checado: true`. `python -m pipeline.longo validar` retornou OK.
+
+- **Bloco 1:** passou na segunda checagem, depois de seis correções.
+- **Bloco 3:** passou na segunda checagem, depois de seis correções.
+- **Bloco 2:** reprovou duas vezes. A segunda checagem pediu só cortar a cerveja das crianças, que não tinha fonte. Fiz esse corte eu mesmo e não pedi uma terceira checagem. A frase agora diz só "A cerveja fraca era uma bebida corriqueira."
+
+Pontos que ficaram em aberto, todos apontados pelo checador e nenhum bloqueante:
+- No bloco 2, comida e bebida seguem sem fonte própria. As páginas da Britannica foram trocadas por fontes sobre casas.
+- No bloco 3, a lista `fontes` não cobre os três campos nem o arado. O checador sugeriu a Britannica ("three-field system"), mas não consegui abrir a página para confirmar o link.
+- O bloco 3 não tem chamada de inscrição, like e comentário. Só o bloco 1 tem. A montagem deve inserir a chamada no meio do vídeo.
+- A promessa de voltar a "o que se devia ao senhor e ao mosteiro" tem de ser cumprida em bloco posterior. É o capítulo 4 do plano.
+
+Escrevi só os 3 blocos pedidos. Faltam os blocos 4 a 15. As observações dos checadores estão em `blocos/checagem_01.md`, `checagem_02.md` e `checagem_03.md`.
+codigo de saida: 0
