@@ -1,0 +1,45 @@
+comando: /longo-plano canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon
+🔧 Bash {"command": "cd canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon && ls && cat estado.json && grep -n -A8 \"longos\" /home/runner/work/escritorio-dark/escritorio-dark/pipeline
+🔧 Agent {"subagent_type": "roteirista-longo-historia", "description": "Planejar vídeo longo", "prompt": "Etapa 1 (/longo-plano) do vídeo longo na pasta /home/runner/work/escritorio-dark/escritorio-dark/canais
+💬 O roteirista de longos do Ouro & Império está montando o `plano.json`. Aguardo o resultado antes de validar.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/estado.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/briefing.md"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/plano.json", "content": "{\n  \"titulo\": \"Idade Média: a v
+💬 Escrevi o `plano.json` com 15 capítulos. Não escrevi os blocos.
+
+Não pesquisei na web nem abri nenhum dos links de `fontes`. Montei os fatos de cada capítulo de memória e escolhi links de enciclopédias e museus que cobrem o assunto. O `checador` precisa conferir cada ponto contra as fontes quando os blocos forem escritos. Os fatos que mais merecem conferência são estes:
+- a data de Adalberon de Laon (cerca de mil e vinte);
+- o plano de São Galo (século nove);
+- a Regra de São Bento (século seis);
+- a chegada da Peste Negra à Europa em mil trezentos e quarenta e sete.
+
+O título para o YouTube é
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && python -m pipeline.longo validar canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon; python -c \"\nimport j
+💬 O plano do vídeo longo está pronto em `plano.json`, e `python -m pipeline.longo validar` retornou OK. Os blocos ainda não foram escritos.
+
+- **Capítulos:** são 15, o mesmo número de `longos.blocos` no config do Ouro & Império.
+- **Título:** "2h30 de Idade Média para dormir: a vida de um camponês, um monge e um cavaleiro", com 79 caracteres, abaixo do limite de 100.
+- **Nicho:** é narrativa e curiosidade, sem enfoque de ENEM.
+- **Estrutura:** o capítulo 1 apresenta a ideia das três ordens. Os capítulos 2 a 5 seguem o camponês, o 6 a 8 o monge e o 9 a 12 o cavaleiro. Os capítulos 13 a 15 cobrem 
+
+=== resultado: success | turnos 3 | 5s | erro=False
+O roteirista de longos do Ouro & Império está montando o `plano.json`. Aguardo o resultado antes de validar.
+
+=== resultado: success | turnos 2 | 5s | erro=False
+O plano do vídeo longo está pronto em `plano.json`, e `python -m pipeline.longo validar` retornou OK. Os blocos ainda não foram escritos.
+
+- **Capítulos:** são 15, o mesmo número de `longos.blocos` no config do Ouro & Império.
+- **Título:** "2h30 de Idade Média para dormir: a vida de um camponês, um monge e um cavaleiro", com 79 caracteres, abaixo do limite de 100.
+- **Nicho:** é narrativa e curiosidade, sem enfoque de ENEM.
+- **Estrutura:** o capítulo 1 apresenta a ideia das três ordens. Os capítulos 2 a 5 seguem o camponês, o 6 a 8 o monge e o 9 a 12 o cavaleiro. Os capítulos 13 a 15 cobrem peregrinos e catedrais, cidades e Peste Negra, e a noite sobre os três.
+- **Peste Negra:** fica no capítulo 14, sem imagens fortes.
+- **Personagens:** os três são fictícios, apresentados como exemplos típicos. O roteiro não deve inventar diálogos nem números.
+
+**Fontes não conferidas:** o roteirista não pesquisou na web nem abriu os links de `fontes`. Ele montou os fatos de memória e escolheu links de enciclopédias e museus que cobrem o assunto. O `checador` precisa conferir tudo quando os blocos forem escritos. Os pontos mais arriscados são:
+- a data de Adalberon de Laon (cerca de 1020);
+- o plano de São Galo (século 9);
+- a Regra de São Bento (século 6);
+- a chegada da Peste Negra à Europa em 1347.
+
+Com `autopiloto: true`, o plano segue para `/longo-escrever` sem esperar aprovação. O Miguel pode pedir ajuste ou cancelar.
+codigo de saida: 0
