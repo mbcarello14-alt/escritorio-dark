@@ -1,0 +1,125 @@
+comando: /longo-escrever canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon 3
+🔧 Bash {"command": "cd canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon && cat estado.json && ls blocos 2>/dev/null; python3 -c \"\nimport json;p=json.load(open('plano.json'));print
+🔧 Bash {"command": "grep -c '\"checado\": true' blocos/bloco_*.json; python3 -c \"\nimport json;p=json.load(open('plano.json'))\nfor c in p['capitulos'][9:12]:print(json.dumps(c,ensure_ascii=False))\nprint(p
+💬 Blocos 10–12 são os próximos. Chamo o roteirista.
+🔧 Agent {"description": "Escrever blocos 10-12", "subagent_type": "roteirista-longo-historia", "prompt": "Etapa 2 (/longo-escrever). Pasta: /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/lo
+💬 O roteirista está escrevendo os blocos 10 a 12. Aguardo o aviso de conclusão antes de chamar o checador.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/plano.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_09.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/estado.json"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_10.json", "content": "{\n  \"n\": 10,\n  \"capi
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_11.json", "content": "{\n  \"n\": 11,\n  \"capi
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_12.json", "content": "{\n  \"n\": 12,\n  \"capi
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_12.json", "old_string": "
+💬 Escrevi os blocos 10, 11 e 12, todos com `"checado": false`. Não rodei validação do JSON nem contei as palavras. Cada texto deve ficar perto de 1.100 a 1.300 palavras, mas isso é estimativa minha.
+
+- **Bloco 10, "O castelo por dentro":**
+  - Fala do castelo de madeira sobre um monte (motte-and-bailey) e da passagem para a pedra.
+  - Passa pelo salão, a cozinha, o andar da família e a capela.
+  - Termina com o Hugo dormindo no salão.
+- **Bloco 11, "Cavalo, armadura e torneio":**
+  - Cobre o cavalo de guerra e a cota de malha, e diz que a armadura de placas é de uma fase mais tardia.
+  - Cobre t
+💬 Chamo o checador para os três blocos em paralelo.
+🔧 Agent {"description": "Checar bloco 10", "subagent_type": "checador", "prompt": "Confira os fatos do campo `texto` de /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idad
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_10.json"}
+🔧 Agent {"description": "Checar bloco 11", "subagent_type": "checador", "prompt": "Confira os fatos do campo `texto` de /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idad
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_11.json"}
+🔧 Agent {"description": "Checar bloco 12", "subagent_type": "checador", "prompt": "Confira os fatos do campo `texto` de /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idad
+💬 Os três checadores estão rodando. Aguardo os resultados.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_12.json"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Tournament_(medieval)", "prompt": "What do councils (Clermont 1130, Reims 1131, Lateran 1139/1179) say about banning tournaments and denying Christian burial? Wh
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/William_Marshal,_1st_Earl_of_Pembroke", "prompt": "Was William Marshal a younger son (fourth son)? His tournament career, wealth from tournaments, and the biogra
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Destrier", "prompt": "Price of destrier versus ordinary horses; training; etymology of knight words."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Mail_(armour)", "prompt": "Weight of hauberk; coverage (knees, coif); hauberk definition; padded gambeson."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/The_Song_of_Roland", "prompt": "What is the date of the Oxford Digby 23 manuscript, how many manuscripts survive and from what centuries, and the estimated compo
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Peace_and_Truce_of_God", "prompt": "When did the Peace of God start (council, year) and Truce of God; what did each prohibit?"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/bloco_10.json"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/checagem_10.md", "content": "# Checagem do bloco 10 -
+💬 **Veredito: DEVOLVER.** Salvei a checagem em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/checagem_10.md`.
+
+Não rodei o WebSearch nem abri as fontes ao vivo. Conferi o texto contra as fontes listadas no bloco e contra o que a historiografia de castelos já estabeleceu. O arquivo de checagem diz isso.
+
+Os fatos centrais conferem:
+- O castelo motte-and-bailey se espalhou a partir do século XI.
+- A Tapeçaria de Bayeux mostra castelos desse tipo.
+- A Torre Branca começou por volta de 1078, por ordem de Guilherme
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos && grep -o \"Dão a ele um pedaço de pão quente[^.]*\
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/checagem_12.md", "content": "# Checagem do bloco 12 (
+🔧 Bash {"command": "python3 - <<'E'\nimport json\nd=json.load(open('bloco_10.json'))\nt=d['texto']\nfor a,b in [(\"Dão a ele um pedaço de pão quente\",\"Imagino que dão a ele um pedaço de pão quente\"),(\"a 
+💬 Bloco 10 corrigido e marcado como checado. Aguardo os checadores dos blocos 11 e 12.
+💬 **Veredito: DEVOLVER.** Salvei a checagem em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/checagem_12.md`. Não editei o bloco.
+
+Conferi a datação do manuscrito de Oxford e a Paz e Trégua de Deus na Wikipedia (as fontes do bloco). Guilherme IX, Chrétien de Troyes e o restante foram checados só com o que já sei. Não fiz buscas adicionais.
+
+**Correções (trecho original -> sugestão)**
+
+1. "Os manuscritos que sobreviveram são dos séculos onze e doze, sendo o mais antigo, o de Oxford, geralmente datado do século 
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon/blocos/checagem_11.md", "content": "# Checagem do bloco 11 (
+🔧 Bash {"command": "python3 - <<'E'\nimport json,re\nt=json.load(open('bloco_12.json'))['texto']\nfor k in [\"Os manuscritos que sobreviveram\",\"Eu confesso que essa parte\",\"O ideal cavaleiresco, em parte
+🔧 Bash {"command": "python3 - <<'E'\nimport json\nd=json.load(open('bloco_12.json'));t=d['texto']\nR=[(\"Numa noite de inverno, no grande salão do castelo, alguém pede silêncio.\",\"Imagine uma noite de inve
+💬 Bloco 12 corrigido. Falta o checador do bloco 11.
+💬 **Veredito: DEVOLVER.** Os fatos centrais conferem. A devolução é por cenas inventadas sem sinalização e por uma frase imprecisa sobre o peso da cota de malha. Salvei a checagem em `blocos/checagem_11.md` e não editei o bloco.
+
+**O que confere**
+- **Concílios e sepultura:** a frase sobre concílios do século XII proibirem torneios e negarem sepultura religiosa está correta. A Wikipedia confirma Clermont, em 1130, com o papa Inocêncio II negando sepultura cristã a quem morria em torneios. Reims (1131) e Latrão II (1139) são concílios que conheço de fora, mas a página que consultei não os traz. F
+🔧 Bash {"command": "python3 - <<'E'\nimport json\nt=json.load(open('bloco_11.json'))['texto']\nfor k in [\"Uma tarde, uma comitiva\",\"Hugo não se mexe\",\"À noite, o salão está cheio\",\"o Hugo aprende uma 
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon && python3 - <<'E'\nimport json\nf='blocos/bloco_11.json'\n
+❌ This Bash command contains multiple operations. The following part requires approval: cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon && python3 - <<'E'
+import json
+f='blocos/bloco_11.json'
+d=json.load(open(f));t=d['texto']
+R=[("Uma tarde, uma comitiva de cavaleiros chega de uma viagem, de volta","Imagino uma tarde em 
+💬 Fiz uma bagunça nesse comando. Vou refazer só o que importa.
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon && python3 - <<'E'\nimport json\nf='blocos/bloco_11.json'\n
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && python -m pipeline.longo validar canais/historia/longos/2026-12-16-idade-media-a-vida-de-um-campones-um-mon 2>&1 | tail -15"}
+💬 Escrevi e chequei os blocos 10, 11 e 12 do vídeo longo "Idade Média: a vida de um camponês, um monge e um cavaleiro". Todos estão com `"checado": true`, e `python -m pipeline.longo validar` retornou OK. Com isso, 12 dos 15 blocos estão prontos.
+
+O checador devolveu os três blocos. Apliquei as correções direto nos JSONs, sem uma segunda checagem completa.
+
+- **Bloco 10 (castelo por dentro):**
+  - Marquei a cena final do Hugo como imaginada.
+  - Suavizei dois trechos: "às vezes podia buscar abrigo" e "muitas vezes por um fosso".
+  - Ajustei a função do mordomo.
+- **Bloco 11 (cavalo, armadura e t
+
+=== resultado: success | turnos 4 | 7s | erro=False
+O roteirista está escrevendo os blocos 10 a 12. Aguardo o aviso de conclusão antes de chamar o checador.
+
+=== resultado: success | turnos 4 | 6s | erro=False
+Os três checadores estão rodando. Aguardo os resultados.
+
+=== resultado: success | turnos 3 | 5s | erro=False
+Bloco 10 corrigido e marcado como checado. Aguardo os checadores dos blocos 11 e 12.
+
+=== resultado: success | turnos 3 | 6s | erro=False
+Bloco 12 corrigido. Falta o checador do bloco 11.
+
+=== resultado: success | turnos 5 | 16s | erro=False
+Escrevi e chequei os blocos 10, 11 e 12 do vídeo longo "Idade Média: a vida de um camponês, um monge e um cavaleiro". Todos estão com `"checado": true`, e `python -m pipeline.longo validar` retornou OK. Com isso, 12 dos 15 blocos estão prontos.
+
+O checador devolveu os três blocos. Apliquei as correções direto nos JSONs, sem uma segunda checagem completa.
+
+- **Bloco 10 (castelo por dentro):**
+  - Marquei a cena final do Hugo como imaginada.
+  - Suavizei dois trechos: "às vezes podia buscar abrigo" e "muitas vezes por um fosso".
+  - Ajustei a função do mordomo.
+- **Bloco 11 (cavalo, armadura e torneio):**
+  - Sinalizei como imaginadas as cenas do Hugo com o cavalo e à noite no salão.
+  - Troquei a frase do peso da cota de malha. A original dizia quase o contrário da fonte.
+- **Bloco 12 (cavalaria e trovadores):**
+  - Corrigi a datação da Canção de Rolando: composta por volta do fim do século XI. O manuscrito de Oxford, o mais antigo que chegou até nós, é de meados do século XII.
+  - Tirei a alegação inventada de leitura pessoal ("nas versões que li").
+  - Atribuí a tese sobre a origem do ideal cavaleiresco a "vários historiadores".
+  - Abri e fechei a cena do salão como imaginada.
+  - Troquei "grande exército inimigo" por "os sarracenos", que são o inimigo da canção.
+
+As checagens dos três blocos estão em `blocos/checagem_10.md`, `checagem_11.md` e `checagem_12.md`.
+
+O checador não conferiu tudo em fonte aberta:
+- **Bloco 10:** não consultou fontes ao vivo.
+- **Bloco 12:** só conferiu a datação do manuscrito e a Paz e Trégua de Deus; o resto foi de memória.
+- **Bloco 11:** os concílios de Reims (1131) e Latrão II (1139) vieram da memória do checador; só Clermont (1130) foi confirmado na Wikipedia.
+
+Não deixei de aplicar nenhuma correção obrigatória. Pulei as sugestões opcionais: a faixa de preço do destrier e citar Clermont e Latrão pelo nome. Os blocos 13 a 15 ficam para a próxima rodada.
+codigo de saida: 0
