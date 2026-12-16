@@ -152,6 +152,8 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 ### 2026-12-16
 - Short de contradição numérica sobre quantos brasileiros foram à guerra e quantos voltaram (molde "8 mil ou 80 mil?", 905 views), fechando com o título exato do longo da Segunda Guerra; checar fontes antes.
 - Evitar dois longos com a mesma pergunta "E se Hitler vencesse...?" na mesma semana (os de 09/12 e 12/12 têm títulos quase idênticos): variar personagem ou objeto no título e usar o Short como ponte.
+- Short de pergunta com contraste sobre o Brasil Holandês, no molde de "A América espanhola virou 18 países. E o Brasil?" (824 views): por que os holandeses saíram e o Brasil não virou outro país, fechando com o título exato do longo de 02/12 (126 views, o melhor longo recente depois de Napoleão); checar fontes antes.
+- Série "o objeto que mudou a versão da história" com Shorts de um objeto-símbolo (a bola da trégua, a frase de Deodoro, a carta de Vargas), no molde dos Shorts de 600+ views; nos longos, variar o gancho para não repetir a mesma pergunta no título; checar fontes antes.
 
 ## Padrões (após 6 longos com dados, 23/11)
 
