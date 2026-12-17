@@ -157,6 +157,10 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 - Short de pergunta com contraste sobre o Natal em outras guerras (houve pausas parecidas fora de 1914?), no molde do Short da trincheira que cantou (603 views), fechando com o título exato do longo da trégua de 16/12; checar fontes antes.
 - Série de Shorts "o número que ninguém fecha" ligada a cada longo da semana (baixas, soldados, navios), no molde de "8 mil ou 80 mil?" (905 views), que rende de 20 a 100 vezes mais que Short descritivo; checar fontes antes.
 
+### 2026-12-17
+- Short de pergunta com contraste sobre o fim da trégua de Natal de 1914 (quem mandou parar e como terminou), no molde do Short da trincheira que cantou (603 views), fechando com o título exato do longo de 16/12; checar fontes antes.
+- Longos de Natal (25/12 e vizinhos): manter a contradição no título e o Short irmão no mesmo dia, já que o longo com título de contradição (Napoleão, 274 views) segue o melhor do canal.
+
 ## Padrões (após 6 longos com dados, 23/11)
 
 **Funcionando**
