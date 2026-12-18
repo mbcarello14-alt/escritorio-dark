@@ -1,0 +1,40 @@
+comando: /longo-plano canais/historia/longos/2026-12-18-china-imperial-das-dinastias-a-cidade-pr
+🔧 Bash {"command": "cd canais/historia/longos/2026-12-18-china-imperial-das-dinastias-a-cidade-pr && cat estado.json && ls && grep -n -A8 \"longos\" /home/runner/work/escritorio-dark/escritorio-dark/pipeline
+🔧 Agent {"subagent_type": "roteirista-longo-historia", "description": "Planejar longo China Imperial", "prompt": "Etapa 1 (/longo-plano). Pasta: /home/runner/work/escritorio-dark/escritorio-dark/canais/histor
+💬 O roteirista do longo está escrevendo o plano. Aguardo a conclusão para conferir os capítulos, o título e rodar a validação.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-18-china-imperial-das-dinastias-a-cidade-pr/estado.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/briefing.md"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-18-china-imperial-das-dinastias-a-cidade-pr/plano.json", "content": "{\n  \"titulo\": \"China Imperial: 
+💬 Escrevi o `plano.json` com 15 capítulos, mas não pesquisei na web nem li `longo-plano.md`, `CONTRATO.md` ou o config `historia.yaml`. Segui o formato descrito na minha tarefa e o briefing do canal. Os fatos e as datas vêm do meu conhecimento, e eu não abri os links da lista de fontes. O checador de cada bloco tem que conferir tudo antes de a narração usar.
+
+- **Título:** `titulo_youtube` é "2h30 de China Imperial para dormir: das dinastias à Cidade Proibida", no padrão do formato e abaixo de 100 caracteres.
+- **Capítulos:** vão do vale do Rio Amarelo, passando por Qin, Han, Tang, Song, Yuan e 
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && python -m pipeline.longo validar canais/historia/longos/2026-12-18-china-imperial-das-dinastias-a-cidade-pr; python -c \"\nimport j
+💬 O `plano.json` do longo "China Imperial: das dinastias à Cidade Proibida" está pronto, e `python -m pipeline.longo validar` passou com OK.
+
+- **Capítulos:** são 15, o mesmo número de `longos.blocos` no config do Ouro & Império.
+- **Título:** `titulo_youtube` tem 67 caracteres, dentro do limite de 100.
+- **Nicho:** o tema é narrativa e curiosidades, sem ENEM ou prova. A era dos Estados Combatentes fica sem a violência.
+
+**Fontes:** o roteirista não pesquisou na web nem abriu os links da lista de fontes (Britannica, Unesco, Museu do Palácio). Ele escreveu os fatos e as datas de memória. O checad
+
+=== resultado: success | turnos 3 | 5s | erro=False
+O roteirista do longo está escrevendo o plano. Aguardo a conclusão para conferir os capítulos, o título e rodar a validação.
+
+=== resultado: success | turnos 2 | 5s | erro=False
+O `plano.json` do longo "China Imperial: das dinastias à Cidade Proibida" está pronto, e `python -m pipeline.longo validar` passou com OK.
+
+- **Capítulos:** são 15, o mesmo número de `longos.blocos` no config do Ouro & Império.
+- **Título:** `titulo_youtube` tem 67 caracteres, dentro do limite de 100.
+- **Nicho:** o tema é narrativa e curiosidades, sem ENEM ou prova. A era dos Estados Combatentes fica sem a violência.
+
+**Fontes:** o roteirista não pesquisou na web nem abriu os links da lista de fontes (Britannica, Unesco, Museu do Palácio). Ele escreveu os fatos e as datas de memória. O checador precisa conferir tudo em cada bloco, em especial os pontos que o plano marca como debate:
+- a dinastia Xia;
+- a autoria de Sun Tzu;
+- o papel de Marco Polo;
+- a lenda dos 9.999 cômodos.
+
+O roteirista também disse que não leu `longo-plano.md`, `CONTRATO.md` nem `historia.yaml`. Como o validador aceitou o arquivo, o formato está de acordo com o contrato.
+
+Não alterei o `estado.json`, que continua em `planejando`.
+codigo de saida: 0
