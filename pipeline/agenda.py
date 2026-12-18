@@ -37,7 +37,8 @@ def proximo_horario(cfg: dict, agora: datetime | None = None, folga_horas: float
         pass
     ocupados = _ocupados(cfg["canal"])
     grade = []
-    for item in cfg["youtube"]["publicar"]:
+    # canal pausado (publicar: []): um vídeo que já estava em produção sai no horário de reserva
+    for item in cfg["youtube"].get("publicar") or cfg["youtube"].get("publicar_reserva") or ["thu 17:00"]:
         dia, hora = item.split()
         h, m = map(int, hora.split(":"))
         grade.append((DIAS[dia.lower()[:3]], h, m))
