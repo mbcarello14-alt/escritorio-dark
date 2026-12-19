@@ -5,7 +5,7 @@ on:
       tarefa:
         description: "Tarefa"
         type: choice
-        options: [reenviar-longos, migrar-credenciais, renomear, reparar-publicacao, testar-visual, testar-voz, branding, links-autorizacao, comparar-voz, recuperar-thumb, extrair-cenas, verificar-narracao]
+        options: [reenviar-longos, migrar-credenciais, renomear, reparar-publicacao, testar-visual, testar-voz, branding, links-autorizacao, link-painel, comparar-voz, recuperar-thumb, extrair-cenas, verificar-narracao]
       pasta:
         description: "Pasta do vídeo (reparar-publicacao) ou canais separados por espaço (branding)"
         required: false
@@ -73,6 +73,17 @@ jobs:
           PY
         env:
           CANAIS: ${{ inputs.pasta }}
+      - name: Mandar o link do painel
+        if: inputs.tarefa == 'link-painel'
+        run: |
+          python - <<'PY'
+          import hashlib, os
+          from pipeline import telegram as T
+          k = hashlib.sha256((os.environ["GH_PAT"] + "painel").encode()).hexdigest()[:24]
+          T.enviar("🏢 <b>Escritório virtual</b> (link atualizado)\n"
+                   f'<a href="https://escritorio-dark.mbcarello14.workers.dev/painel?k={k}">Abrir o escritório</a>\n\n'
+                   "O link muda sempre que o GH_PAT é renovado. Quem tiver o link vê o painel, então mostre na sua tela em vez de repassar.")
+          PY
       - name: Aplicar descrição e banner
         if: inputs.tarefa == 'branding'
         run: |
