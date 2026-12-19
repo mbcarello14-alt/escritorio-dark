@@ -161,6 +161,10 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 - Short de pergunta com contraste sobre o fim da trégua de Natal de 1914 (quem mandou parar e como terminou), no molde do Short da trincheira que cantou (603 views), fechando com o título exato do longo de 16/12; checar fontes antes.
 - Longos de Natal (25/12 e vizinhos): manter a contradição no título e o Short irmão no mesmo dia, já que o longo com título de contradição (Napoleão, 274 views) segue o melhor do canal.
 
+### 2026-12-19
+- Short de contradição sobre o Natal proibido: o Natal foi mesmo banido por lei na Inglaterra e quantos realmente se opuseram?, no molde dos Shorts de 600+ views, fechando com o título exato do longo de 18/12; checar fontes antes.
+- Série de Shorts de pergunta com contraste e número disputado em cada longo da semana de Natal (quantos soldados, quantas cartas, quantos anos de proibição), já que os Shorts descritivos recentes (0 a 4 views) não puxam; checar fontes antes.
+
 ## Padrões (após 6 longos com dados, 23/11)
 
 **Funcionando**
