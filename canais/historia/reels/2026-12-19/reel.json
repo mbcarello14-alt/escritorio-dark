@@ -1,0 +1,61 @@
+{
+  "canal": "historia",
+  "formato": "jogo",
+  "titulo": "Qual império você comandaria? Tire print 👑",
+  "descricao": "Jogo do print: as cartas de impérios passam voando e o que sair no seu print é o império que você comanda. Comenta qual saiu!",
+  "hashtags": ["#historia", "#imperios", "#jogo"],
+  "legenda_reels": "Qual império você comandaria? Tire print e comenta o que saiu! 👑 #historia #imperios #jogo #curiosidades",
+  "isca": "Comenta IMPÉRIO",
+  "cenario": {"ceu": "#f2b266", "chao": "#c9a15a", "cidade": false, "arvores": 0, "nuvens": true, "sol": true},
+  "camera": {"pos": [0, 5, 15], "olha": [0, 3.2, 0]},
+  "jogo": {
+    "tipo": "print",
+    "item": "carta",
+    "pos": [0, 0.1],
+    "inicio": {"fala": 2, "t": 0},
+    "itens": [
+      {"emoji": "🐎", "texto": "Império Mongol", "sub": "24 milhões de km² no auge", "cor": "#8a3b1f"},
+      {"emoji": "🌍", "texto": "Império Britânico", "sub": "35,5 milhões de km² no auge", "cor": "#1f3f7a"},
+      {"emoji": "🏛️", "texto": "Império Romano", "sub": "5 milhões de km² com Trajano", "cor": "#7a1f2b"},
+      {"emoji": "🦙", "texto": "Império Inca", "sub": "Mais de 2 milhões de km² nos Andes", "cor": "#b8741a"},
+      {"emoji": "🌙", "texto": "Império Otomano", "sub": "Chegou às portas de Viena em 1683", "cor": "#1f6a4a"},
+      {"emoji": "🔺", "texto": "Egito dos Faraós", "sub": "Pirâmides e templos no Nilo", "cor": "#c89b1f"},
+      {"emoji": "🔥", "texto": "Império Persa", "sub": "Ciro, o Grande", "cor": "#6a2a7a"},
+      {"emoji": "⚔️", "texto": "Império de Alexandre", "sub": "Da Grécia até a Índia", "cor": "#3a5a8a"},
+      {"emoji": "⛵", "texto": "Império Português", "sub": "Do Brasil às Índias", "cor": "#2a7a3a"},
+      {"emoji": "👑", "texto": "Império Espanhol", "sub": "O sol nunca se punha", "cor": "#a82a2a"}
+    ]
+  },
+  "objetos": [
+    {"id": "chamada", "tipo": "texto", "texto": "QUAL IMPÉRIO\nVOCÊ COMANDARIA?", "cor": "#ffffff", "fundo": "#7a1f2b", "tam": 1.1, "pos": [0, 0.74]},
+    {"id": "predio_e", "tipo": "predio", "altura": 5, "largura": 1.6, "cor": "#d9a35a", "pos": [-2.6, 0, -3]},
+    {"id": "predio_d", "tipo": "predio", "altura": 7, "largura": 1.6, "cor": "#c4833f", "pos": [2.6, 0, -3]},
+    {"id": "rei", "tipo": "boneco", "cor": "#7a1f2b", "pele": "#f0c8a0", "cabelo": "#3a2a1a", "calca": "#2a2a2a", "pos": [-2.4, 0, 1], "escala": 0.9}
+  ],
+  "falas": [
+    {"texto": "Qual império você comandaria hoje? Tire print agora!", "acoes": [
+      {"t": 0.1, "alvo": "rei", "acao": "pular", "altura": 1.2, "som": "pop"},
+      {"t": 1.2, "alvo": "predio_d", "acao": "crescer", "para": 9}
+    ]},
+    {"texto": "As cartas passam voando. O que sair no seu print é seu império.", "acoes": [
+      {"t": 0, "alvo": "chamada", "acao": "texto", "texto": "TIRE PRINT\nAGORA!"},
+      {"t": 0.8, "alvo": "rei", "acao": "girar", "voltas": 1, "som": "whoosh"},
+      {"t": 2.0, "alvo": "predio_e", "acao": "crescer", "para": 8}
+    ]},
+    {"texto": "Mongol, Britânico, Romano, Inca ou Otomano? Quem manda é a sorte.", "acoes": [
+      {"t": 0, "alvo": "chamada", "acao": "texto", "texto": "QUEM MANDA\nÉ A SORTE!"},
+      {"t": 1.0, "alvo": "rei", "acao": "acenar"},
+      {"t": 2.2, "alvo": "predio_d", "acao": "crescer", "para": 6}
+    ]},
+    {"texto": "Só o Britânico cobriu quase um quarto da Terra. Cuidado com o que pedir!", "acoes": [
+      {"t": 0, "alvo": "chamada", "acao": "texto", "texto": "TIRE PRINT\nAGORA!"},
+      {"t": 1.0, "alvo": "rei", "acao": "pular", "altura": 1.5, "som": "pop"},
+      {"t": 2.4, "alvo": "predio_e", "acao": "crescer", "para": 5}
+    ]},
+    {"texto": "Comenta IMPÉRIO e diga qual saiu no seu print.", "acoes": [
+      {"t": 0, "alvo": "chamada", "acao": "texto", "texto": "COMENTA\nIMPÉRIO!"},
+      {"t": 0.6, "alvo": "rei", "acao": "acenar"},
+      {"t": 1.5, "alvo": "predio_d", "acao": "crescer", "para": 8}
+    ]}
+  ]
+}
