@@ -1,0 +1,40 @@
+comando: /roteiro canais/historia/videos/2026-12-23 — RETOMAR: a execução anterior parou no meio (limite de uso). Aproveite os arquivos que já existem na pasta, não refaça o que já está pronto, e termine a etapa.
+🔧 Bash {"command": "cd canais/historia/videos/2026-12-23 && ls -la && cat estado.json && head -c 1500 03-roteiro.md 2>/dev/null; ls ../../../logs | tail -3"}
+❌ This Bash command contains multiple operations. The following part requires approval: cd canais/historia/videos/2026-12-23 && ls -la && cat estado.json && head -c 1500 03-roteiro.md ; ls ../../../logs
+🔧 Bash {"command": "ls -la canais/historia/videos/2026-12-23"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-23/estado.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-23/04-checagem.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-23/05-originalidade.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-23/roteiro.json"}
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-23 && python3 - <<'E'\nimport json,re\nr=json.load(open('roteiro.json'))\nmd=open('03-roteiro.md').read
+🔧 Bash {"command": "head -c 2500 03-roteiro.md; echo; grep -n \"Confesso\\|Um aviso honesto\" 03-roteiro.md | head"}
+💬 Estou terminando a etapa. O `roteiro.json` já tem as correções de originalidade, mas o `03-roteiro.md` está desatualizado. Vou sincronizá-lo e depois atualizar o `estado.json`.
+🔧 Bash {"command": "sed -n 20,37p 03-roteiro.md | cut -c1-200; tail -n 12 03-roteiro.md | cut -c1-200"}
+💬 Reescrevo as seções "## Bloco N" do md com os textos do JSON, atualizo o cabeçalho e o `estado.json`.
+🔧 Bash {"command": "python3 - <<'E'\nimport json,re\nr=json.load(open('roteiro.json'))\nfor b in r['blocos']:\n    b['texto']=b['texto'].replace('morte.É','morte. É')\njson.dump(r,open('roteiro.json','w'),en
+❌ Contains zsh ~[ dynamic directory syntax
+🔧 Write {"file_path": "/tmp/sync_roteiro.py", "content": "import json, re, os\nos.chdir('/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-23')\nr = json.load(open('roteiro.json
+🔧 Bash {"command": "python3 /tmp/sync_roteiro.py && cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-23 && grep -c \"^## Bloco\" 03-roteiro.md; grep -c \"Confesso\" 03-rote
+💬 O roteiro de 23/12 do Ouro & Império está pronto: 14 blocos, cerca de 14 min 28 s (2.170 palavras). A execução anterior já tinha feito dossiê, roteiro, checagem e originalidade, então não refiz nenhuma dessas etapas.
+
+- **Checagem:** `04-checagem.md` está APROVADO (64 afirmações, 0 erradas).
+- **Originalidade:** `05-originalidade.md` está 🟡. As mudanças já estavam no `roteiro.json`: vivências inventadas e muletas cortadas, a caneta atribuída ao O'Clery já na abertura, a certidão de 26/12 reformulada e o fecho reduzido a uma pergunta só. Não rodei o guardião de novo, então o 🟡 continua no `rote
+
+=== resultado: success | turnos 13 | 27s | erro=False
+O roteiro de 23/12 do Ouro & Império está pronto: 14 blocos, cerca de 14 min 28 s (2.170 palavras). A execução anterior já tinha feito dossiê, roteiro, checagem e originalidade, então não refiz nenhuma dessas etapas.
+
+- **Checagem:** `04-checagem.md` está APROVADO (64 afirmações, 0 erradas).
+- **Originalidade:** `05-originalidade.md` está 🟡. As mudanças já estavam no `roteiro.json`: vivências inventadas e muletas cortadas, a caneta atribuída ao O'Clery já na abertura, a certidão de 26/12 reformulada e o fecho reduzido a uma pergunta só. Não rodei o guardião de novo, então o 🟡 continua no `roteiro.json`.
+- **Engajamento:** conferi as três chamadas. Inscrição e like estão no bloco 1, a pergunta para os comentários no bloco 7, e inscrição, like e comentário no bloco 14.
+- **Nicho:** não há menção a ENEM, vestibular, prova ou revisão.
+- **`nota_miguel`:** está vazia, então a opinião do roteiro é do canal ("leitura do canal"). Ela assina Alma-Ata (21/12) como a morte de direito e o Natal como o enterro, com a maleta como momento decisivo.
+
+O que mudei nesta retomada:
+- **`03-roteiro.md`:** estava desatualizado e ainda tinha "Confesso que…" e "Um aviso honesto". Reescrevi os blocos a partir do `roteiro.json` e atualizei a contagem de palavras e a duração no cabeçalho. A tese e as listas de cuidados do cabeçalho continuam como estavam.
+- **`roteiro.json`:** corrigi o espaço faltando em "morte.É" no bloco 3.
+- **`estado.json`:** acrescentei `titulo`.
+
+O `historico.md` não foi tocado. A nota do guardião de que o próximo vídeo precisa de estrutura diferente (este é o terceiro seguido no molde "N candidatos + veredito") ainda não está registrada lá.
+
+A pergunta para o Miguel, cuja resposta deixaria o vídeo mais autoral, é: "Qual dia você assinaria como a morte da URSS (8, 21, 25 ou 26/12), e o fim sem tiro foi mérito ou sorte?"
+codigo de saida: 0
