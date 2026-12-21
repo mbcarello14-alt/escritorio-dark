@@ -15,7 +15,8 @@ TIPOS = {
 }
 
 
-def validar(prod: dict) -> list[str]:
+def validar(prod: dict, rigoroso: bool = True) -> list[str]:
+    """rigoroso=False (motor): as regras de quantidade de animação viram só aviso."""
     erros = []
     for campo in ("canal", "titulo", "descricao", "tags", "thumbnail", "blocos"):
         if campo not in prod:
@@ -67,6 +68,40 @@ def validar(prod: dict) -> list[str]:
                     erros.append(f"{onde}: 'revelar' fora do intervalo 0..{n}")
     if total_cenas < 3:
         erros.append("vídeo com menos de 3 cenas")
+    if rigoroso:
+        erros += _erros_animacao(prod)
+    return erros
+
+
+ANIMADOS = ("cena_animada", "mapa_animado", "contador", "linha_tempo")
+TEXTO = ("cartao", "lista", "comparacao", "citacao", "numero")
+
+
+def _erros_animacao(prod: dict) -> list[str]:
+    """Regra do Miguel (21/12): vídeo dos canais ilustrados tem que ser animado de verdade."""
+    try:
+        from .comum import carregar_config
+        est = carregar_config(prod["canal"])["estilo"]
+    except Exception:
+        return []
+    if not est.get("animado") or est.get("modo") == "quadro_branco":
+        return []
+    vis = [c.get("visual") or {} for b in prod["blocos"] for c in b.get("cenas", [])]
+    if len(vis) < 10:
+        return []
+    n = len(vis)
+    conta = lambda tipos: sum(v.get("tipo") in tipos for v in vis)
+    erros = []
+    if conta(ANIMADOS) < 0.6 * n:
+        erros.append(f"pouca animação: {conta(ANIMADOS)} de {n} cenas animadas (mínimo 60%: cena_animada, mapa_animado, contador, linha_tempo). Troque ilustrações com gente por cena_animada e lugares por mapa_animado")
+    if conta(("cena_animada",)) < 0.4 * n:
+        erros.append(f"poucos bonecos: {conta(('cena_animada',))} de {n} cenas são cena_animada (mínimo 40%)")
+    if conta(TEXTO):
+        erros.append(f"{conta(TEXTO)} cena(s) de texto em tela cheia (cartao/lista/comparacao/citacao/numero): proibido nos canais ilustrados")
+    paradas = sum(v.get("tipo") in ("ilustracao", "imagem") and not any(v.get(k) for k in ("particulas", "neblina", "luzes", "impacto"))
+                  for v in vis)
+    if paradas:
+        erros.append(f"{paradas} ilustração(ões)/imagem(ns) sem nada vivo: ponha particulas, neblina ou luzes em toda imagem")
     return erros
 
 

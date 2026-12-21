@@ -90,6 +90,8 @@ def _visual(ctx: Contexto, cena: dict, idx: int, audio: Path, dur: float, bloco:
             ctx.ultima_img = img
             if ctx.animado:
                 vv = dict(v)
+                if not any(vv.get(k) for k in ("particulas", "neblina", "luzes")) and origem.parent.name != "imagens-fixas":
+                    vv["particulas"] = _particulas_do(cena.get("narracao", "") + " " + str(v.get("cena", "")))   # nenhuma imagem parada
                 if vv.get("legenda") and not vv.get("titulo_inferior") and origem.parent.name != "imagens-fixas":
                     vv["titulo_inferior"] = {"titulo": vv["legenda"], "pequeno": True, "em": 0.08}
                 if animar.tem_extras(vv):
@@ -162,6 +164,18 @@ def _visual(ctx: Contexto, cena: dict, idx: int, audio: Path, dur: float, bloco:
     png = tmp / f"cena_{idx:03d}.png"
     quadro.save(png)
     return render.clipe_estatico(png, audio, dur, saida)
+
+
+_PARTICULAS = (("brasas", ("fogo", "incênd", "guerra", "batalha", "canh", "queim", "fire", "battle", "burn", "war")),
+               ("neve", ("neve", "inverno", "gelo", "frio", "snow", "winter")),
+               ("chuva", ("chuva", "tempest", "rain", "storm")),
+               ("moedas", ("ouro", "moeda", "dinheiro", "riqueza", "tesouro", "gold", "coin", "treasure")),
+               ("folhas", ("floresta", "campo", "jardim", "outono", "forest", "field")))
+
+
+def _particulas_do(texto: str) -> str:
+    t = texto.lower()
+    return next((p for p, chaves in _PARTICULAS if any(c in t for c in chaves)), "poeira")
 
 
 def _texto_da_cena(v: dict) -> tuple[str, str]:
@@ -239,7 +253,7 @@ def _horario(pasta: Path, cfg: dict) -> str:
 
 def produzir(pasta: Path, sem_upload=False, motor_voz=None, sem_rede=False) -> dict:
     prod = carregar_producao(pasta)
-    erros = validar(prod)
+    erros = validar(prod, rigoroso=False)
     if erros:
         raise SystemExit("producao.json inválido:\n- " + "\n- ".join(erros))
     cfg = carregar_config(prod["canal"])
