@@ -18,3 +18,6 @@ Janela de 7 dias até 18/11. Amostra pequena: 4 views. Sem curva de retenção, 
 1. **Ligar o Short ao longo no mesmo dia** (descrição e último quadro). Relacionados explicaram 14 de 21 views na Revolução dos Bichos e quase nada aqui.
 2. **Manter o gancho de confissão/reviravolta do autor,** que retém.
 3. **Não esperar milagre de livro de não ficção sem Short irmão:** os Shorts de clássicos famosos são os que trazem público.
+
+## Atualização 28 dias (até 09/12)
+5 views · 30,1% · busca 3. Amostra mínima. O título foi trocado depois da 1ª semana, então a janela mistura dois títulos.

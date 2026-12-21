@@ -15,3 +15,6 @@ Janela de 7 dias até 26/11. Amostra mínima: 2 views (parcial até 30/11: 4 vie
 1. Abrir com a questão do ENEM e a regra para distinguir os três, até 0:30.
 2. Título com a pegadinha ("o erro que a banca deixa pronto" funcionou na Conta de luz).
 3. Reler em 28 dias (17/12).
+
+## Atualização 28 dias (até 17/12)
+4 views · 1m10 · 9,2% · dados insuficientes. O título foi trocado depois da 1ª semana, então a janela mistura dois títulos.

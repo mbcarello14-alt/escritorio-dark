@@ -17,3 +17,6 @@ Janela de 7 dias até 10/11. Amostra minúscula: 2 views. Dados insuficientes.
 1. **O gargalo é entrada de público, não retenção.** Testar títulos em pergunta e com o erro da banca (como "Conta de luz no ENEM: o erro que a banca deixa pronto").
 2. **Ponte Short → longo do mesmo tema:** o Short de regra de três fez ~845 views e o longo 6.
 3. **Não tirar conclusão com menos de ~30 views.** Reavaliar com os 28 dias.
+
+## Atualização 28 dias (até 01/12)
+6 views (7d: 2) · 10m10 · 87,8% · 2 compartilhamentos. Amostra mínima. O título foi trocado depois da 1ª semana, então a janela mistura dois títulos.

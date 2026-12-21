@@ -24,3 +24,6 @@ Janela de 7 dias até 09/11. Amostra minúscula: 12 views. Sem curva de retenç�
 - Leitura: a retenção real é muito melhor que os 5,8% da primeira semana (que tinha 12 views). Mais de 100 views chegaram depois do 7º dia, então o tema teve cauda de busca. É o longo do canal que mais trouxe gente e o primeiro a render inscritos.
 - A janela de 28 dias fecha em 30/11: reavaliar com ela (traz fontes de tráfego e, se houver, curva).
 - Lição revista: tema sazonal e de busca rende na cauda, não só na semana. Lição 2 (preço até 0:30) segue sem teste.
+
+## Atualização 28 dias (até 30/11)
+117 views (7d: 12) · 481 min · 6m28 · **40,3%** · 2 inscritos · relacionados 57, inscritos 48. Cauda longa confirmada. O título foi trocado depois da 1ª semana, então a janela mistura dois títulos.

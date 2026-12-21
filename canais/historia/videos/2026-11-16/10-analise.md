@@ -17,3 +17,6 @@ Janela de 7 dias até 23/11. Amostra pequena: 6 views. **Dados de tempo assistid
 1. **Reler esta janela em 28 dias (14/12)** antes de julgar retenção; hoje só vale o número de views.
 2. **Testar título com a contradição do Short** ("8 mil ou 80 mil?" fez 920 views) no próximo longo, em vez de título descritivo.
 3. **Mandar o Short campeão apontar para o longo** (descrição e comentário fixado) no mesmo dia da publicação.
+
+## Atualização 28 dias (até 14/12)
+7 views · 0 min · 0% · busca 3. O tempo assistido continua zerado: não é só atraso, conferir no Studio. O título foi trocado depois da 1ª semana, então a janela mistura dois títulos.

@@ -15,3 +15,6 @@ Janela de 7 dias até 25/11. Amostra pequena: 4 views.
 1. Mesmo molde ("o que ensina e o que não prova") em outro livro popular: busca + retenção ok.
 2. Short irmão no mesmo dia apontando para o longo (as views do canal caíram de ~20 para ~5).
 3. Conferir impressões e CTR no Studio; sem isso não dá para separar embalagem de distribuição.
+
+## Atualização 28 dias (até 16/12)
+4 views, sem mudança desde os 7 dias · 48,1% · busca 4. O título foi trocado depois da 1ª semana, então a janela mistura dois títulos.

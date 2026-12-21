@@ -15,3 +15,6 @@ Janela de 7 dias até 28/11. Amostra pequena: 9 views.
 1. Pôr "resumo" ou "análise" no título ou na primeira frase para casar com a busca de quem quer Vidas Secas para prova.
 2. Entrar na cena da Baleia nos primeiros 30 s (promessa do título).
 3. Reler em 28 dias (19/12).
+
+## Atualização 28 dias (até 19/12)
+15 views (7d: 9) · 1m35 · 13,9% · busca 10. A retenção melhorou, mas segue baixa. O título foi trocado depois da 1ª semana, então a janela mistura dois títulos.

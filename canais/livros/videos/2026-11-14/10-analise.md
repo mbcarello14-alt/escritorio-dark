@@ -17,3 +17,6 @@ Janela de 7 dias até 21/11. Amostra pequena: 5 views. Sem curva de retenção, 
 1. **Colocar o ângulo no título** ("o best-seller que escondeu a escritora"), já que o título do roteiro era melhor que o publicado.
 2. **Dar o veredito em até 1 minuto** (como no Frankenstein) em livros que o público procura por resumo.
 3. **Postar o Short "o que todo mundo acha que sabe" do livro junto** e apontar para o longo.
+
+## Atualização 28 dias (até 12/12)
+10 views (7d: 5) · 1m13 · 10,6% · busca 5. O título foi trocado depois da 1ª semana, então a janela mistura dois títulos.

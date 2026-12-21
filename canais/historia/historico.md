@@ -4,16 +4,24 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 
 | Data | Pasta | Tema | Gancho (1ª frase) | Estrutura | Thumb (conceito) | CTR 7d | Retenção média | Lição |
 |------|-------|------|-------------------|-----------|------------------|--------|----------------|-------|
-| 2026-10-30 | 2026-10-30 | Templários: rei sem dinheiro e o banco quebrado | "Em 13 de outubro de 1307, o rei da França mandou prender o gerente do banco." | Gancho de data, 12 capítulos cronológicos | ver 09-thumbnail.md | n/d | 0,57% (7 views, 5 s) | Título descritivo e 1 ilustração de IA: levar o "Pix medieval" (Short de 1.257 views) para título e gancho |
+| 2026-10-30 | 2026-10-30 | Templários: rei sem dinheiro e o banco quebrado | "Em 13 de outubro de 1307, o rei da França mandou prender o gerente do banco." | Gancho de data, 12 capítulos cronológicos | ver 09-thumbnail.md | n/d | 0,57% (7 views, 5 s); 28d: 20,9% (20 views) | Título descritivo e 1 ilustração de IA: levar o "Pix medieval" (Short de 1.257 views) para título e gancho |
 | 2026-11-02 | 2026-11-02 | Preço de uma alma no purgatório (Finados) | "Hoje é Finados." | Pergunta com preço, Cluny até Fugger e Lutero, 13 capítulos | ver 09-thumbnail.md | n/d | 5,8% (12 views, 55 s) na 1ª semana; 40,9% com 116 views em 23/11 | Tema sazonal e de busca rende na cauda (12 views na semana 1, 116 até 23/11, 2 inscritos); entregar o primeiro preço até 0:30 |
-| 2026-11-06 | 2026-11-06 | Eduardo III, os bancos de Florença e o calote | Título afirma a tese e a fonte clássica se denuncia no meio | Título como se fosse verdade, virada no meio, documentos (Russell, Hunt) | ver 09-thumbnail.md | n/d | 67,4% (4 views, 8m58) | Retenção alta com 4 views, quase só inscritos: o problema é chegar gente; levar o molde dos Shorts ao título |
+| 2026-11-06 | 2026-11-06 | Eduardo III, os bancos de Florença e o calote | Título afirma a tese e a fonte clássica se denuncia no meio | Título como se fosse verdade, virada no meio, documentos (Russell, Hunt) | ver 09-thumbnail.md | n/d | 67,4% (4 views, 8m58); 28d: 58,9% (15 views) | Retenção alta com 4 views, quase só inscritos: o problema é chegar gente; levar o molde dos Shorts ao título |
 | 2026-11-09 | 2026-11-09 | Muro de Berlim e o dinheiro do rival | Pergunta no título ("caiu por falta de dinheiro?") | Tese em 1 frase, presos como moeda de troca | ver 09-thumbnail.md | n/d | 0% (1 view) | Dados insuficientes; verificar impressões no Studio e usar Shorts como ponte |
 | 2026-11-13 | 2026-11-13 | Proclamação da República: virou república sem perceber? | Fofoca/boato na Rua do Ouvidor que antecipou o golpe | Boato de rua, Rio e Petrópolis alternados, debate historiográfico no fim, 13 blocos | ver 09-thumbnail.md | n/d | 83,8% (8 views, 11m21) | Data + termo de busca no título trouxe 7 de 8 views por busca e o gancho de boato reteve 84%; falta chegar mais gente |
 | 2026-11-16 | 2026-11-16 | Conquista do Império Inca: Pizarro, Atahualpa e Cajamarca | Pergunta "quem escreveu essa história?" | Dúvida sobre as fontes ao longo de 11 blocos | ver 09-thumbnail.md | n/d | n/d (6 views; tempo assistido 0 na coleta, provável atraso) | Título descritivo, sem contradição nem comparação com hoje; reler em 28 dias e testar o molde "8 mil ou 80 mil?" no título |
 | 2026-11-20 | 2026-11-20 | Nuremberg: por que os Aliados desistiram de fuzilar | n/d | Longo (~17m35), tema pesado | ver 09-thumbnail.md | n/d | 2,5% (2 views) | Dados insuficientes; reler em 28 dias |
-| 2026-11-23 | 2026-11-23 | Napoleão na Rússia: não foi só o inverno | Pergunta: foi o inverno? | Inquérito com suspeitos, 10 blocos, ~13 min vistos | ver 09-thumbnail.md (A/B Napoleão vs Berezina) | n/d | 28,6% (273 views, 3m40; 251 vindas de inscritos, dado suspeito) | Corte de 40% nos primeiros 40 s e depois curva estável; conferir no Studio a origem das views antes de copiar o molde |
+| 2026-11-23 | 2026-11-23 | Napoleão na Rússia: não foi só o inverno | Pergunta: foi o inverno? | Inquérito com suspeitos, 10 blocos, ~13 min vistos | ver 09-thumbnail.md (A/B Napoleão vs Berezina) | n/d | 28,6% (273 views, 3m40; 251 vindas de inscritos, dado suspeito); 28d igual ao 7d | Corte de 40% nos primeiros 40 s e depois curva estável; conferir no Studio a origem das views antes de copiar o molde |
 | 2026-11-27 | 2026-11-27 | Primeira Cruzada: "Deus o quer", o grito que só 1 de 5 relatos registra | n/d | Cinco relatos lado a lado, contradição no título | ver 09-thumbnail.md | n/d | 21,4% (13 views, 3m08; 9 de relacionados) | Contradição no título deu 13 views (média ~6), puxadas por relacionados: manter Short irmão no mesmo dia |
-| 2026-12-02 | 2026-12-02 | Brasil Holandês (parcial, sem janela de 7 dias) | n/d | n/d | ver 09-thumbnail.md | n/d | 28,9% (32 views parciais, 3m55, 1 inscrito) | Dados parciais; reler a janela de 7 dias em 09/12 |
+| 2026-12-02 | 2026-12-02 | Brasil Holandês: e se os holandeses tivessem ficado? | "Por vinte e quatro anos, uma empresa holandesa mandou no Recife." | "E se", 11 blocos, paralelo com o Suriname | NOVA HOLANDA | n/d | 40,8% (55 views, 7d); parcial 60,6% (151 views) | Melhor longo recente; fazer a pergunta antes da data (quedas em 8 s e 16 s) |
+| 2026-12-04 | 2026-12-04 | Independência: e se Dom Pedro tivesse obedecido? | "A América espanhola virou dezoito países." | "E se", 11 blocos | INDEPENDÊNCIA DO BRASIL | n/d | 40,6% (16 views) | Short de 824 views não levou público ao longo (22) |
+| 2026-12-06 | 2026-12-06 | Chernobyl: o botão de emergência | "O botão de emergência... ajudou a explodi-lo." | 12 blocos, explosão e silêncio, ligação com Goiânia | CHERNOBYL | n/d | 31,4% (40 views) | Entregar o mecanismo antes da hora e do cenário (32% saem na abertura) |
+| 2026-12-07 | 2026-12-07 | Pearl Harbor: e se o Japão não atacasse? | "O primeiro tiro... não foi no Havaí." | "E se", 12 blocos | PEARL HARBOR | n/d | 21,2% (54 views) | Corrigir uma crença segura o começo (17% de perda); o Brasil precisa vir antes do contexto |
+| 2026-12-08 | 2026-12-08 | Trégua de Natal de 1914 (I) | "Você está na trincheira e o inimigo começa a cantar." | 10 blocos | ORDEM: ATACAR | n/d | 22,2% (4 views) | Dados insuficientes; Short de 603 views não puxou o longo |
+| 2026-12-09 | 2026-12-09 | E se Hitler tivesse vencido? | "O Brasil teve a maior seção do partido nazista fora da Alemanha." | Portas que se fecham, 13 blocos | PLANO AMERICANO | n/d | 30,8% (27 views) | 32% saem em 10 s: data e cena antes da pergunta |
+| 2026-12-10 | 2026-12-10 | Brasil na Segunda Guerra: dava para ficar neutro? | "Ficar neutro nunca foi opção pro Brasil." | 12 blocos, comparação com o vizinho | INVADIR NATAL? | n/d | 37,2% (38 views) | Dar dado em vez de prometer entre 15 e 45 s |
+| 2026-12-12 | 2026-12-12 | E se Hitler vencesse? (documentário ~38 min) | "O mapa mais famoso de Hitler... é falso." | Documentário, 27 blocos | O MAPA FALSO | n/d | 36,0% (28 views, 13m44) | Soma horas; encurtar a explicação das regras (quedas em 23 s e 69 s) |
+| 2026-12-13 | 2026-12-13 | E se Hitler invadisse o Brasil? O plano era americano | "Seiscentos e sete brasileiros mortos no mar em três dias." | "E se", 13 blocos | PRAIA ESCOLHIDA | n/d | 34,6% (54 views) | Virada no título funciona; revelar antes dos 20 s |
 
 ## Ideias vindas da audiência
 
@@ -175,3 +183,15 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 **Parar de fazer**
 - Título só descritivo ("Pizarro, Atahualpa e Cajamarca") sem contradição nem comparação com hoje, enquanto os Shorts desse molde passam de 600 views.
 - Tirar tendência com 1 a 8 views por vídeo: faltam impressões e CTR para separar embalagem de distribuição.
+
+## Padrões (21/12, após 9 longos novos com janela de 7 dias)
+
+**Funcionando**
+- "E se" ou virada ligada ao Brasil: dezembro tem média de 35 views em 7 dias (antes, mediana de 6 a 7). A maior fonte são os relacionados, depois os inscritos.
+- Abrir corrigindo uma crença (Pearl Harbor, 17% de perda na abertura).
+- Meio dos vídeos estável: 31% a 41% assistido na maioria.
+
+**Parar de fazer**
+- Data por extenso, cena ou promessa ("até o fim você vai ver") nos primeiros 30 s: 5 de 7 curvas novas perdem mais de 25% na abertura.
+- Repetir o tema na mesma leva (três de Hitler, dois da Trégua de Natal).
+- Contar com Short muito visto para puxar o longo (824 e 603 views em Shorts, 22 e 8 nos longos).

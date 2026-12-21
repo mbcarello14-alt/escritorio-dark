@@ -17,3 +17,6 @@ Janela de 7 dias até 19/11. Amostra pequena: 6 views. Sem curva de retenção, 
 1. **Entregar a conta (ou a primeira resposta) até 0:30,** deixando a historinha para depois. Quando o gancho é a questão, o bloco 2 tem de ser o primeiro passo da solução.
 2. **Comparar com Conta de luz (47%) e Era Vargas (43%),** que seguraram mais gente: reler as aberturas deles e copiar o que fazem antes do primeiro ramo (amostras de 6 e 17 views, só pista).
 3. **Testar um Short de 30 s só com a abertura do longo,** apontando para ele, e ver se a retenção inicial sobe.
+
+## Atualização 28 dias (até 10/12)
+7 views · 1m00 · 8,8%. Confirma a saída cedo, com amostra mínima. O título foi trocado depois da 1ª semana, então a janela mistura dois títulos.

@@ -17,3 +17,6 @@ Janela de 7 dias até 14/11. Amostra minúscula: 6 views. Sem curva de retençã
 1. **Estrutura com pergunta + veredito parece segurar** (Dom Casmurro 52%, Kahneman 58% parcial): repetir.
 2. **Obras muito buscadas (Dom Casmurro) ainda não geram busca:** conferir no Studio as palavras do título e da descrição.
 3. **Reavaliar na janela de 28 dias** com mais dados.
+
+## Atualização 28 dias (até 05/12)
+29 views (7d: 6) · 130 min · 6m50 · **50,4%** · relacionados 16. O título foi trocado depois da 1ª semana, então a janela mistura dois títulos.

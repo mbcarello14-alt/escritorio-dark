@@ -18,3 +18,6 @@ Janela de 7 dias até 03/11. Amostra minúscula: 6 views. **Dados insuficientes 
 1. **Não tirar conclusão do conteúdo ainda.** Com 6 views a média de 11 s pode ser 1 ou 2 pessoas. Rever quando passar de ~50 views.
 2. **O Short não leva para o longo.** O mesmo tema fez ~845 views em Short e 6 no longo. Colocar no fim do Short a chamada para o mapa completo e fixar o link do longo no comentário.
 3. **Longo com título em pergunta, como o Short vencedor** ("10% + 10% é 20%? O preço volta a 100?"). Testar na próxima rodada de Matemática e comparar a retenção dos primeiros 30 s.
+
+## Atualização 28 dias (até 24/11)
+6 views, sem mudança · 1,9%. Dados insuficientes. O título foi trocado depois da 1ª semana, então a janela mistura dois títulos.

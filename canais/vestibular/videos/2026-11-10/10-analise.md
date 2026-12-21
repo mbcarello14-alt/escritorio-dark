@@ -17,3 +17,6 @@ Janela de 7 dias até 17/11. Amostra pequena: 6 views. Sem curva de retenção, 
 1. **Manter o título com o "erro que a banca deixa pronto":** gerou busca e relacionados.
 2. **Não repetir 6 ramos no mesmo molde:** variar o formato dos ramos centrais ou reduzir para 4 a 5.
 3. **Pedir a curva de retenção no Studio quando passar de ~30 views** para ver em qual ramo o público sai.
+
+## Atualização 28 dias (até 08/12)
+6 views, sem mudança · 47,0%. O título foi trocado depois da 1ª semana, então a janela mistura dois títulos.

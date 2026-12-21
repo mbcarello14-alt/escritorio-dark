@@ -18,3 +18,6 @@ Janela de 7 dias até 11/11. Amostra pequena: 21 views. Sem curva de retenção,
 1. **Manter o foco só no livro** (sem falar de prova): é o vídeo com mais retenção do canal até agora.
 2. **Investir na ponte Short → longo**: relacionados é a maior fonte (67%).
 3. **Pedir a curva de retenção a partir de ~30 views** e então cruzar com os blocos do roteiro.
+
+## Atualização 28 dias (até 02/12)
+58 views (7d: 21) · 132 min · 4m13 · 31,9% · 1 inscrito · relacionados 31. Melhor longo do canal. O título foi trocado depois da 1ª semana, então a janela mistura dois títulos.

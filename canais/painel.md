@@ -1,40 +1,41 @@
 # Painel do Portfólio
 
-Gerado pelo `analista` com o comando `painel` — 08/12/2026.
+Gerado pelo `analista` com o comando `painel` — 21/12/2026 (métricas coletadas em 21/12).
 
-**Situação:** quinta semana com janelas de 7 dias. Segue sem impressões e CTR e quase sem curva de retenção (só o Napoleão tem curva). Amostras de 2 a 32 views por longo (Napoleão, 273, segue com dado suspeito). Todos os canais **ainda em teste** (menos de 20 longos cada: Ouro 13, Mapeado 11, Marca-Página 11 pastas de vídeo). Receita e horas de trabalho por vídeo: não informadas.
+**Situação:** o Ouro & Império subiu em dezembro (views dos longos e horas). Segue sem impressões e CTR. Há curva de retenção em poucos vídeos. Receita e horas de trabalho por vídeo: não informadas.
 
-**Meta usada hoje: 1.000 inscritos + 4.000 h até 31/01/2027** (regra do CLAUDE.md; o painel de 30/11 usava 500 + 3.000 h, então os percentuais abaixo caíram pela metade e não são comparáveis com os anteriores).
+**Meta: 1.000 inscritos + 4.000 h (365 dias) até 31/01/2027; a partir de 01/02/2027, 8.000 h.**
 
-| Canal | Inscritos (vs 30/11) | % da meta | Horas 365d (vs 30/11) | % da meta | Views do canal (vs 30/11) | Insc. por 1.000 views | Recomendação |
-|-------|------|------|------|------|------|------|------|
-| Ouro & Império | 16 (12) | 1,6% | 84,5 (55,1) | 2,1% | 11.985 (9.640) | 1,3 | ainda em teste |
-| Mapeado | 14 (14) | 1,4% | 31,0 (30,1) | 0,8% | 12.631 (12.215) | 1,1 | ainda em teste |
-| Marca-Página | 10 (10) | 1,0% | 25,0 (19,7) | 0,6% | 6.556 (6.195) | 1,5 | ainda em teste |
+| Canal | Inscritos (vs 08/12) | % | Horas 365d (vs 08/12) | % de 4.000 | Views do canal (vs 08/12) | Insc./1.000 views | Longos publicados | Recomendação |
+|---|---|---|---|---|---|---|---|---|
+| Ouro & Império | 22 (16) | 2,2% | 242,8 (84,5) | 6,1% | 15.595 (11.985) | 1,4 | 21 até 18/12, 1 hoje, e os de dormir | **manter** |
+| Mapeado (pausado) | 14 (14) | 1,4% | 31,1 (31,0) | 0,8% | 12.683 (12.631) | 1,1 | 12 | ainda em teste |
+| Marca-Página (pausado) | 13 (10) | 1,3% | 48,1 (25,0) | 1,2% | 7.097 (6.556) | 1,8 | 11 e os de dormir | ainda em teste |
 
-CTR médio: n/d nos três (a coleta não entrega impressões).
+| Canal | Views médias por longo (7d) | Retenção média 7d (só vídeos com 10+ views) | CTR | Tendência (últimos 5) |
+|---|---|---|---|---|
+| Ouro & Império | 36 (22 sem o Napoleão) | ~30% (11 vídeos) | n/d | subiu contra novembro (4, 27, 38, 28, 54) |
+| Mapeado | 6 | ~26% (2 vídeos) | n/d | estável, baixo (2, 2, 10, 7, 3) |
+| Marca-Página | 10 | ~25% (4 vídeos) | n/d | estável, baixo (4, 9, 14, 12, 8) |
 
-**Views do longo em 7 dias (últimos 5 com janela):**
-- Ouro & Império: 2, 6, 8, 273*, 13 (Cruzadas). Brasil Holandês (02/12) tem 32 views parciais em 6 dias, 28,9% assistido, o melhor início depois do Napoleão. *Napoleão com 251 views como "inscritos" num canal de 16 inscritos, dado suspeito. Tendência: **estável, subindo levemente** (contradição no título nos 3 últimos).
-- Mapeado: 2, 2, 10, 7 (Terras raras, Redação Fuvest, Funções da linguagem) — **estável, baixo**; Redação Fuvest trouxe 7 views por busca, mas saiu em 50 s.
-- Marca-Página: 5, 4, 9; o longo de 02/12 com 14 views parciais e 41,6% assistido (sem janela ainda) — **estável, com sinal de melhora**.
+**Ritmo até 31/01 (41 dias), Ouro & Império**
+- Horas: +158 h em 13 dias (~12 h/dia). Mantido, daria ~740 h; faltam 3.757 h (~92 h/dia).
+- Inscritos: +6 em 13 dias. Mantido, daria ~41; faltam 978.
+- No ritmo atual a meta não é alcançada. A projeção é linear e não prevê um vídeo que dispare.
 
-**28 dias (novos):** Revolução dos Bichos 58 views e 31,9% (o melhor longo do portfólio, puxado por relacionados dos Shorts); Dom Casmurro 29 views e 50,4%; Eduardo III/Florença 15 views e 58,9%. Os longos com Short irmão e retenção alta são os que mais somam horas.
+**Ouro & Império: por que manter**
+- Já passou de ~20 longos, mas a linha atual ("e se" e virada no título) tem 9 vídeos com janela e menos de 6 semanas. Ajustar abertura e título, não a linha.
+- Dezembro: 35 views em média nos 9 longos novos (antes, mediana de 7). Brasil Holandês chegou a 151 views e 60,6%.
+- Gargalo medido: os primeiros 30 s (5 de 7 curvas novas perdem mais de 25%).
 
-**Sinais que se repetem:**
-- Quem chega por busca com promessa específica fica (Proclamação 84%, Eduardo III 59%, Dom Casmurro 50%, Pai Rico 48%). Quem chega com título amplo sai em menos de 1 min (Vidas Secas 14 s, Redação Fuvest 50 s, Funções da linguagem 1m10).
-- Relacionados dos Shorts são a maior fonte de views dos longos (Cruzadas 9 de 13, Funções da linguagem 5 de 7, Revolução dos Bichos 14 de 21). Longo sem Short irmão no mesmo dia cai para 2 a 5 views.
-- Horas de Ouro & Império subiram +29 h em uma semana, mais do que os longos explicam (Brasil Holandês rende ~2 h): vieram de Shorts ou de vídeos longos para dormir. Vale conferir no Studio qual formato gera as horas.
+**Lacunas de dados**
+- Vídeos longos para dormir não têm `metricas.json`: não dá para saber quanto das horas vem deles. Os longos com métrica somam ~51 h das 242,8 h do Ouro.
+- Shorts: só há views (em `canais/trafego/resumo.json`), sem retenção.
+- Sem impressões e CTR em nenhum vídeo.
+- Wall Street (26/10, Ouro) e Brás Cubas (31/10, Marca-Página): janelas vazias há 8 semanas; conferir se estão privados, removidos ou com ID errado.
+- Napoleão: 251 de 273 views vindas de "inscritos" e nenhuma view nova entre 7 e 28 dias; conferir no Studio.
+- Conquista Inca (16/11): 7 views e 0 min também aos 28 dias.
+- Títulos trocados pelo `gestor-trafego` dentro da janela de 7 dias misturam dois títulos no mesmo número.
+- Documentário de 19/12 (Gengis Khan) ainda como "renderizando" em 21/12.
 
-**Programa de Parcerias (1.000 inscritos + 4.000 h):** nenhum canal perto. Melhor posição: Ouro com 1,6% dos inscritos e 2,1% das horas. Faltam ~54 dias; o ritmo atual (+4 inscritos e +29 h na melhor semana) não chega a 31/01/2027. Os vídeos longos para dormir (horas por view muito maiores) são a única alavanca realista para horas e merecem acompanhamento separado; vale conferir no Studio os critérios vigentes (por exemplo, views de Shorts) como alternativa.
-
-**Alertas:**
-- Napoleão: 251 de 273 views vêm de "inscritos" com 16 inscritos. Conferir no Studio (Alcance) antes de copiar o molde.
-- Wall Street (26/10, Ouro): janelas vazias há 6 semanas. Conferir se o vídeo está privado, removido ou com ID errado.
-- Livros 05/12 e 06/12 e Ouro 06/12 sem nenhuma métrica ainda (vídeos novos ou Shorts/longos para dormir sem dados).
-- Sem CTR em nenhum vídeo: não dá para separar título/thumb de distribuição.
-- Sem janela de 7 dias ainda: Ouro 02/12 e 04/12, Mapeado 03/12, Marca-Página 02/12.
-
-**Próximo canal do portfólio:** não há motivo para abrir. Nenhum canal é vencedor estável.
-
-**Ranking provisório (só orientação):** 1) Ouro & Império (mais horas e inscritos, contradição no título começando a funcionar), 2) Marca-Página (retenção boa e melhora recente, Short irmão funciona), 3) Mapeado (mais views de canal por Shorts, longos com 2 a 10 views e saída em 1 min). Todos em teste até ~20 longos.
+**Próximo canal do portfólio:** não abrir. O Ouro ainda não monetizou.

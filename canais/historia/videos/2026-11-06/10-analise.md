@@ -18,3 +18,6 @@ Janela de 7 dias até 13/11. Amostra minúscula: 4 views. Sem curva de retençã
 1. **Não mexer na estrutura (título que vira dúvida + virada no meio).** Repetir no próximo longo e comparar com mais gente.
 2. **O problema deste vídeo é chegar gente, não segurar.** Levar para o título o molde dos Shorts campeões (comparação com hoje, ex.: "Pix medieval").
 3. **Fechar o Short da série com a chamada para este longo.** Hoje a retenção é boa e a audiência é quase zero.
+
+## Atualização 28 dias (até 04/12)
+15 views (7d: 4) · 62 min · 7m50 · 58,9% · relacionados 8. Retenção boa, pouco alcance. O título foi trocado depois da 1ª semana, então a janela mistura dois títulos.

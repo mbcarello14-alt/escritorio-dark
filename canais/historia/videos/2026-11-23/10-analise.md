@@ -18,3 +18,6 @@ Janela de 7 dias até 30/11. **Maior estreia do canal em longos: 273 views** (m�
 1. **Conferir no Studio** de onde vieram as 273 views antes de copiar o molde (tráfego de inscritos com 12 inscritos não é real).
 2. **Reforçar os primeiros 40 s:** o corte de 40% logo após o gancho é o ponto a consertar; entrar no primeiro suspeito mais cedo.
 3. **Repetir o inquérito com suspeitos** em outro tema perene: a retenção do meio ao fim foi estável.
+
+## Atualização 28 dias (até 21/12)
+Números idênticos aos de 7 dias (273 views, 216 min, 28,6%, 251 de inscritos): o vídeo não somou views pela coleta. Curva: perda de 28,1% na abertura, maior queda em 15 s (22,8%). A origem "inscritos" segue suspeita; conferir no Studio.

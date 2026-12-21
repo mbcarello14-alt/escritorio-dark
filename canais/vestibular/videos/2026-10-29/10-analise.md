@@ -25,3 +25,6 @@ Janela de 7 dias até 05/11. Amostra pequena: 17 views, a curva de retenção te
 1. **Repetir a estrutura de ramos com mesmo desenho (4 galhos por fase).** Entre 20% e 48% do vídeo ninguém saiu. Manter ramos de ~1m30 a 2m com o mesmo molde visual.
 2. **Cortar ou encurtar a recapitulação e levar a questão do Enem para antes.** As duas maiores quedas do terço final foram no "Lendo o mapa de lado" e na entrada da questão. Teste: questão real em ~60% do vídeo e recapitulação de menos de 1 minuto. (Hipótese, a confirmar com mais vídeos.)
 3. **Testar gancho que abra pela pegadinha/pergunta, não pela data.** A descrição abre com "Faz 81 anos que Vargas foi deposto"; o vídeo perdeu 36% em 23 s. Usar no gancho a pergunta do Short que funciona (número ou pergunta na primeira frase), e guardar a data para depois.
+
+## Atualização 28 dias (até 26/11)
+19 views (7d: 17) · 5m04 · 40,3% · relacionados 13. Segue o melhor longo do canal. O título foi trocado depois da 1ª semana, então a janela mistura dois títulos.

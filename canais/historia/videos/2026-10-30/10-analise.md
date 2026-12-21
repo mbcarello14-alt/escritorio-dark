@@ -20,3 +20,6 @@ Janela de 7 dias até 06/11. Amostra minúscula: 7 views (14 no parcial até hoj
 1. **Colocar o Pix medieval no título e no gancho do longo**, trocando o título descritivo pela comparação que já funcionou no Short.
 2. **Revisar a escolha automática de imagens de acervo.** Antes de publicar, olhar a lista de créditos: se há arquivo sem relação com o assunto, trocar por ilustração de IA.
 3. **Não concluir sobre o tema.** Com 7 views a diferença para o Short pode ser só distribuição. Ligar Short e longo (frase final do Short e comentário fixado com o link).
+
+## Atualização 28 dias (até 27/11)
+20 views (7d: 7) · 38 min · 3m10 · 20,9% · relacionados 7, inscritos 4, sem CTR. A retenção de 0,57% da 1ª semana não se manteve: não usar aquele número. O título foi trocado depois da 1ª semana, então a janela mistura dois títulos.

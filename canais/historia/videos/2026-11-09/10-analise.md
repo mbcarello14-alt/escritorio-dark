@@ -15,3 +15,6 @@ Janela de 7 dias até 16/11. Amostra: 1 view. Dados insuficientes para qualquer 
 1. **Conferir no YouTube Studio impressões e CTR deste vídeo:** se as impressões são baixas, o problema é o algoritmo ainda não ter testado o vídeo.
 2. **Usar os Shorts da série como ponte** (descrição e último quadro apontando para o longo).
 3. **Não tirar conclusão até ~30 views.** Reavaliar na janela de 28 dias.
+
+## Atualização 28 dias (até 07/12)
+5 views · 0 min · 7 s · 0,9% · página do canal 4. Segue sem dados para concluir. O título foi trocado depois da 1ª semana, então a janela mistura dois títulos.
