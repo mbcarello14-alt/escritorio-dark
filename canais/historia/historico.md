@@ -173,6 +173,9 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 - Short de contradição sobre o Natal proibido: o Natal foi mesmo banido por lei na Inglaterra e quantos realmente se opuseram?, no molde dos Shorts de 600+ views, fechando com o título exato do longo de 18/12; checar fontes antes.
 - Série de Shorts de pergunta com contraste e número disputado em cada longo da semana de Natal (quantos soldados, quantas cartas, quantos anos de proibição), já que os Shorts descritivos recentes (0 a 4 views) não puxam; checar fontes antes.
 
+### 2026-12-21
+- Longo sobre a França Antártica (a França no Rio de Janeiro no século XVI), no molde "e se" do Brasil Holandês (151 views e 5 likes, o melhor longo recente ligado ao Brasil); checar fontes antes.
+
 ## Padrões (após 6 longos com dados, 23/11)
 
 **Funcionando**
