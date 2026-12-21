@@ -32,6 +32,7 @@ class Contexto:
         self.ilustrador = None if sem_rede else Ilustrador(pasta / "saida", cfg)
         self.animado = bool(cfg["estilo"].get("animado"))   # no quadro branco, só as cenas animadas explícitas (o desenho continua)
         self.animador = animar.Animador()
+        self.ultima_img: Path | None = None   # última imagem da tela: substitui cartões de texto parados
         self.hf = None
         if self.animado and cfg["estilo"].get("motor_animacao") == "hyperframes":
             from .hf import AnimadorHF, tema_do_canal
@@ -86,6 +87,7 @@ def _visual(ctx: Contexto, cena: dict, idx: int, audio: Path, dur: float, bloco:
                 return _desenhar(ctx, quadro_branco.preparar_desenho(origem, cfg["estilo"]["fundo"]), None, idx, audio, dur)
             img = cartoes.preparar_imagem(origem, tmp / f"cena_{idx:03d}.jpg",
                                           preencher=origem.parent.name in ("ilustracoes", "imagens-fixas"))
+            ctx.ultima_img = img
             if ctx.animado:
                 vv = dict(v)
                 if vv.get("legenda") and not vv.get("titulo_inferior") and origem.parent.name != "imagens-fixas":
@@ -119,6 +121,7 @@ def _visual(ctx: Contexto, cena: dict, idx: int, audio: Path, dur: float, bloco:
         origem = ctx.imagem(animar.descricao_cenario(v), v.get("busca_reserva"))
         img = cartoes.preparar_imagem(origem, tmp / f"cena_{idx:03d}.jpg", preencher=origem.parent.name == "ilustracoes") if origem else None
         if img:
+            ctx.ultima_img = img
             cena_a["imagem"] = str(img.resolve())
         feito = ctx.animar(cena_a, audio, dur, saida)
         if feito:
@@ -153,9 +156,51 @@ def _visual(ctx: Contexto, cena: dict, idx: int, audio: Path, dur: float, bloco:
         raise ValueError(f"visual desconhecido: {t}")
     if ctx.branco:
         return _desenhar(ctx, quadro, None, idx, audio, dur)
+    if t != "mapa_mental" and ctx.ultima_img:
+        # regra do Miguel (21/12): nada de tela preta só com texto — a informação vira faixa sobre a última imagem
+        return _texto_sobre_imagem(ctx, v, idx, audio, dur, saida)
     png = tmp / f"cena_{idx:03d}.png"
     quadro.save(png)
     return render.clipe_estatico(png, audio, dur, saida)
+
+
+def _texto_da_cena(v: dict) -> tuple[str, str]:
+    """O texto que um cartão mostraria, em versão curta para a faixa inferior."""
+    t = v["tipo"]
+    if t == "cartao":
+        return v.get("titulo", ""), v.get("subtitulo", "")
+    if t == "citacao":
+        return f"“{v.get('texto', '')}”", v.get("autor", "")
+    if t == "lista":
+        return v.get("titulo", ""), " · ".join(map(str, v.get("itens", [])[:4]))
+    if t == "comparacao":
+        return f"{(v.get('esquerda') or {}).get('titulo', '')} × {(v.get('direita') or {}).get('titulo', '')}", ""
+    if t == "numero":
+        return str(v.get("valor", "")), v.get("rotulo", "")
+    if t == "contador":
+        return f"{v.get('prefixo', '')}{v.get('ate', 0):,.0f}{v.get('sufixo', '')}".replace(",", "."), v.get("rotulo", "")
+    if t == "linha_tempo" and v.get("eventos"):
+        e = v["eventos"][min(int(v.get("foco", len(v["eventos"]) - 1)), len(v["eventos"]) - 1)]
+        return str(e.get("ano", "")), e.get("texto", "")
+    ti = v.get("titulo_inferior") or {}
+    if not ti.get("titulo") and v.get("legenda"):
+        return v["legenda"], ""
+    rot = [p.get("rotulo") for p in v.get("paises", []) + v.get("areas", []) if p.get("rotulo")]
+    return ti.get("titulo") or (rot[0] if rot else ""), ti.get("subtitulo", "")
+
+
+def _texto_sobre_imagem(ctx: Contexto, v: dict, idx: int, audio: Path, dur: float, saida: Path) -> Path:
+    """Em vez de um cartão parado, a última imagem em movimento (sentido contrário) com o texto numa faixa inferior."""
+    titulo, sub = (x.strip()[:70] for x in _texto_da_cena(v))
+    mov = "zoom_out" if idx % 2 else "pan_direita"
+    if ctx.animado and titulo:
+        vv = {"tipo": "imagem", "movimento": mov, "titulo_inferior": {"titulo": titulo, "subtitulo": sub, "em": 0.1}}
+        feito = ctx.animar(animar.cena_de(vv, ctx.ultima_img), audio, dur, saida)
+        if feito:
+            return feito
+    sobre = cartoes.sobreposicao_legenda(ctx.cfg, f"{titulo} — {sub}" if sub else titulo,
+                                         ctx.tmp / f"leg_{idx:03d}.png") if titulo else None
+    return render.clipe_imagem(ctx.ultima_img, audio, dur, saida, mov, sobre, textura=ctx.animado)
 
 
 def _plano_b(cfg: dict, v: dict):

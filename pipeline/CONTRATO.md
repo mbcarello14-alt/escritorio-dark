@@ -55,7 +55,7 @@ python -m pipeline.validar canais/<canal>/videos/<pasta>
 | tipo | campos | uso |
 |---|---|---|
 | `imagem` | `busca` (em inglês funciona melhor), `movimento`: `zoom_in` \| `zoom_out` \| `pan_esquerda` \| `pan_direita`, `legenda` (opcional) | foto ou pintura de domínio público / licença livre |
-| `cartao` | `titulo`, `subtitulo` (opcional) | data, nome, conceito em destaque |
+| `cartao` | `titulo`, `subtitulo` (opcional) | data, nome, conceito em destaque — **só no Mapeado**; nos canais ilustrados o motor troca por imagem com faixa de texto |
 | `numero` | `valor`, `rotulo` | um número grande ("30 mil", "1453") |
 | `citacao` | `texto` (curto), `autor` | citação curta com crédito |
 | `lista` | `titulo`, `itens` (2–5 itens curtos) | resumo em tópicos |
