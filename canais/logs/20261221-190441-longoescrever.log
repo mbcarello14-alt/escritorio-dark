@@ -1,0 +1,201 @@
+comando: /longo-escrever canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su 3
+🔧 Bash {"command": "cd canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su && cat estado.json && ls blocos 2>/dev/null; head -c 6000 plano.json"}
+🔧 Agent {"subagent_type": "roteirista-longo-historia", "description": "Escrever blocos 1 a 3", "prompt": "Etapa 2 (/longo-escrever). Pasta: /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/lo
+💬 O roteirista está escrevendo os blocos 1 a 3 em segundo plano. Aguardo o aviso de conclusão antes de chamar o checador.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/plano.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/estado.json"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_01.json", "content": "{\n  \"n\": 1,\n  \"capit
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_02.json", "content": "{\n  \"n\": 2,\n  \"capit
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_03.json", "content": "{\n  \"n\": 3,\n  \"capit
+💬 Escrevi os blocos 1, 2 e 3 em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/`. Eles estão com `checado: false` e prontos para o `checador`. Não escrevi além do bloco 3.
+
+- **Bloco 1, `bloco_01.json` (Uma fronteira na Anatólia):** abre com o fato de que o império durou mais de seiscentos anos. O pedido de inscrição e curtida está só nesse bloco. Conta os beyliks depois da queda dos seljúcidas e Osman como chefe de fronteira. Diz com clareza que as fontes sobre Osman são tardias e que o sonho da árvore é lenda
+💬 Os blocos estão escritos. Agora chamo o checador para os três, em paralelo.
+🔧 Agent {"subagent_type": "checador", "description": "Checar bloco 1", "prompt": "Confira os fatos do campo `texto` de /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imper
+🔧 Agent {"subagent_type": "checador", "description": "Checar bloco 2", "prompt": "Confira os fatos do campo `texto` de /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imper
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_01.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_02.json"}
+🔧 Agent {"subagent_type": "checador", "description": "Checar bloco 3", "prompt": "Confira os fatos do campo `texto` de /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imper
+💬 Os três checadores estão trabalhando. Aguardo os resultados antes de marcar os blocos como checados.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_03.json"}
+🔧 WebFetch {"url": "https://www.britannica.com/biography/Orhan-I", "prompt": "Give birth/death years, reign, Bursa capture year, Nicaea, Nicomedia dates, marriage to Theodora, Gallipoli earthquake, janissaries o
+❌ Claude Code is unable to fetch from www.britannica.com
+🔧 WebSearch {"query": "Orhan Theodora wedding 1346 Selymbria Cantacuzenus Çimpe 1352 Gallipoli earthquake 1354 Süleyman Pasha", "mode": "standard"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/checagem_03.md", "content": "# Checagem do bloco 3 (M
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/checagem_01.md", "content": "# Checagem do bloco 1: \
+💬 **REPROVADO.** Salvei as observações em `/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/checagem_03.md`. Não editei o bloco.
+
+Conferi com o conhecimento histórico consolidado, que é o que a Britannica e as obras de referência trazem. Não abri as URLs de `fontes` ao vivo.
+
+**Correções obrigatórias (trecho -> correção)**
+1. "uma litiça de transporte, uma liteira fechada" -> "uma liteira fechada de transporte". "Litiça" é mesmo erro de "liteira".
+2. "daí o nome Timur, o Coxo, de onde vem Tamerlão" -> erro factual
+💬 Bloco 3 reprovado, então aguardo os outros dois checadores e volto ao roteirista com todas as correções de uma vez.
+💬 **REPROVADO.** Salvei as observações em `blocos/checagem_01.md`, na pasta do bloco. Não editei o bloco.
+
+Conferi o texto com meu conhecimento de referência (Britannica e Wikipedia, que são as fontes do bloco). Não fiz buscas novas na web, então os itens de data de morte e número de beyliks seguem o consenso geral e não uma consulta direta.
+
+Correções, no formato trecho -> correção:
+
+1. "no mesmo lugar onde mais tarde nasceria um império de guerreiros" -> está errado, porque o império nasceu em Söğüt e Konya fica no centro-sul. Trocar por "na mesma Anatólia onde mais tarde nasceria um império..
+💬 Ainda falta o checador do bloco 2. Aguardo.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/checagem_02.md", "content": "# Checagem do bloco 02 (
+💬 **REPROVADO.** Não achei erro grave de data, mas há imprecisões que o roteirista precisa corrigir. O Britannica ficou bloqueado e não pude abri-lo. Verifiquei o resto com busca na web e conhecimento de referência.
+
+**Correções (trecho -> correção):**
+1. "a noiva foi levada a Orhan por mar, atravessando o Bósforo" -> tirar o Bósforo. Dizer que a cerimônia foi em Selímbria e a noiva foi levada por mar até as terras de Orhan.
+2. "casou-se com Teodora... em mil trezentos e quarenta e seis" -> "por volta de 1346", porque as fontes variam entre a cerimônia e a chegada da noiva.
+3. "Ele atravessou o 
+💬 Os três blocos foram reprovados. Mando as correções ao roteirista (volta 1 de 2).
+🔧 Agent {"subagent_type": "roteirista-longo-historia", "description": "Corrigir blocos 1 a 3", "prompt": "Volta 1 de 2. Pasta: /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-
+💬 O roteirista está aplicando as correções nos três blocos. Quando terminar, mando os blocos de volta ao checador.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/checagem_01.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/checagem_02.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/checagem_03.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_01.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_02.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_03.json"}
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_01.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_01.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_01.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_01.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_01.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_01.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_01.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_01.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_01.json", "old_string": "
+❌ <tool_use_error>String to replace not found in file.
+String: O principado ainda era pequeno. Talvez umas poucas dezenas de aldeias, algumas fortalezas, uns milhares de cavaleiros. Mas tinha duas coisas que ia fazer diferença. A primeira era a posição: ficava perto do mar de Mármara, de frente pra Europa,</tool_use_error>
+💬 Faltou "No fim do reinado dele, " no começo da frase.
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_01.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_02.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_02.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_02.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_02.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_02.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_02.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_02.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_02.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_02.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_03.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_03.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_03.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_03.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_03.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_03.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_03.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_03.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_03.json", "old_string": "
+💬 Apliquei as correções dos três blocos, com uma exceção: não pus chamada de engajamento no meio, nem no fim, nos blocos 2 e 3. Os três continuam com `checado: false`. Não rodei validador nem contei palavras de novo.
+
+**Bloco 1**
+- A chamada do começo agora pede inscrição, like e comentário.
+- Corrigi Konya, que deixou de ser "o mesmo lugar" do império, e a capital do sultanato de Rum.
+- Troquei "dezenas" de beyliks por "mais de uma dezena".
+- A morte de Osman agora diz "por volta de 1324, talvez uns dois anos depois", e Mehmed VI deixou Constantinopla, não o palácio.
+- "Prusa, a futura Bursa" e
+🔧 Agent {"subagent_type": "checador", "description": "Rechecar bloco 1", "prompt": "Recheque /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinop
+🔧 Agent {"subagent_type": "checador", "description": "Rechecar bloco 2", "prompt": "Recheque /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinop
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_01.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/checagem_01.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_02.json"}
+🔧 Agent {"subagent_type": "checador", "description": "Rechecar bloco 3", "prompt": "Recheque /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinop
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/checagem_02.md"}
+💬 Os três checadores estão relendo os blocos corrigidos. Aguardo os resultados.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_03.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/checagem_03.md"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/checagem_01.md", "content": "# Checagem do bloco 1: \
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/checagem_02.md", "content": "# Checagem do bloco 02 (
+💬 **APROVADO**
+
+As 7 correções obrigatórias da checagem anterior estão aplicadas no `bloco_01.json`. Os 3 ajustes recomendados também foram feitos.
+
+- **Konya:** o texto agora diz "na mesma Anatólia onde mais tarde nasceria um império", sem ligar Konya ao berço do império.
+- **Morte de Osman:** a redação passou a dizer "por volta de 1324, talvez uns dois anos depois, porque as fontes divergem".
+- **Beyliks:** agora "mais de uma dezena".
+- **Mármara:** o principado fica "a poucos dias de cavalo do mar de Mármara".
+- **Números sem fonte:** foram removidos (aldeias, cavaleiros).
+- **"Nunca viu uma 
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/checagem_03.md", "content": "# Checagem do bloco 3 (M
+💬 Bloco 1 aprovado. Aguardo os blocos 2 e 3.
+💬 **APROVADO**
+
+As 11 correções da checagem anterior estão aplicadas no `bloco_02.json`:
+- O "Bósforo" saiu, e o casamento foi dito "por volta de 1346".
+- Çimpe (1352) vem antes da travessia de Süleyman Paşa, e Galípoli aparece como "primeira base realmente grande".
+- Os hospitais saíram, e a madrasa de Niceia ficou em 1331.
+- A frase sobre o principado agora diz "um dos mais fortes" e "o primeiro com base fixa na Europa".
+- A morte de Orhan é dada como data contestada (1360 a 1362).
+- O território cita Karesi e "uma faixa da Trácia" em volta de Galípoli.
+- A organização do governo (vizir, gover
+💬 Bloco 2 aprovado. Aguardo o bloco 3.
+💬 **APROVADO**
+
+O bloco 3 aplicou as 8 correções da rodada anterior:
+- A "litiça" saiu.
+- A origem de "Tamerlão" está certa: Timur quer dizer "ferro" e Timur-i Lenk é o "Coxo".
+- O império de Bayezid vai "até perto do alto Eufrates".
+- A frase sobre as conquistas nos Bálcãs foi corrigida (Bulgária, vassalos sérvios, pressão sobre Constantinopla).
+- A campanha de Timur em 1402 está redigida de forma precisa.
+- O fratricídio aparece como "um dos primeiros casos documentados", com "mandou executar".
+- O Interregno dura "cerca de onze anos".
+- Kosovo traz "pelo calendário da época".
+
+Não achei nenhu
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && P=canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su && python3 - <<E\nimport json\nfor n in (1,2,3):\n    
+❌ A here-document with an unquoted end marker can run commands of its own
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && P=canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su && python3 -c \"\nimport json,sys\nfor n in (1,2,3):\n
+❌ A variable in this command can't be checked before it runs
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && python3 -c \"\nimport json\np='canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_%02d.json'\n
+🔧 Agent {"subagent_type": "roteirista-longo-historia", "description": "Enxugar bloco 1", "prompt": "Em /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-co
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_01.json"}
+💬 Os três blocos passaram na checagem e estão marcados como `checado: true`. O validador reclamou do bloco 1, que ficou com 1636 palavras (máximo aceito: 1625). O roteirista está cortando só enchimento, sem mexer em fatos. Quando ele terminar, rodo o validador de novo.
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_01.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_01.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_01.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_01.json", "old_string": "
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_01.json", "old_string": "
+💬 Cortei cerca de 200 palavras de descrição e repetição no `bloco_01.json`, que deve ficar perto de 1430 (não contei de novo). Mantive os fatos, as ressalvas, a chamada de inscrição, curtir e comentar, a promessa sobre a fraqueza bizantina e `"checado": true`.
+🔧 Bash {"command": "python -m pipeline.longo validar canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su 2>&1 | tail -20"}
+💬 Escrevi e chequei os blocos 1, 2 e 3 do vídeo "Império Otomano: de Constantinopla aos sultões". Os três estão com `checado: true`, e `python -m pipeline.longo validar` retornou OK.
+
+- **Checagem:** o checador reprovou os três na primeira rodada. Voltei ao roteirista com as correções (volta 1 de 2) e na segunda rodada os três foram aprovados. As observações estão em `blocos/checagem_01.md`, `checagem_02.md` e `checagem_03.md`.
+- **Bloco 1:** depois da aprovação ele ficou com 1636 palavras, acima do máximo de 1625. O roteirista cortou cerca de 200 palavras de enchimento, sem mexer em fatos. Não 
+
+=== resultado: success | turnos 3 | 4s | erro=False
+O roteirista está escrevendo os blocos 1 a 3 em segundo plano. Aguardo o aviso de conclusão antes de chamar o checador.
+
+=== resultado: success | turnos 4 | 5s | erro=False
+Os três checadores estão trabalhando. Aguardo os resultados antes de marcar os blocos como checados.
+
+=== resultado: success | turnos 1 | 1s | erro=False
+Bloco 3 reprovado, então aguardo os outros dois checadores e volto ao roteirista com todas as correções de uma vez.
+
+=== resultado: success | turnos 1 | 0s | erro=False
+Ainda falta o checador do bloco 2. Aguardo.
+
+=== resultado: success | turnos 2 | 5s | erro=False
+O roteirista está aplicando as correções nos três blocos. Quando terminar, mando os blocos de volta ao checador.
+
+=== resultado: success | turnos 4 | 5s | erro=False
+Os três checadores estão relendo os blocos corrigidos. Aguardo os resultados.
+
+=== resultado: success | turnos 1 | 0s | erro=False
+Bloco 1 aprovado. Aguardo os blocos 2 e 3.
+
+=== resultado: success | turnos 1 | 0s | erro=False
+Bloco 2 aprovado. Aguardo o bloco 3.
+
+=== resultado: success | turnos 5 | 9s | erro=False
+Os três blocos passaram na checagem e estão marcados como `checado: true`. O validador reclamou do bloco 1, que ficou com 1636 palavras (máximo aceito: 1625). O roteirista está cortando só enchimento, sem mexer em fatos. Quando ele terminar, rodo o validador de novo.
+
+=== resultado: success | turnos 2 | 5s | erro=False
+Escrevi e chequei os blocos 1, 2 e 3 do vídeo "Império Otomano: de Constantinopla aos sultões". Os três estão com `checado: true`, e `python -m pipeline.longo validar` retornou OK.
+
+- **Checagem:** o checador reprovou os três na primeira rodada. Voltei ao roteirista com as correções (volta 1 de 2) e na segunda rodada os três foram aprovados. As observações estão em `blocos/checagem_01.md`, `checagem_02.md` e `checagem_03.md`.
+- **Bloco 1:** depois da aprovação ele ficou com 1636 palavras, acima do máximo de 1625. O roteirista cortou cerca de 200 palavras de enchimento, sem mexer em fatos. Não conferi os fatos desse bloco de novo depois do corte.
+- **Engajamento:** o bloco 1 tem o pedido de inscrição, like e comentário. As chamadas de meio e de fim ficam para os blocos 8 e 15. O roteirista avisou que a regra dele conflita com a regra do canal no CLAUDE.md, e eu mantive a regra do canal.
+- **Pendências opcionais:** o checador sugeriu três ajustes no bloco 3 e eu não apliquei nenhum. Um é trocar "O imperador Manuel até recuperou" por "Os bizantinos até recuperaram". Os outros dois são escrever "dizem que Timur desviou o rio" e trocar o "silêncio fresco" por um detalhe verificável.
+- **Fontes:** o checador não abriu as URLs de `fontes` ao vivo. Conferiu principalmente com conhecimento de referência e algumas buscas.
+- **Próximo passo:** faltam os blocos 4 a 15. Não fiz commit; os arquivos novos estão só no diretório de trabalho.
+codigo de saida: 0
