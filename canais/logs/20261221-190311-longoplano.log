@@ -1,0 +1,36 @@
+comando: /longo-plano canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su
+🔧 Bash {"command": "cd canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su && ls && cat estado.json && grep -n \"blocos\" /home/runner/work/escritorio-dark/escritorio-dark/pipeline/con
+🔧 Agent {"subagent_type": "roteirista-longo-historia", "description": "Planejar vídeo longo otomano", "prompt": "Etapa 1 (plano) do vídeo longo. Pasta: /home/runner/work/escritorio-dark/escritorio-dark/canais
+💬 O roteirista está montando o plano. Aguardo a conclusão para conferir os capítulos, o título e rodar a validação.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/estado.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/briefing.md"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/plano.json", "content": "{\n  \"titulo\": \"Império Otomano:
+💬 Escrevi o `plano.json` com os 15 capítulos, mas não pesquisei nada nem li o config e o `CONTRATO.md`. Montei o conteúdo de memória e segui o formato do prompt. Também não validei o JSON nem conferi o limite de 100 caracteres do título.
+
+Os fatos do plano (datas, batalhas, nomes) não têm fonte conferida. Na etapa dos blocos, o `checador` precisa verificá-los um a um. Os links de `fontes` também não foram abertos. Os capítulos 1, 2, 8, 9 e 12 trazem observações de debate historiográfico nos pontos.
+
+- **Título do YouTube:** "Império Otomano: 2h30 de História para Dormir, de Constantinopla aos Su
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && python -m pipeline.longo validar canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su; python -c \"\nimport j
+💬 O `plano.json` do vídeo longo sobre o Império Otomano passou na validação. Ele tem 15 capítulos, o que bate com `longos.blocos` do config, e o `titulo_youtube` tem 76 caracteres, dentro do limite de 100.
+
+O título é "Império Otomano: 2h30 de História para Dormir, de Constantinopla aos Sultões". O tema fica no nicho do Ouro & Império, em narrativa e curiosidades, sem enfoque de ENEM.
+
+O roteirista disse que montou o plano de memória, sem pesquisar e sem ler o config nem o `CONTRATO.md`. Isso quer dizer que:
+- **Fatos e fontes:** datas, batalhas e nomes dos capítulos não têm fonte conferida, e o
+
+=== resultado: success | turnos 3 | 5s | erro=False
+O roteirista está montando o plano. Aguardo a conclusão para conferir os capítulos, o título e rodar a validação.
+
+=== resultado: success | turnos 2 | 5s | erro=False
+O `plano.json` do vídeo longo sobre o Império Otomano passou na validação. Ele tem 15 capítulos, o que bate com `longos.blocos` do config, e o `titulo_youtube` tem 76 caracteres, dentro do limite de 100.
+
+O título é "Império Otomano: 2h30 de História para Dormir, de Constantinopla aos Sultões". O tema fica no nicho do Ouro & Império, em narrativa e curiosidades, sem enfoque de ENEM.
+
+O roteirista disse que montou o plano de memória, sem pesquisar e sem ler o config nem o `CONTRATO.md`. Isso quer dizer que:
+- **Fatos e fontes:** datas, batalhas e nomes dos capítulos não têm fonte conferida, e os links de `fontes` não foram abertos. O `checador` precisa verificar tudo na etapa dos blocos (`/longo-escrever`).
+- **Debates historiográficos:** os capítulos 1, 2, 8, 9 e 12 têm observações sobre pontos em disputa.
+
+Eu não li o conteúdo dos capítulos. Só conferi a contagem e o tamanho do título.
+
+Com o piloto automático ligado, o plano segue para a aprovação automática. O Miguel pode pedir ajustes ou cancelar pelo Telegram. Não alterei o `estado.json` nem fiz commit. Os dois arquivos de log em `canais/logs/` continuam sem rastreamento.
+codigo de saida: 0
