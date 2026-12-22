@@ -40,6 +40,7 @@ jobs:
         with:
           comando: /pautas ${{ steps.plano.outputs.pastas }}
           token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          gemini: ${{ secrets.GEMINI_API_KEY }}
 
       - name: Mandar as pautas
         if: steps.plano.outputs.pastas != ''

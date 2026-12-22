@@ -7,6 +7,10 @@ inputs:
   token:
     description: CLAUDE_CODE_OAUTH_TOKEN
     required: true
+  gemini:
+    description: GEMINI_API_KEY (skill /watch assiste vídeos do YouTube pelo Gemini)
+    required: false
+    default: ""
 runs:
   using: composite
   steps:
@@ -17,6 +21,8 @@ runs:
       env:
         CLAUDE_CODE_OAUTH_TOKEN: ${{ inputs.token }}
         COMANDO: ${{ inputs.comando }}
+        GEMINI_API_KEY: ${{ inputs.gemini }}
+        WATCH_ENGINE: gemini
       run: |
         npm install -g @anthropic-ai/claude-code >/dev/null 2>&1
         echo "▶ claude -p \"$COMANDO\""

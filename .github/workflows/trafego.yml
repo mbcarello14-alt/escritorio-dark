@@ -42,6 +42,7 @@ jobs:
         with:
           comando: /trafego
           token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          gemini: ${{ secrets.GEMINI_API_KEY }}
       - name: Aplicar decisões
         if: steps.coleta.outputs.trabalho == 'sim'
         run: python -m pipeline.trafego aplicar

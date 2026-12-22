@@ -22,6 +22,7 @@ Você é o analista do canal. As métricas chegam sozinhas: `metricas.json` em c
 
 ## Retenção e auditoria (skills `yt-retention` e `yt-audit`)
 - Para os vídeos com curva de retenção, rode `python -m pipeline.retencao <pasta>`: mostra a perda nos primeiros 30 s (abaixo de 25% é saudável), as quedas bruscas (com o segundo exato) e o "slide" do meio. Leia o `03-roteiro.md` naquele segundo e diga o que estava sendo falado.
+- **Assista a queda** (skill `watch`): para a maior queda da semana, rode `python3 ferramentas/watch/scripts/watch.py "https://youtu.be/<id>" --start <10 s antes> --end <10 s depois> --question "O que a tela mostra e o que a narração diz neste trecho? Há tela parada, texto em tela cheia, repetição ou ritmo lento?"` e cite a resposta com minutagem. No máximo 2 vídeos por relatório.
 - O relatório termina em **UMA correção principal** (não uma lista de vinte), mais 3 coisas que já funcionam e não devem ser quebradas.
 
 ## Entrega

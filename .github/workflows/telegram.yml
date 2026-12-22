@@ -40,6 +40,7 @@ jobs:
         with:
           comando: ${{ steps.bot.outputs.comando }}
           token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          gemini: ${{ secrets.GEMINI_API_KEY }}
 
       - name: Amostras de voz
         if: steps.bot.outputs.vozes != ''

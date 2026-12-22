@@ -55,6 +55,7 @@ jobs:
         with:
           comando: /reels ${{ steps.plano.outputs.pastas }}
           token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          gemini: ${{ secrets.GEMINI_API_KEY }}
 
       - name: Agente aplica o ajuste
         if: inputs.acao == 'ajustar'
@@ -62,6 +63,7 @@ jobs:
         with:
           comando: /reel-ajustar ${{ inputs.pasta }}
           token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          gemini: ${{ secrets.GEMINI_API_KEY }}
 
       - name: FFmpeg e navegador para a cena 3D
         if: inputs.acao != 'cancelar'

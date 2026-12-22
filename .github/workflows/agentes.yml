@@ -32,6 +32,7 @@ jobs:
         with:
           comando: ${{ inputs.comando }}
           token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          gemini: ${{ secrets.GEMINI_API_KEY }}
       - name: Entregar no Telegram
         id: entrega
         if: inputs.pos != ''

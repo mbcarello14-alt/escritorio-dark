@@ -58,6 +58,7 @@ jobs:
         with:
           comando: /relatorio
           token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          gemini: ${{ secrets.GEMINI_API_KEY }}
 
       - name: Mandar relatório
         if: steps.dia.outputs.relatorio == 'sim'
