@@ -91,12 +91,9 @@ jobs:
           WATCH_ENGINE: gemini
         run: |
           mkdir -p canais/logs
-          for modelo in gemini-3.7-flash gemini-2.5-flash; do
-          WATCH_GEMINI_MODEL=$modelo python3 ferramentas/watch/scripts/watch.py "$URL_VIDEO" --start 0:00 --end 0:30 \
+          python3 ferramentas/watch/assistir.py "$URL_VIDEO" --start 0:00 --end 0:30 \
             --question "Descreva em português o que a tela mostra e o que a narração diz nos primeiros 30 segundos, com minutagem. Há tela parada ou texto em tela cheia?" \
-            2>&1 | tee /tmp/w.log canais/logs/testar-watch-$(date -u +%Y%m%d-%H%M%S)-$modelo.log
-          grep -q "Unavailable evidence" /tmp/w.log || break
-          done
+            2>&1 | tee canais/logs/testar-watch-$(date -u +%Y%m%d-%H%M%S).log
       - name: Aplicar descrição e banner
         if: inputs.tarefa == 'branding'
         run: |

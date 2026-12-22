@@ -14,8 +14,10 @@ Os scripts ficam em `ferramentas/watch/scripts/` (na raiz do repositório). No G
 Separe o vídeo da pergunta e faça uma pergunta concreta, em português:
 
 ```bash
-python3 ferramentas/watch/scripts/watch.py "<URL do YouTube ou caminho .mp4>" --question "<pergunta>"
+python3 ferramentas/watch/assistir.py "<URL do YouTube ou caminho .mp4>" --question "<pergunta>"
 ```
+
+`assistir.py` chama o `scripts/watch.py` e, se o modelo principal do Gemini estiver sobrecarregado, tenta sozinho o modelo reserva.
 
 Opções úteis: `--start 0:00 --end 0:30` (só um trecho — ótimo para estudar os primeiros 30 s), `--engine local` (só se o Gemini falhar e houver yt-dlp e ffmpeg; nesse caso o relatório traz quadros e transcrição para você mesmo ler).
 
