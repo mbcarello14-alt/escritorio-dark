@@ -5,7 +5,7 @@ on:
       tarefa:
         description: "Tarefa"
         type: choice
-        options: [reenviar-longos, migrar-credenciais, renomear, reparar-publicacao, testar-visual, testar-voz, branding, links-autorizacao, link-painel, testar-watch, comparar-voz, recuperar-thumb, extrair-cenas, verificar-narracao]
+        options: [reenviar-longos, migrar-credenciais, renomear, reparar-publicacao, testar-visual, testar-voz, branding, links-autorizacao, link-painel, testar-watch, assistir, comparar-voz, recuperar-thumb, extrair-cenas, verificar-narracao]
       pasta:
         description: "Pasta do vídeo (reparar-publicacao) ou canais separados por espaço (branding)"
         required: false
@@ -94,6 +94,16 @@ jobs:
           python3 ferramentas/watch/assistir.py "$URL_VIDEO" --start 0:00 --end 0:30 \
             --question "Descreva em português o que a tela mostra e o que a narração diz nos primeiros 30 segundos, com minutagem. Há tela parada ou texto em tela cheia?" \
             2>&1 | tee canais/logs/testar-watch-$(date -u +%Y%m%d-%H%M%S).log
+      - name: Assistir um vídeo (pasta = "URL || pergunta")
+        if: inputs.tarefa == 'assistir'
+        env:
+          ENTRADA: ${{ inputs.pasta }}
+          WATCH_ENGINE: gemini
+        run: |
+          mkdir -p canais/logs
+          URL_VIDEO="${ENTRADA%%||*}"; PERGUNTA="${ENTRADA#*||}"
+          python3 ferramentas/watch/assistir.py "$(echo $URL_VIDEO)" --question "$PERGUNTA" \
+            2>&1 | tee canais/logs/assistir-$(date -u +%Y%m%d-%H%M%S).log
       - name: Aplicar descrição e banner
         if: inputs.tarefa == 'branding'
         run: |
