@@ -71,6 +71,10 @@ Para a ideia escolhida:
 4. **Personagens** e o papel de cada um.
 5. **Controvérsias** — onde as fontes discordam.
 6. **Detalhes pouco conhecidos** que viram gancho ou virada no roteiro.
-7. **Material visual disponível:** imagens de domínio público, mapas, documentos, arquivos (com link e licença).
+7. **Material visual disponível:** imagens de domínio público, mapas, documentos, arquivos (com link e licença). Para os documentários, priorize **documentos e recortes de jornal da época** (fichas, cartas, manchetes) — eles viram cena com movimento.
+8. **Paradoxos (para a abertura em mosaico):** 3 a 5 fatos verdadeiros e contraditórios sobre o tema ou personagem, cada um com fonte e com o "porquê" que o resolve.
+9. **Mitos a derrubar:** 1 ou 2 histórias populares que não se sustentam, com a fonte que as desmente.
+10. **Fio condutor:** 2 candidatos a detalhe simbólico que aparece no começo e volta no fim com outro sentido (um objeto, desenho, lugar, frase, hábito).
+11. **Detalhes humanos:** pelo menos 1 por fase da história (rotina, gostos, contradições), com fonte.
 
 Paráfrase sempre; não copie parágrafos das fontes.

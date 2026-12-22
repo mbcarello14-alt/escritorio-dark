@@ -16,7 +16,11 @@ A referência do Miguel é o canal Bays Talks: **uma imagem em tela cheia o temp
 - Uma ideia visual por cena, e o visual troca em toda cena. Nunca repita a mesma imagem.
 
 ## Documentário de ~40 min (`"formato": "documentario"` no estado.json)
-Vídeo grande: use cenas de 4 a 8 segundos (menos cortes que o normal, para caber no tempo de montagem), ~20% `mapa_animado`, ~20% `cena_animada`, o resto `ilustracao`/`imagem` com elemento vivo; até ~150 ilustrações de IA (acima disso, imagens de arquivo). O primeiro minuto segue o ritmo de trailer.
+Vídeo grande: use cenas de 4 a 8 segundos (menos cortes que o normal, para caber no tempo de montagem), com as mesmas metas de animação dos outros vídeos (o validador cobra: 60% animado, 40% `cena_animada`); até ~150 ilustrações de IA (acima disso, imagens de arquivo). O primeiro minuto segue o ritmo de trailer.
+- **Cartela de lugar e tempo** (referência de 22/12): na 1ª cena de cada capítulo, `titulo_inferior` com lugar e data no formato "Viena · outubro de 1907" (sem `pequeno`), sobre um `mapa_animado` com `camera_para` no lugar ou uma ilustração do lugar. É o que orienta o espectador numa história longa.
+- **Documentos da época** (fichas, cartas, manchetes, certidões) citados na narração viram `imagem` com `busca` específica ("Vienna Academy of Fine Arts rejection list 1907"), `movimento` lento e `particulas: poeira` — o espectador vê a prova.
+- **Fio condutor:** o objeto ou detalhe simbólico que o roteiro repete no começo e no fim usa a **mesma `cena` de ilustração** nas duas vezes (com movimento oposto), para o espectador reconhecer na hora.
+- **Paradoxos da abertura:** um visual diferente e forte para cada paradoxo (corte a cada frase), com `impacto` no último.
 
 ## Vídeo SUPER TRUNFO (`"super_trunfo": true` no estado.json)
 É a aposta do canal para estourar: capriche no máximo.

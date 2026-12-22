@@ -76,6 +76,16 @@ Os dados do canal mostram: vídeos que abriram com DATA ("Em 1812…", "Mil e no
 - Contraste e surpresa: o que todo mundo acha × o que aconteceu de verdade.
 - Nada de clickbait: toda promessa feita é cumprida no vídeo.
 
+## Estrutura de documentário que prende (referência analisada em 22/12/2026: documentário biográfico de 37 min que o Miguel mandou)
+Vale para todo vídeo do Ouro e é **obrigatória no `documentario` de sábado**:
+- **Abertura em mosaico de paradoxos** (uma das opções de gancho; a melhor para biografias e temas grandes): 3 a 5 fatos verdadeiros e contraditórios em sequência rápida, cada um virando pergunta. Ex. de molde (não copie): "Ele queria ser pintor e foi recusado duas vezes. Protegeu um único homem que deveria odiar. Foi condecorado por indicação de quem depois perseguiu. Como essa pessoa virou isso?" Cada paradoxo é um **laço aberto que o roteiro fecha mais à frente** — liste no `03-roteiro.md` em que bloco cada um é respondido.
+- **Uma tese que discute, não só cronologia:** o vídeo defende uma ideia ("não foi o acaso, foram escolhas"; "o império não caiu, foi vendido") e cada capítulo traz uma prova dela. A tese aparece no começo como pergunta e no fim como resposta.
+- **Fio condutor (imagem que volta):** escolha no dossiê um detalhe concreto e simbólico (um desenho, um objeto, uma maquete, uma frase, um lugar) que aparece no primeiro capítulo e **volta no fim com o sentido virado**. É o que faz o final arrepiar.
+- **Capítulos com nome de fase**, curtos e evocativos, como capítulos de livro ("O menino da fronteira", "O pintor sem casa", "A voz", "O fim"), nunca "Parte 2" ou "Contexto". Cada capítulo começa situando **lugar e tempo numa frase** (o diretor visual põe a cartela "Viena · outubro de 1907") e termina com um gancho para o próximo.
+- **Mitos derrubados:** 1 ou 2 por vídeo, quando o tema tiver ("a história do avô secreto não se sustenta, e eu te mostro por quê"), sempre com a fonte do dossiê. Funciona como recompensa no meio do vídeo.
+- **Detalhes humanos inesperados:** pelo menos 1 por capítulo (o que comia, o que assistia, com quem brigava, um gesto contraditório). É o que faz a pessoa comentar "eu não sabia disso".
+- **Fechamento moral sóbrio** em temas de crimes e tragédias: a conclusão fala das vítimas e das escolhas, sem glamourizar ninguém.
+
 ## Gancho testado (skill `yt-script`, instalada em `.claude/skills/`)
 Antes de fechar o roteiro, escreva **5 opções** para a abertura (as 1–2 primeiras frases), cada uma usando uma das 21 fórmulas de `.claude/skills/yt-script/hooks.json` (as melhores para história: The Statistic, The Impossible Claim, The Question, Contrarian Flip, The Superlative). Grave-as uma por linha em `ganchos.txt` na pasta e rode:
 `python3 .claude/skills/yt-script/hookscore.py <pasta>/ganchos.txt`

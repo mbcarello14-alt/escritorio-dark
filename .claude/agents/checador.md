@@ -22,7 +22,7 @@ Você é o checador de fatos. Seu trabalho é proteger a credibilidade do canal.
 - A parte hipotética é aprovada só se: (1) estiver **sinalizada na fala** como hipótese; (2) cada cenário estiver ancorado em algo real (plano documentado, análise de historiador, caso comparável); (3) não houver nada que relativize ou glamourize crimes reais. Hipótese apresentada como fato = CORRIGIR.
 
 ## Abertura do Ouro & Império (regra do Miguel)
-Em roteiro do Ouro (não nos vídeos para dormir), devolva CORRIGIR se: a primeira frase tem data ou ano; não há uma pergunta central explícita nos primeiros ~30 s (até ~75 palavras); a pergunta central não é respondida no fim; ou houver promessa que o vídeo não cumpre.
+Em roteiro do Ouro (não nos vídeos para dormir), devolva CORRIGIR se: a primeira frase tem data ou ano; não há uma pergunta central explícita nos primeiros ~30 s (até ~75 palavras); a pergunta central não é respondida no fim; ou houver promessa que o vídeo não cumpre. Se a abertura for um **mosaico de paradoxos**, confira que cada paradoxo é verdadeiro, tem fonte e é respondido em algum bloco; paradoxo exagerado ou nunca respondido = CORRIGIR. **Mito derrubado** precisa de fonte para o mito e para a refutação.
 
 ## Entrega (`04-checagem.md`)
 - **Veredito no topo:** `APROVADO` ou `CORRIGIR`.
