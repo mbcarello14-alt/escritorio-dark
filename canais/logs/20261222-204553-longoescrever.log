@@ -1,0 +1,137 @@
+comando: /longo-escrever canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su 3
+🔧 Bash {"command": "cd \"canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su\" && ls . blocos && cat estado.json plano.json; cat /home/runner/work/escritorio-dark/escritorio-dark/.clau
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark; D=canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su; python3 -c \"\nimport json,glob\nfor f in sorted(glob.g
+❌ A variable in this command can't be checked before it runs
+🔧 Bash {"command": "python3 -I -c \"\nimport json,glob\nfor f in sorted(glob.glob('blocos/bloco_*.json')):\n    j=json.load(open(f));print(f,j.get('checado'),len(j.get('texto','').split()),list(j))\n\"; cat 
+🔧 Agent {"description": "Escrever blocos 13 a 15", "subagent_type": "roteirista-longo-historia", "run_in_background": false, "prompt": "/longo-escrever, etapa 2 (escrever blocos). Raiz do repo: /home/runner/w
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/plano.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/estado.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_12.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_11.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_10.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_01.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_08.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_09.json"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Ottoman_coffeehouse", "prompt": "All facts: first coffeehouses in Istanbul (date, founders Hakam and Shams, Peçevi), activities, storytellers, Karagöz, bans (Mur
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/History_of_coffee", "prompt": "Facts on origin in Yemen Sufis, Kaldi legend, arrival in Ottoman Istanbul, bans, spread to Europe, Vienna legend."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Grand_Bazaar,_Istanbul", "prompt": "Facts: number of streets, shops, bedesten, gates, guilds, how merchants traded, deposits of valuables, opening/closing hours,
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Turkish_bath", "prompt": "Facts: structure of rooms, attendant tellak, kese, clogs, pestemal, women's use, social functions, bridal bath."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Spice_Bazaar", "prompt": "Construction date, name Egyptian bazaar, why, funded, goods."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Caravanserai", "prompt": "Description, layout, spacing distance, what travellers got, Ottoman caravanserais and hans."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Karagöz_and_Hacivat", "prompt": "Characters, origin legend (Bursa mosque workers), puppets material, lamp, screen, Ramadan, single puppeteer."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Meddah", "prompt": "How meddah performed: props (handkerchief, stick), coffeehouses, imitating voices, stopping at suspense."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Battle_of_Vienna", "prompt": "Dates of siege 1683, commanders Kara Mustafa, Starhemberg, John III Sobieski, outcome, fate of Kara Mustafa, coffee and croissant l
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Treaty_of_Karlowitz", "prompt": "Date, place, negotiations details (tent/building with several doors, round table), mediators, territorial terms."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Tulip_Era", "prompt": "Dates, Ahmed III, Ibrahim Pasha, tulip gardens, festivals, turtles with candles, printing press, end by Patrona Halil, historiographic deb
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Ibrahim_Muteferrika", "prompt": "Origin, printing press date, first book, number of titles, maps."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Lady_Mary_Wortley_Montagu", "prompt": "Time in Constantinople, letters, variolation observed, women's bath letter, her children inoculated."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Tanzimat", "prompt": "Edict of Gülhane 1839 contents, Abdulmejid, Reshid Pasha, reforms: equality, telegraph, post, schools, first constitution 1876."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Abolition_of_the_Ottoman_sultanate", "prompt": "Date 1 November 1922, Mehmed VI departure 17 November, British ship Malaya, Sanremo, death 1926, Abdulmejid II ca
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Mehmed_VI", "prompt": "Departure from Constantinople, exile, death in Sanremo, burial in Damascus, date."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/T%C3%BCnel", "prompt": "Opening date, length, significance."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Dolmabah%C3%A7e_Palace", "prompt": "Construction dates, sultan, when court moved, Ataturk death, clocks stopped."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Patrona_Halil", "prompt": "Who was he, revolt 1730, fate of Ibrahim Pasha and Ahmed III."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/%C3%87emberlita%C5%9F_Hamam%C4%B1", "prompt": "Construction year, patron, architect, rooms, central heated marble stone, domes with glass."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Koza_Han", "prompt": "Year built, patron, silk cocoon trade, meaning of name, courtyard features."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Armenian_genocide", "prompt": "Lead summary: years, scale estimate, scholarly recognition, Turkey's position."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Ottoman_Empire", "prompt": "Entry into World War I date and allies, Armistice of Mudros, occupation of Istanbul, Turkish War of Independence, Ankara."}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_13.json", "content": "{\n \"n\": 13,\n \"capitu
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_14.json", "content": "{\n \"n\": 14,\n \"capitu
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_15.json", "content": "{\n \"n\": 15,\n \"capitu
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_15.json", "old_string": "
+🔧 Grep {"pattern": "(?i)inscri|engajamento|chamada", "path": "/home/runner/work/escritorio-dark/escritorio-dark/.claude", "glob": "*longo*", "output_mode": "content"}
+🔧 Agent {"description": "Checar bloco 13", "subagent_type": "checador", "run_in_background": false, "prompt": "Cheque os fatos do campo \"texto\" de /home/runner/work/escritorio-dark/escritorio-dark/canais/hi
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_13.json"}
+🔧 Agent {"description": "Checar bloco 14", "subagent_type": "checador", "run_in_background": false, "prompt": "Cheque os fatos do campo \"texto\" de /home/runner/work/escritorio-dark/escritorio-dark/canais/hi
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Ottoman_coffeehouse", "prompt": "Quote all dates, first coffeehouse (Tahtakale, merchants, chronicler), bans (Murad IV 1633), newspapers/news reading, meddah, Ka
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_14.json"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/History_of_coffee", "prompt": "Quote Yemen Sufi use, Kaldi legend first written, Istanbul first coffeehouse, Ottoman bans."}
+🔧 Agent {"description": "Checar bloco 15", "subagent_type": "checador", "run_in_background": false, "prompt": "Cheque os fatos do campo \"texto\" de /home/runner/work/escritorio-dark/escritorio-dark/canais/hi
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Meddah", "prompt": "Quote description of performance: solo, props handkerchief, stick, voices, animals, audience."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Battle_of_Vienna", "prompt": "Siege dates, commanders (Starhemberg, Sobieski), battle date, Kara Mustafa execution place and date, duration."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Karag%C3%B6z_and_Hacivat", "prompt": "Quote Ramadan performances, lamp, screen, leather figures, single puppeteer (assistants?), characters."}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_15.json"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Treaty_of_Karlowitz", "prompt": "Location, negotiation duration, mediators, signing date, territorial gains of Habsburg, Poland, Venice."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Grand_Bazaar,_Istanbul", "prompt": "Quote: origin by Mehmed II, Evliya Celebi number of shops and year, merchant platform and cupboard, no advertising, guilds, g
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Spice_Bazaar", "prompt": "Quote construction date, fire 1660, Turhan Hatice, Egypt revenues name, New Mosque rents."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Tulip_Era", "prompt": "Quote: dates, name origin, admiral with tulip varieties (44?), Sadabad palace description, canal marble, damage in 1730 revolt, printing p
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/T%C3%BCnel", "prompt": "Opening date, length, is it among the oldest underground railways, route."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Caravanserai", "prompt": "Quote: architecture single portal, courtyard, spacing a day's journey, urban han."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Ibrahim_Muteferrika", "prompt": "Birth, origin, conversion, press, first book date and content, volumes, first Muslim-run Arabic type press."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Tanzimat", "prompt": "Edict of Gülhane date, where read, who drafted, promises; 1856 edict; post office, telegraph, ministry of education."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Koza_Han", "prompt": "Quote construction dates, silk cocoons, mescit on pillars and reason."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Lady_Mary_Wortley_Montagu", "prompt": "Did she have smallpox before Turkey; who performed inoculation (old women), method; son inoculated, who performed it; Sofi
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Dolmabah%C3%A7e_Palace", "prompt": "Year the sultan moved; Atatürk death time, clocks stopped at 9:05 — are they still? Which room."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Turkish_bath", "prompt": "Quote rooms, navel stone, kese, wooden clogs, women's social functions, mothers choosing brides, separate sections."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Patrona_Halil", "prompt": "Occupation (janissary, bath attendant), 1730 revolt, what happened to grand vizier Ibrahim Pasha, Ahmed III abdication, Patrona death.
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Armenian_genocide", "prompt": "Death toll estimates, scholarly consensus, Turkey position, when deportations happened, role of Ottoman government."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/%C3%87emberlita%C5%9F_Hamam%C4%B1", "prompt": "Quote date, patron Nurbanu, architect Sinan attribution, still operating."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Mehmed_VI", "prompt": "Date of departure, ship, death year and place, burial place."}
+🔧 WebSearch {"query": "1730 Patrona Halil revolt Grand Vizier Nevşehirli Ibrahim Pasha strangled body handed to rebels Sadabad palaces destroyed or spared", "mode": "standard"}
+🔧 WebSearch {"query": "Ottoman admiral developed 44 tulip varieties Tulip Era", "mode": "standard"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Abolition_of_the_Ottoman_sultanate", "prompt": "Date of abolition and by whom."}
+🔧 WebSearch {"query": "Dolmabahçe Palace Atatürk room clock 9:05 clocks restored to normal time museum today", "mode": "standard"}
+🔧 WebSearch {"query": "Abdul Hamid II 1876 constitution suspended 1878 parliament; Mustafa Kemal Pasha rank 1919 Anatolia Ankara capital 13 October 1923", "mode": "standard"}
+🔧 WebSearch {"query": "Sadabad palace Kağıthane 1730 Patrona Halil rebels damaged pavilions gardens Mahmud I restored", "mode": "extended"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/G%C3%BClhane_Park", "prompt": "Was the 1839 Edict of Gülhane read in this park? Meaning of the name."}
+🔧 WebSearch {"query": "Ottoman decline thesis historians rejected transformation after 1699 Karlowitz historiography; \"Lale Devri\" term popularized Ahmed Refik 1913", "mode": "standard"}
+🔧 WebSearch {"query": "Gülhane Hatt-ı Şerif 3 November 1839 read aloud by Mustafa Reshid Pasha in the Gülhane garden of Topkapi", "mode": "standard"}
+🔧 WebSearch {"query": "Lady Mary Wortley Montagu son inoculated 1718 old Greek woman needle Maitland", "mode": "standard"}
+🔧 WebSearch {"query": "Mehmed VI left Constantinople 17 November 1922 aboard HMS Malaya", "mode": "standard"}
+🔧 WebSearch {"query": "Mustafa Kemal Pasha brigadier general 1919 resistance Anatolia; Ankara declared capital 13 October 1923; Republic 29 October 1923", "mode": "standard"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_12.json"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Ottoman_Empire", "prompt": "Entry into World War I in 1914 alliance with Germany; 1876 constitution suspension; famine; partition; Republic 29 October 1923; cali
+🔧 WebSearch {"query": "Koza Han Bursa mescit raised on pillars above şadırvan fountain courtyard, animals second courtyard stables", "mode": "standard"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_14.json"}
+🔧 WebSearch {"query": "Ottoman coffeehouses before: taverns meyhane, boza houses, barbershops public socializing Istanbul 16th century Hattox", "mode": "standard"}
+🔧 WebSearch {"query": "Murad IV 1633 coffeehouses closed ban lasted until when reopened Istanbul", "mode": "standard"}
+🔧 WebSearch {"query": "\"Tulip Era\" name popularized Ahmed Refik 1913 book \"Lale Devri\" label criticized historians", "mode": "standard"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_6.json"}
+❌ File does not exist. Note: your current working directory is /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_7.json"}
+❌ File does not exist. Note: your current working directory is /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_06.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_07.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/bloco_08.json"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/checagem_14.md", "content": "# Checagem do bloco 14: 
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/checagem_13.md", "content": "# Checagem do bloco 13: 
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos/checagem_15.md", "content": "# Checagem do bloco 15: 
+💬 Os três blocos foram escritos e checados. Agora estou aplicando as correções e rodando a validação.
+🔧 Bash {"command": "cat > /tmp/fix.py <<'EOF'\nimport json\ndef edit(n, subs, drop=None, src=()):\n    p=f'blocos/bloco_{n}.json'; j=json.load(open(p)); t=j['texto']\n    for a,b in subs:\n        print(n, t
+❌ Commands that change directories and write via output redirection require explicit approval to ensure paths are evaluated correctly. For security, Claude Code cannot automatically determine the final working directory when 'cd' is used in compound commands.
+🔧 Write {"file_path": "/tmp/fix_blocos.py", "content": "import json\n\nD = '/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos'
+🔧 Bash {"command": "python3 -I /tmp/fix_blocos.py"}
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && python -m pipeline.longo validar canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su"}
+❌ Exit code 1
+Corrija:
+- bloco_14.json: 919 palavras (alvo 1250, aceito 937–1625)
+🔧 Grep {"pattern": "Ancara|Ankara", "path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos", "glob": "bloco_*.json", "out
+💬 O bloco 14 ficou 18 palavras abaixo do mínimo. Vou completá-lo com um trecho só de ambientação, sem fatos novos, e padronizar "Ancara", a grafia em português.
+🔧 Write {"file_path": "/tmp/fix_blocos2.py", "content": "import json\n\nD = '/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/blocos
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && python3 -I /tmp/fix_blocos2.py && python -m pipeline.longo validar canais/historia/longos/2026-12-21-imperio-otomano-de-constantino
+❌ This command changes directory before running a version-control command, which can pick up untrusted hooks or repository configuration from the target directory. Approve only if you trust it.
+🔧 Bash {"command": "python3 -I /tmp/fix_blocos2.py"}
+🔧 Bash {"command": "python -m pipeline.longo validar canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su"}
+❌ Exit code 1
+/opt/hostedtoolcache/Python/3.12.16/x64/bin/python: Error while finding module specification for 'pipeline.longo' (ModuleNotFoundError: No module named 'pipeline')
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && python -m pipeline.longo validar canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su"}
+💬 Os três últimos blocos (13, 14 e 15) do vídeo do Império Otomano estão escritos, checados e marcados como `checado`. Com isso os 15 blocos estão prontos, e `pipeline.longo validar` passou.
+
+- **Bloco 13, mercados, cafés e banhos:** o checador pediu uma correção obrigatória, sobre o que havia embaixo da mesquitinha do Koza Han. Apliquei a correção e duas das opcionais.
+- **Bloco 14, Viena, Karlowitz e tulipas:** aprovado. Apliquei as duas sugestões. Como ficou 18 palavras abaixo do mínimo, acrescentei um trecho curto de ambientação, sem fatos novos, que não passou pelo checador.
+- **Bloco 15, o
+
+=== resultado: success | turnos 19 | 239s | erro=False
+Os três últimos blocos (13, 14 e 15) do vídeo do Império Otomano estão escritos, checados e marcados como `checado`. Com isso os 15 blocos estão prontos, e `pipeline.longo validar` passou.
+
+- **Bloco 13, mercados, cafés e banhos:** o checador pediu uma correção obrigatória, sobre o que havia embaixo da mesquitinha do Koza Han. Apliquei a correção e duas das opcionais.
+- **Bloco 14, Viena, Karlowitz e tulipas:** aprovado. Apliquei as duas sugestões. Como ficou 18 palavras abaixo do mínimo, acrescentei um trecho curto de ambientação, sem fatos novos, que não passou pelo checador.
+- **Bloco 15, o último sultão:** aprovado. Padronizei a grafia "Ancara".
+
+Duas escolhas que você pode querer mudar:
+
+- **Chamada no fim:** tirei o convite de like e inscrição do último bloco. O roteirista de longos manda pedir só no começo, para o vídeo terminar em silêncio. O `CLAUDE.md` pede no começo, meio e fim, então me avise se essa regra também deve valer para os vídeos de dormir.
+- **Genocídio armênio:** o bloco 15 tem um parágrafo sóbrio sobre o tema, que não estava no plano. Ele registra o consenso dos historiadores fora da Turquia e a rejeição do termo pelo governo turco. Mantive porque contar o fim do império sem isso seria uma omissão séria.
+
+As observações do checador estão em `blocos/checagem_13.md` a `checagem_15.md`. Não fiz commit nem push.
+codigo de saida: 0
