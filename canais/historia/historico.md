@@ -179,6 +179,9 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 ### 2026-12-22
 - Depois do Natal, voltar a um longo de virada ligada ao Brasil (ex.: o que a Guerra do Paraguai mudou no país), com pergunta de contraste no título: os longos de 09 a 13/12 sobre o Brasil na guerra fizeram 27 a 62 views, contra 4 a 6 dos de Natal de 16 e 18/12; checar fontes antes.
 
+### 2026-12-23
+- Longo em formato "e se" sobre a Revolução Pernambucana de 1817 (o Nordeste poderia ter virado outro país?), aproveitando a boa largada do longo de Dom João (34 views em 46h); checar fontes antes.
+
 ## Padrões (após 6 longos com dados, 23/11)
 
 **Funcionando**
