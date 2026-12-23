@@ -1,0 +1,164 @@
+{
+  "canal": "historia",
+  "formato": "construcao",
+  "titulo": "Metade do trabalho ficou escondida. O que é isso? 🧱",
+  "descricao": "Passo a passo de uma obra erguida no alto de uma montanha: alicerce e drenagem, terraços, água por gravidade e granito encaixado sem argamassa. A obra: Machu Picchu, no Peru.",
+  "hashtags": ["#historia", "#curiosidades", "#engenharia"],
+  "legenda_reels": "Metade do esforço, ou mais, ficou debaixo da terra. Adivinha a obra antes do fim? Comenta MACHU! #historia #curiosidades #engenharia",
+  "isca": "Comenta MACHU",
+  "cenario": {"ceu": "#9ad0f5", "chao": "#5f8f4e", "cidade": false, "arvores": 3, "nuvens": true, "sol": true},
+  "camera": {"pos": [0, 7, 16], "olha": [0, 1.8, 0]},
+  "objetos": [
+    {"id": "solo", "tipo": "terreno", "pos": [0, 0, 0], "tam": [8, 8], "cor": "#8a6a48", "oculto": true},
+    {"id": "r1", "tipo": "cubo", "pos": [-2.2, 0, 0.3], "tam": [0.8, 0.45, 0.7], "cor": "#e6e2d6", "rot": 20, "oculto": true},
+    {"id": "r2", "tipo": "cubo", "pos": [-0.7, 0, -0.4], "tam": [0.9, 0.55, 0.8], "cor": "#d8d3c6", "rot": -15, "oculto": true},
+    {"id": "r3", "tipo": "cubo", "pos": [0.8, 0, 0.2], "tam": [0.8, 0.5, 0.7], "cor": "#e6e2d6", "rot": 35, "oculto": true},
+    {"id": "r4", "tipo": "cubo", "pos": [2.2, 0, -0.5], "tam": [0.9, 0.45, 0.8], "cor": "#d8d3c6", "rot": -30, "oculto": true},
+    {"id": "base", "tipo": "cubo", "pos": [0, 0, -1.15], "tam": [6, 1.3, 4], "cor": "#8f8b80", "oculto": true},
+    {"id": "op1", "tipo": "boneco", "pos": [-2.4, 0, 3], "escala": 0.45, "cor": "#b3122e", "oculto": true},
+    {"id": "op2", "tipo": "boneco", "pos": [2.4, 0, 3], "escala": 0.45, "cor": "#d9822b", "oculto": true},
+
+    {"id": "t1", "tipo": "cubo", "pos": [0, 0, 2.3], "tam": [6, 0.4, 0.9], "cor": "#b9b4a6", "oculto": true},
+    {"id": "t2", "tipo": "cubo", "pos": [0, 0, 1.35], "tam": [6, 0.85, 0.95], "cor": "#aca798", "oculto": true},
+    {"id": "v1", "tipo": "cubo", "pos": [0, 0.4, 2.3], "tam": [6, 0.14, 0.9], "cor": "#6fae4a", "oculto": true},
+    {"id": "v2", "tipo": "cubo", "pos": [0, 0.85, 1.35], "tam": [6, 0.14, 0.95], "cor": "#7cbb52", "oculto": true},
+    {"id": "v3", "tipo": "cubo", "pos": [0, 1.3, -1.15], "tam": [6, 0.14, 4], "cor": "#86c25c", "oculto": true},
+    {"id": "g1", "tipo": "esfera", "pos": [-2, 4.6, 2.3], "tam": 0.18, "cor": "#4aa3e0", "oculto": true},
+    {"id": "g2", "tipo": "esfera", "pos": [-0.7, 5.2, 1.4], "tam": 0.18, "cor": "#4aa3e0", "oculto": true},
+    {"id": "g3", "tipo": "esfera", "pos": [0.7, 4.8, 2.3], "tam": 0.18, "cor": "#4aa3e0", "oculto": true},
+    {"id": "g4", "tipo": "esfera", "pos": [2, 5.4, 1.4], "tam": 0.18, "cor": "#4aa3e0", "oculto": true},
+    {"id": "chuva", "tipo": "numero", "valor": 0, "sufixo": " mm de chuva", "casas": 0, "cor": "#ffffff", "tam": 0.9, "pos": [0, 0.76], "oculto": true},
+
+    {"id": "nasc", "tipo": "esfera", "pos": [-2.65, 1.44, -2.9], "tam": 0.6, "cor": "#3f8fc4", "oculto": true},
+    {"id": "canal", "tipo": "agua", "pos": [-2.65, 1.47, -1.05], "tam": [0.35, 3.7], "cor": "#3f8fc4", "oculto": true},
+    {"id": "fo1", "tipo": "cubo", "pos": [-2.65, 1.44, 0.65], "tam": [0.5, 0.25, 0.35], "cor": "#3f8fc4", "oculto": true},
+    {"id": "fo2", "tipo": "cubo", "pos": [-2.65, 0.99, 1.55], "tam": [0.5, 0.25, 0.35], "cor": "#4aa3e0", "oculto": true},
+    {"id": "fo3", "tipo": "cubo", "pos": [-2.65, 0.54, 2.45], "tam": [0.5, 0.25, 0.35], "cor": "#3f8fc4", "oculto": true},
+    {"id": "fontes", "tipo": "numero", "valor": 0, "sufixo": " fontes", "casas": 0, "cor": "#ffffff", "tam": 1.1, "pos": [0, 0.76], "oculto": true},
+
+    {"id": "a_f", "tipo": "parede", "pos": [-1.2, 1.44, -0.35], "tam": [1.6, 0.9, 0.18], "cor": "#d9d4c4", "oculto": true},
+    {"id": "a_t", "tipo": "parede", "pos": [-1.2, 1.44, -1.35], "tam": [1.6, 0.9, 0.18], "cor": "#c9c4b4", "oculto": true},
+    {"id": "a_e", "tipo": "parede", "pos": [-1.92, 1.44, -0.85], "tam": [1.0, 0.9, 0.18], "rot": 90, "cor": "#cfcaba", "oculto": true},
+    {"id": "a_d", "tipo": "parede", "pos": [-0.48, 1.44, -0.85], "tam": [1.0, 0.9, 0.18], "rot": 90, "cor": "#cfcaba", "oculto": true},
+    {"id": "b_f", "tipo": "parede", "pos": [1.3, 1.44, -0.65], "tam": [1.6, 0.9, 0.18], "cor": "#d9d4c4", "oculto": true},
+    {"id": "b_t", "tipo": "parede", "pos": [1.3, 1.44, -1.65], "tam": [1.6, 0.9, 0.18], "cor": "#c9c4b4", "oculto": true},
+    {"id": "b_e", "tipo": "parede", "pos": [0.58, 1.44, -1.15], "tam": [1.0, 0.9, 0.18], "rot": 90, "cor": "#cfcaba", "oculto": true},
+    {"id": "b_d", "tipo": "parede", "pos": [2.02, 1.44, -1.15], "tam": [1.0, 0.9, 0.18], "rot": 90, "cor": "#cfcaba", "oculto": true},
+
+    {"id": "pa1", "tipo": "cubo", "pos": [-1.2, 1.44, -0.24], "tam": [0.46, 0.34, 0.06], "cor": "#3a2a1a", "oculto": true},
+    {"id": "pa2", "tipo": "cubo", "pos": [-1.2, 1.78, -0.24], "tam": [0.3, 0.32, 0.06], "cor": "#3a2a1a", "oculto": true},
+    {"id": "pb1", "tipo": "cubo", "pos": [1.3, 1.44, -0.54], "tam": [0.46, 0.34, 0.06], "cor": "#3a2a1a", "oculto": true},
+    {"id": "pb2", "tipo": "cubo", "pos": [1.3, 1.78, -0.54], "tam": [0.3, 0.32, 0.06], "cor": "#3a2a1a", "oculto": true},
+
+    {"id": "teto_a", "tipo": "telhado", "pos": [-1.2, 2.34, -0.85], "tam": [1.8, 0.85, 1.3], "cor": "#c9a14a", "oculto": true},
+    {"id": "teto_b", "tipo": "telhado", "pos": [1.3, 2.34, -1.15], "tam": [1.8, 0.85, 1.3], "cor": "#b8913f", "oculto": true},
+    {"id": "pico", "tipo": "cone", "pos": [0.5, 0, -4], "tam": [3.2, 6.6], "lados": 7, "cor": "#3f6e45", "oculto": true},
+    {"id": "pico2", "tipo": "cone", "pos": [-2.2, 0, -4], "tam": [2.6, 4.4], "lados": 7, "cor": "#4c7f4f", "oculto": true}
+  ],
+  "falas": [
+    {
+      "texto": "Primeiro, no alto da montanha, ponha metade do esforço, ou mais, debaixo da terra. Pronto, agora você tem um alicerce.",
+      "pronto": "um alicerce",
+      "acoes": [
+        {"t": 0.0, "acao": "orbitar", "centro": [0, 1.3, 0], "raio": 17, "altura": 6.5, "de": -28, "ate": -12, "dur": 8},
+        {"t": 0.1, "alvo": "solo", "acao": "construir", "modo": "cresce", "som": "whoosh"},
+        {"t": 0.5, "alvo": "op1", "acao": "aparecer", "som": "pop"},
+        {"t": 1.0, "alvo": "r1", "acao": "construir", "modo": "cai", "som": "pop"},
+        {"t": 1.6, "alvo": "r2", "acao": "construir", "modo": "cai", "som": "pop"},
+        {"t": 2.2, "alvo": "r3", "acao": "construir", "modo": "cai", "som": "pop"},
+        {"t": 2.8, "alvo": "r4", "acao": "construir", "modo": "cai", "som": "pop"},
+        {"t": 3.5, "alvo": "op2", "acao": "aparecer", "som": "pop"},
+        {"t": 4.3, "alvo": "base", "acao": "construir", "modo": "sobe", "som": "boom"},
+        {"t": 4.4, "acao": "tremer", "forca": 0.3},
+        {"t": 6.0, "alvo": "op1", "acao": "pular", "altura": 0.8}
+      ]
+    },
+    {
+      "texto": "Agora faça degraus com pedra quebrada embaixo e terra boa em cima, porque ali chove quase dois metros por ano. Pronto, agora você tem plantações.",
+      "pronto": "plantações",
+      "acoes": [
+        {"t": 0.0, "acao": "orbitar", "centro": [0, 1.3, 0], "raio": 16.5, "altura": 7, "de": -12, "ate": 8, "dur": 9},
+        {"t": 0.4, "alvo": "t2", "acao": "construir", "modo": "cresce", "som": "whoosh"},
+        {"t": 1.2, "alvo": "t1", "acao": "construir", "modo": "cresce", "som": "whoosh"},
+        {"t": 2.4, "alvo": "v3", "acao": "construir", "modo": "cai", "som": "pop"},
+        {"t": 2.8, "alvo": "v2", "acao": "construir", "modo": "cai", "som": "pop"},
+        {"t": 3.2, "alvo": "v1", "acao": "construir", "modo": "cai", "som": "pop"},
+        {"t": 4.2, "alvo": "chuva", "acao": "aparecer", "som": "pop"},
+        {"t": 4.2, "alvo": "chuva", "acao": "contar", "para": 1900, "dur": 1.5},
+        {"t": 4.3, "alvo": "g1", "acao": "aparecer"},
+        {"t": 4.4, "alvo": "g1", "acao": "mover", "para": [-2, 0.55, 2.3], "dur": 0.9, "som": "tic"},
+        {"t": 4.7, "alvo": "g2", "acao": "aparecer"},
+        {"t": 4.8, "alvo": "g2", "acao": "mover", "para": [-0.7, 1.0, 1.4], "dur": 0.9, "som": "tic"},
+        {"t": 5.1, "alvo": "g3", "acao": "aparecer"},
+        {"t": 5.2, "alvo": "g3", "acao": "mover", "para": [0.7, 0.55, 2.3], "dur": 0.9, "som": "tic"},
+        {"t": 5.5, "alvo": "g4", "acao": "aparecer"},
+        {"t": 5.6, "alvo": "g4", "acao": "mover", "para": [2, 1.0, 1.4], "dur": 0.9, "som": "tic"},
+        {"t": 6.6, "alvo": "g1", "acao": "sumir"},
+        {"t": 6.7, "alvo": "g2", "acao": "sumir"},
+        {"t": 6.8, "alvo": "g3", "acao": "sumir"},
+        {"t": 6.9, "alvo": "g4", "acao": "sumir"},
+        {"t": 7.6, "alvo": "op2", "acao": "acenar"}
+      ]
+    },
+    {
+      "texto": "Traga água de uma nascente, só com a gravidade, até dezesseis fontes. Pronto, agora você tem água corrente.",
+      "pronto": "água corrente",
+      "acoes": [
+        {"t": 0.0, "alvo": "chuva", "acao": "sumir"},
+        {"t": 0.0, "acao": "camera", "pos": [-5, 8.5, 12], "olha": [-1, 1.5, 0]},
+        {"t": 0.4, "alvo": "nasc", "acao": "aparecer", "som": "pop"},
+        {"t": 1.3, "alvo": "canal", "acao": "construir", "modo": "cresce", "som": "whoosh"},
+        {"t": 2.6, "alvo": "fo1", "acao": "construir", "modo": "cai", "som": "pop"},
+        {"t": 3.0, "alvo": "fo2", "acao": "construir", "modo": "cai", "som": "pop"},
+        {"t": 3.4, "alvo": "fo3", "acao": "construir", "modo": "cai", "som": "pop"},
+        {"t": 3.6, "alvo": "fontes", "acao": "aparecer", "som": "pop"},
+        {"t": 3.6, "alvo": "fontes", "acao": "contar", "para": 16, "dur": 1.2},
+        {"t": 5.2, "alvo": "op1", "acao": "pular", "altura": 0.8, "som": "pop"}
+      ]
+    },
+    {
+      "texto": "Sem ferramentas de ferro, corte granito e encaixe os muros nobres sem argamassa. Pronto, agora você tem paredes justíssimas.",
+      "pronto": "paredes justíssimas",
+      "acoes": [
+        {"t": 0.0, "alvo": "fontes", "acao": "sumir"},
+        {"t": 0.0, "acao": "camera", "pos": [2, 8, 13], "olha": [0, 1.8, -0.5]},
+        {"t": 0.5, "alvo": "a_t", "acao": "construir", "modo": "cai", "som": "pop"},
+        {"t": 1.0, "alvo": "a_e", "acao": "construir", "modo": "cai", "som": "pop"},
+        {"t": 1.4, "alvo": "a_d", "acao": "construir", "modo": "cai", "som": "pop"},
+        {"t": 1.8, "alvo": "a_f", "acao": "construir", "modo": "cai", "som": "boom"},
+        {"t": 2.5, "alvo": "b_t", "acao": "construir", "modo": "cai", "som": "pop"},
+        {"t": 2.9, "alvo": "b_e", "acao": "construir", "modo": "cai", "som": "pop"},
+        {"t": 3.3, "alvo": "b_d", "acao": "construir", "modo": "cai", "som": "pop"},
+        {"t": 3.7, "alvo": "b_f", "acao": "construir", "modo": "cai", "som": "pop"},
+        {"t": 5.0, "alvo": "op2", "acao": "pular", "altura": 0.8}
+      ]
+    },
+    {
+      "texto": "Incline as paredes para dentro e faça portas mais largas embaixo: ajuda nos terremotos. Pronto, agora você tem construções firmes.",
+      "pronto": "construções firmes",
+      "acoes": [
+        {"t": 0.0, "acao": "camera", "pos": [0, 4.5, 11], "olha": [0, 2, -0.5]},
+        {"t": 1.6, "alvo": "pa1", "acao": "construir", "modo": "cresce", "som": "pop"},
+        {"t": 2.0, "alvo": "pa2", "acao": "construir", "modo": "cresce", "som": "tic"},
+        {"t": 2.5, "alvo": "pb1", "acao": "construir", "modo": "cresce", "som": "pop"},
+        {"t": 2.9, "alvo": "pb2", "acao": "construir", "modo": "cresce", "som": "tic"},
+        {"t": 4.2, "acao": "tremer", "forca": 0.45},
+        {"t": 4.2, "alvo": "op1", "acao": "pular", "altura": 1, "som": "boom"},
+        {"t": 5.6, "alvo": "op2", "acao": "acenar"}
+      ]
+    },
+    {
+      "texto": "Cubra com madeira e capim. Pronto, e assim você tem Machu Picchu. Subiria até lá? Comenta MACHU.",
+      "acoes": [
+        {"t": 0.0, "acao": "camera", "pos": [0, 8, 20], "olha": [0, 2.3, -0.5]},
+        {"t": 0.2, "alvo": "teto_a", "acao": "construir", "modo": "cai", "som": "pop"},
+        {"t": 0.7, "alvo": "teto_b", "acao": "construir", "modo": "cai", "som": "pop"},
+        {"t": 1.8, "alvo": "pico", "acao": "construir", "modo": "sobe", "som": "boom"},
+        {"t": 2.1, "alvo": "pico2", "acao": "construir", "modo": "sobe", "som": "whoosh"},
+        {"t": 2.3, "acao": "orbitar", "centro": [0, 2.3, -0.5], "raio": 20, "altura": 8, "de": 0, "ate": 30, "dur": 5},
+        {"t": 3.6, "alvo": "op1", "acao": "pular", "altura": 1.2, "som": "ding"},
+        {"t": 4.4, "alvo": "op2", "acao": "acenar"}
+      ]
+    }
+  ]
+}
