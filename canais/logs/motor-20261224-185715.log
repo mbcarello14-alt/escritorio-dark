@@ -1,0 +1,147 @@
+18:57:15 INFO ilustrações: higgsfield desligado (sem chave)
+18:57:16 INFO HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+18:57:16 INFO HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+18:57:17 INFO Processing audio with duration 00:34.032
+[0;93m2026-12-24 18:57:17.273087146 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+18:57:17 INFO VAD filter removed 00:00.000 of audio
+18:57:30 INFO Processing audio with duration 00:53.362
+18:57:30 INFO VAD filter removed 00:00.000 of audio
+18:57:47 INFO Processing audio with duration 00:23.070
+18:57:47 INFO VAD filter removed 00:00.000 of audio
+18:57:53 INFO Processing audio with duration 01:15.792
+18:57:53 INFO VAD filter removed 00:00.000 of audio
+18:58:12 INFO Processing audio with duration 00:57.672
+18:58:12 INFO VAD filter removed 00:00.208 of audio
+18:58:30 INFO Processing audio with duration 01:18.432
+18:58:30 INFO VAD filter removed 00:00.000 of audio
+18:58:50 WARNING áudio do bloco 6 reprovado (18 de 195 palavras ouvidas não estão no roteiro) — narrando de novo
+18:58:50 WARNING Gemini TTS: cota do modelo gemini-3.8-flash-tts acabou — trocando de modelo
+18:59:15 INFO Processing audio with duration 01:16.080
+18:59:15 INFO VAD filter removed 00:00.000 of audio
+18:59:35 INFO Processing audio with duration 01:16.080
+18:59:35 INFO VAD filter removed 00:00.000 of audio
+18:59:55 WARNING narração REPROVADA (tentativa 1): 17 de 199 palavras ouvidas não estão no roteiro — refazendo
+19:00:18 WARNING Gemini TTS devolveu resposta sem áudio (gemini-3.1-flash-tts-preview, SAFETY) — tentando de novo
+19:00:49 INFO Processing audio with duration 01:19.800
+19:00:50 INFO VAD filter removed 00:00.000 of audio
+19:01:10 INFO Processing audio with duration 01:19.800
+19:01:11 INFO VAD filter removed 00:00.000 of audio
+19:01:31 WARNING narração REPROVADA (tentativa 2): 16 de 196 palavras ouvidas não estão no roteiro — refazendo
+19:01:31 WARNING Gemini TTS: cota do modelo gemini-3.1-flash-tts-preview acabou — trocando de modelo
+19:01:52 INFO Processing audio with duration 01:03.771
+19:01:52 INFO VAD filter removed 00:00.000 of audio
+19:02:13 INFO Processing audio with duration 01:03.771
+19:02:13 INFO VAD filter removed 00:00.000 of audio
+19:02:33 WARNING narração REPROVADA (tentativa 3): 19 de 196 palavras ouvidas não estão no roteiro — refazendo
+19:02:33 WARNING voz [google] falhou: segredo GOOGLE_TTS_API_KEY não configurado
+19:02:33 WARNING motor google indisponível: Nenhum motor de voz funcionou: google: segredo GOOGLE_TTS_API_KEY não configurado
+19:02:34 INFO voz [edge] teste_edge.wav
+19:02:34 INFO narrador do vídeo: edge
+19:02:37 INFO voz [edge] bloco_06.wav
+19:02:37 WARNING narração com a voz reserva (edge) para não arriscar instrução lida
+19:02:37 INFO Processing audio with duration 01:19.872
+19:02:37 INFO VAD filter removed 00:00.000 of audio
+19:02:59 WARNING áudio do bloco 7 reprovado (19 de 191 palavras ouvidas não estão no roteiro) — narrando de novo
+19:02:59 WARNING Gemini TTS: cota do modelo gemini-2.5-flash-preview-tts acabou — trocando de modelo
+19:03:09 INFO Processing audio with duration 01:18.382
+19:03:09 INFO VAD filter removed 00:00.000 of audio
+19:03:35 WARNING voz falou fora do roteiro em bloco_07.wav — aparando ('Directors Notes. Do Not Read Aloud. Narri em português do Brasil, com o sotaque …')
+19:03:36 INFO Processing audio with duration 01:00.962
+19:03:36 INFO VAD filter removed 00:00.000 of audio
+19:03:57 WARNING narração REPROVADA (tentativa 1): 21 de 189 palavras ouvidas não estão no roteiro — refazendo
+19:04:08 INFO Processing audio with duration 01:23.142
+19:04:08 INFO VAD filter removed 00:00.000 of audio
+19:04:32 WARNING voz falou fora do roteiro em bloco_07.wav — aparando ('Ah, seen notes for the script? Brazilian Portuguese. Natural, warm and lively yo…')
+19:04:33 INFO Processing audio with duration 01:12.942
+19:04:33 INFO VAD filter removed 00:00.080 of audio
+19:04:54 WARNING narração REPROVADA (tentativa 2): 20 de 190 palavras ouvidas não estão no roteiro — refazendo
+19:04:54 WARNING Gemini TTS: cota do modelo gemini-3.8-flash-lite-tts acabou — trocando de modelo
+19:04:54 WARNING Gemini TTS: cota do modelo gemini-2.5-pro-preview-tts acabou — trocando de modelo
+19:04:54 WARNING Gemini indisponível (Gemini TTS: todos os modelos de voz bateram a cota grátis do dia)
+19:04:54 WARNING motor google indisponível: Nenhum motor de voz funcionou: 
+19:04:55 INFO voz [edge] teste_edge.wav
+19:04:55 INFO narrador do vídeo: edge
+19:04:57 INFO voz [edge] bloco_07.wav
+19:04:57 WARNING narração com a voz reserva (edge) para não arriscar instrução lida
+19:04:57 INFO Processing audio with duration 01:11.131
+19:04:58 INFO VAD filter removed 00:00.000 of audio
+19:05:19 INFO Processing audio with duration 00:59.291
+19:05:19 INFO VAD filter removed 00:00.000 of audio
+19:05:36 INFO Processing audio with duration 01:20.971
+19:05:37 INFO VAD filter removed 00:00.000 of audio
+19:05:59 INFO Processing audio with duration 01:16.611
+19:05:59 INFO VAD filter removed 00:00.000 of audio
+19:06:20 INFO Processing audio with duration 01:12.091
+19:06:20 INFO VAD filter removed 00:00.000 of audio
+19:06:41 INFO Processing audio with duration 00:58.811
+19:06:41 INFO VAD filter removed 00:00.000 of audio
+19:06:57 INFO Processing audio with duration 01:11.331
+19:06:57 INFO VAD filter removed 00:00.000 of audio
+19:07:19 INFO Processing audio with duration 01:00.611
+19:07:19 INFO VAD filter removed 00:00.000 of audio
+19:07:39 INFO Processing audio with duration 01:10.162
+19:07:39 INFO VAD filter removed 00:00.000 of audio
+19:08:01 INFO Processing audio with duration 01:37.752
+19:08:01 INFO VAD filter removed 00:00.000 of audio
+19:08:26 INFO Processing audio with duration 01:14.136
+19:08:26 INFO VAD filter removed 00:00.000 of audio
+19:08:45 INFO Processing audio with duration 01:03.182
+19:08:45 INFO VAD filter removed 00:00.112 of audio
+19:09:03 INFO Processing audio with duration 01:08.502
+19:09:03 INFO VAD filter removed 00:00.000 of audio
+19:09:23 INFO Processing audio with duration 00:55.002
+19:09:23 INFO VAD filter removed 00:00.000 of audio
+19:09:39 INFO Processing audio with duration 01:21.312
+19:09:39 INFO VAD filter removed 00:00.000 of audio
+19:09:59 INFO Processing audio with duration 01:13.776
+19:10:00 INFO VAD filter removed 00:00.000 of audio
+19:10:19 INFO Processing audio with duration 01:19.152
+19:10:19 INFO VAD filter removed 00:00.000 of audio
+19:10:41 INFO Processing audio with duration 01:07.968
+19:10:41 INFO VAD filter removed 00:00.000 of audio
+19:10:57 INFO Processing audio with duration 01:13.584
+19:10:57 INFO VAD filter removed 00:00.000 of audio
+19:11:16 INFO Processing audio with duration 01:19.752
+19:11:16 INFO VAD filter removed 00:00.000 of audio
+19:11:34 WARNING áudio do bloco 27 reprovado (15 de 186 palavras ouvidas não estão no roteiro) — narrando de novo
+19:11:34 WARNING Gemini indisponível (Gemini TTS: todos os modelos de voz bateram a cota grátis do dia)
+19:11:34 WARNING motor google indisponível: Nenhum motor de voz funcionou: 
+19:11:35 INFO voz [edge] teste_edge.wav
+19:11:35 INFO narrador do vídeo: edge
+19:11:52 INFO voz [edge] bloco_27.wav
+19:11:52 WARNING narração com a voz reserva (edge) para não arriscar instrução lida
+19:11:53 INFO Processing audio with duration 01:14.040
+19:11:53 INFO VAD filter removed 00:00.000 of audio
+19:12:12 INFO Processing audio with duration 01:25.896
+19:12:13 INFO VAD filter removed 00:00.000 of audio
+19:12:34 WARNING áudio do bloco 29 reprovado (25 de 181 palavras ouvidas não estão no roteiro) — narrando de novo
+19:12:34 WARNING Gemini indisponível (Gemini TTS: todos os modelos de voz bateram a cota grátis do dia)
+19:12:34 WARNING motor google indisponível: Nenhum motor de voz funcionou: 
+19:12:34 INFO voz [edge] teste_edge.wav
+19:12:34 INFO narrador do vídeo: edge
+19:12:37 INFO voz [edge] bloco_29.wav
+19:12:37 WARNING narração com a voz reserva (edge) para não arriscar instrução lida
+19:12:37 INFO Processing audio with duration 01:24.384
+19:12:38 INFO VAD filter removed 00:00.000 of audio
+19:13:00 INFO Processing audio with duration 01:24.312
+19:13:00 INFO VAD filter removed 00:00.000 of audio
+19:13:20 WARNING áudio do bloco 31 reprovado (28 de 190 palavras ouvidas não estão no roteiro) — narrando de novo
+19:13:20 WARNING Gemini indisponível (Gemini TTS: todos os modelos de voz bateram a cota grátis do dia)
+19:13:20 WARNING motor google indisponível: Nenhum motor de voz funcionou: 
+19:13:20 INFO voz [edge] teste_edge.wav
+19:13:20 INFO narrador do vídeo: edge
+19:13:23 INFO voz [edge] bloco_31.wav
+19:13:23 WARNING narração com a voz reserva (edge) para não arriscar instrução lida
+19:13:23 INFO Processing audio with duration 01:26.040
+19:13:23 INFO VAD filter removed 00:00.000 of audio
+19:13:47 INFO Processing audio with duration 01:29.088
+19:13:47 INFO VAD filter removed 00:00.000 of audio
+19:14:08 INFO Processing audio with duration 01:44.760
+19:14:09 INFO VAD filter removed 00:00.000 of audio
+19:14:38 INFO gerando 136 ilustrações…
+19:14:39 WARNING Flux: cota grátis do dia acabou (4006: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if)
+19:14:39 WARNING Flux: cota grátis do dia acabou (4006: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if)
+19:14:39 WARNING Flux: cota grátis do dia acabou (4006: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if)
+19:14:39 WARNING Flux: cota grátis do dia acabou (4006: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if)
+19:14:39 INFO ilustrações prontas: 0 geradas (136 pedidas)
+19:14:40 WARNING cota de imagens: -1 de 280 desenhos prontos — montagem adiada
