@@ -1,0 +1,251 @@
+comando: /roteiro canais/historia/videos/2026-12-26
+🔧 Bash {"command": "cd canais/historia/videos/2026-12-26; ls -la; cat estado.json pautas.json 01-pauta.md"}
+🔧 Agent {"subagent_type": "pesquisador-historia", "description": "Dossiê Guerra do Paraguai", "run_in_background": false, "prompt": "Etapa 2 (dossiê) para /home/runner/work/escritorio-dark/escritorio-dark/can
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia; cat videos/2026-12-26/estado.json videos/2026-12-26/pautas.json videos/2026-12-26/01-pauta.md briefing.md historico.m
+🔧 Read {"file_path": "/home/runner/.claude/projects/-home-runner-work-escritorio-dark-escritorio-dark/b094d181-0706-4303-b272-caed324aea28/tool-results/bapxrvh0t.txt"}
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos; ls; grep -h '\"titulo\"' */estado.json; ls */02-dossie.md; grep -ril paraguai */estado.json */03-roteiro.md | 
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark; for u in 0JJ3k7TteMU ZoqMjPs_l54; do echo \"=== $u\"; timeout 280 python3 ferramentas/watch/assistir.py \"https://www.youtube.com/wat
+❌ A variable in this command can't be checked before it runs
+🔧 WebSearch {"query": "Guerra do Paraguai número de mortos Doratioto Whigham Potthast Reber população paraguaia debate", "mode": "extended"}
+🔧 WebSearch {"query": "Paraguayan War chronology Marqués de Olinda 1864 Coimbra Corrientes Riachuelo Uruguaiana Tuyutí Curupayty Humaitá Lomas Valentinas Acosta Ñu Cerro Corá", "mode": "standard"}
+🔧 WebSearch {"query": "Guerra do Paraguai Inglaterra mito Leslie Bethell imperialismo britânico Doratioto Chiavenato revisionismo genocídio", "mode": "extended"}
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && timeout 280 python3 ferramentas/watch/assistir.py \"https://www.youtube.com/watch?v=0JJ3k7TteMU\" --start 0:00 --end 1:00 --questio
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark && timeout 280 python3 ferramentas/watch/assistir.py \"https://www.youtube.com/watch?v=ZoqMjPs_l54\" --start 0:00 --end 1:00 --questio
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Paraguayan_War", "prompt": "Give detailed chronology with exact dates, causes (Uruguay 1864), force sizes, Treaty of Triple Alliance secret clauses, key battles 
+🔧 WebFetch {"url": "https://pt.wikipedia.org/wiki/Guerra_do_Paraguai", "prompt": "Liste datas, efetivos, mortos brasileiros, custo financeiro da guerra, Voluntários da Pátria (número, decreto), escravos libertad
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Paraguayan_War_casualties", "prompt": "All estimates of population and deaths, by author, for Paraguay, Brazil, Argentina, Uruguay."}
+🔧 WebFetch {"url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11018303/", "prompt": "What does it say about Paraguayan War mortality: numbers, percentages, sources, cholera, men vs women."}
+🔧 WebFetch {"url": "https://www.scielo.br/j/ea/a/", "prompt": "Find Bethell article \"O imperialismo britânico e a Guerra do Paraguai\"."}
+🔧 WebSearch {"query": "Bethell \"O imperialismo britânico e a Guerra do Paraguai\" Estudos Avançados scielo Thornton empréstimo 1865 Brasil Rothschild", "mode": "standard"}
+🔧 Bash {"command": "mkdir -p /tmp/gp/dl && cd /tmp/gp/dl && curl -sL -m 90 -o bethell.pdf https://revistas.usp.br/eav/article/download/8879/10431/11531; curl -sL -m 90 -o doratioto_eav.pdf https://revistas.u
+❌ This Bash command contains multiple operations. The following parts require approval: mkdir -p /tmp/gp/dl, cd /tmp/gp/dl, curl -sL -m 90 -o bethell.pdf https://revistas.usp.br/eav/article/download/8879/10431/11531, curl -sL -m 90 -o doratioto_eav.pdf https://revistas.usp.br/eav/article/view/8878, file *, pdftotext bethell.pdf bethell.txt
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Paraguayan_War", "offset": 100000, "prompt": "Chronology from 1867 to 1870 with dates and casualties: Humaitá, Dezembrada, Itororó, Avaí, Lomas Valentinas, Asunc
+🔧 WebFetch {"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11018303/", "prompt": "What does it say about Paraguayan War mortality: numbers, percentages, sources, cholera, men vs women."}
+🔧 WebSearch {"query": "Voluntários da Pátria decreto 3.371 7 de janeiro de 1865; libertos na Guerra do Paraguai número; decreto 3.725-A 1866 escravos libertados para servir", "mode": "extended"}
+🔧 WebSearch {"query": "mulheres na Guerra do Paraguai Jovita Feitosa Ana Néri Florisbela residentas Elisa Lynch cólera Laguna retirada Taunay", "mode": "extended"}
+🔧 WebSearch {"query": "Acosta Ñu 16 de agosto 1869 crianças mito número de crianças debate Chiavenato Doratioto \"Acosta Ñu\" 3500 niños historiadores", "mode": "extended"}
+🔧 WebFetch {"url": "https://revistas.usp.br/eav/article/download/8879/10431/11531", "prompt": "Extract Bethell's conclusions on British role, loans (amounts, dates), Thornton, arms sales, Paraguayan war causes, 
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Treaty_of_the_Triple_Alliance", "prompt": "Date, signatories, secret clauses (war until López government removed, no separate peace, territory, demolition of Hum
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Paraguayan_War", "offset": 200000, "prompt": "Casualties, Gelly, aftermath, British role, Thornton, San Fernando trials, legacy."}
+🔧 WebSearch {"query": "Doratioto Maldita Guerra mortos brasileiros 50 mil custo da guerra 614 mil contos de réis orçamento do Império empréstimo 1865", "mode": "extended"}
+🔧 WebSearch {"query": "Retirada da Laguna 1867 cólera Taunay número de soldados mortos Guia Lopes; Fort Coimbra ataque 27 dezembro 1864 Barrios Portocarrero Ludovina", "mode": "extended"}
+🔧 WebSearch {"query": "Solano López San Fernando 1868 execuções mãe irmãs tribunais de sangue conspiração Whigham; Cerro Corá \"muero con mi patria\" cabo Chico Diabo", "mode": "extended"}
+🔧 WebSearch {"query": "Uruguaiana 1865 Dom Pedro II vai ao front Voluntário número um rendição Estigarribia; Caxias despacho 1868 guerra deve terminar recusa perseguir López carta", "mode": "extended"}
+🔧 WebSearch {"query": "Guerra do Paraguai imagens domínio público Wikimedia Commons Batalha do Avaí Pedro Américo Riachuelo Victor Meirelles fotografias Bate & Co Cabrião Semana Illustrada Cándido López", "mode":
+🔧 Read {"file_path": "/home/runner/.claude/projects/-home-runner-work-escritorio-dark-escritorio-dark/b094d181-0706-4303-b272-caed324aea28/tool-results/webfetch-1798079199557-mppqhz.pdf", "pages": "1-17"}
+❌ pdftoppm is not installed. Install poppler-utils (e.g. `brew install poppler` or `apt-get install poppler-utils`) to enable PDF page rendering.
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Battle_of_Fort_Coimbra", "prompt": "Dates, forces on both sides, commanders, ships, outcome, escape."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Battle_of_Riachuelo", "prompt": "Date, forces (ships, guns, men), commanders Barroso, Meza, events (ramming by Amazonas), casualties."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Battle_of_Curupayty", "prompt": "Date, forces, commanders, trenches, casualties by side, consequences."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Battle_of_Acosta_%C3%91u", "prompt": "Date, forces, casualties on each side, children numbers, Conde d'Eu, sources and disputes."}
+🔧 WebFetch {"url": "https://pt.wikipedia.org/wiki/Dom_Pedro_II_na_Guerra_do_Paraguai", "prompt": "Frases de Dom Pedro II (abdicar, voluntário), datas, viagem ao Sul, recusa de paz."}
+🔧 WebFetch {"url": "https://pt.wikipedia.org/wiki/Guerra_do_Paraguai", "offset": 100000, "prompt": "Custo financeiro, empréstimos, Voluntários, libertos (números), mulheres, cólera, Exército e abolição, Vargas p
+🔧 WebSearch {"query": "Guerra do Paraguai 160 anos BBC News Brasil Doratioto Inglaterra genocídio escravos libertos quantos soldados 7% Ricardo Salles Izecksohn", "mode": "extended"}
+🔧 WebSearch {"query": "Bethell British imperialism Paraguayan War loan 1865 Brazil Rothschild; Britain \"did not\" want war; Thornton Carapeguá; Christie Question relations broken 1863 restored 1865 Uruguaiana", 
+🔧 WebFetch {"url": "https://www.scielo.br/j/ea/a/4K5KmWBkkxSRKrF3VTkVK8B/?lang=pt", "prompt": "Causas da guerra, números de mortos (Brasil, Paraguai), Inglaterra, efetivos brasileiros, custo, escravos, genocídio
+🔧 WebFetch {"url": "https://aterraeredonda.com.br/britanicos-na-guerra-contra-o-paraguai/", "prompt": "Fatos concretos: empréstimos britânicos ao Brasil e Argentina (valores, datas), armas britânicas, engenheiro
+🔧 WebSearch {"query": "Canhão El Cristiano devolução Paraguai Museu Histórico Nacional; arquivos secretos Guerra do Paraguai Itamaraty; Dia del Niño Paraguay; Cerro Corá Marshal López panteão heróis", "mode": "st
+🔧 WebSearch {"query": "Solano López Europa 1853 Paris Napoleão III Elisa Lynch Guerra da Crimeia ambição \"Napoleão\" ferrovia engenheiros britânicos Ybycuí fundição biografia", "mode": "standard"}
+🔧 WebFetch {"url": "https://read.uolpress.co.uk/read/brazil/section/0c2155f3-0885-42c3-afda-319d122d8b63", "prompt": "Bethell chapter: casualties, troop numbers, National Guard, volunteers, freed slaves, cost, l
+🔧 WebFetch {"url": "https://www.terra.com.br/noticias/brasil/guerra-do-paraguai-como-fala-de-lula-reacendeu-crise-diplomatica-e-o-que-historiadores-contestam-sobre-o-conflito,73ae68c68ead746371eca52381a4556672y2
+🔧 WebFetch {"url": "https://www.agazeta.com.br/mundo/guerra-do-paraguai-160-anos-as-descobertas-que-contradizem-o-que-a-escola-ensinou-sobre-o-conflito-sangrento-1224", "prompt": "Todos os fatos e números, citaç
+🔧 WebSearch {"query": "\"Guerra do Paraguai\" Lula fala 2026 Paraguai crise diplomática canhão El Cristiano devolução dezembro 2026", "mode": "extended"}
+🔧 WebSearch {"query": "Caxias despacho 18 de novembro 1867 guerra crianças; Caxias 1869 \"guerra acabada\" deixa Assunção desmaio; Conde d'Eu Piribebuy degola hospital incêndio Menna Barreto", "mode": "extended"}
+🔧 WebSearch {"query": "Paraguayan War free Afro-Brazilians slaves freed percentage Brazilian army Izecksohn Kraay 110,000 National Guard volunteers numbers", "mode": "extended"}
+🔧 WebFetch {"url": "https://warwick.ac.uk/fac/arts/history/students/modules/hi2f1/programme/seminar7/kraay_slavery_citizenship_military_service_paraguayan_war.pdf", "prompt": "Figures on Brazilian mobilization (
+🔧 WebFetch {"url": "https://ohoje.com/2026/12/04/lula-promete-devolver-ao-paraguai-trofeu-de-guerra-que-esta-no-brasil-ha-mais-de-150-anos/", "prompt": "Date, who is Paraguayan president/representative, status o
+🔧 WebSearch {"query": "Cándido López perdeu a mão direita Curupaytí aprendeu a pintar com a esquerda pinturas guerra do Paraguai", "mode": "standard"}
+🔧 WebSearch {"query": "canhão El Cristiano fundido com sinos de igrejas Humaitá 1867 capturado 1868 peso toneladas Museu Histórico Nacional", "mode": "standard"}
+🔧 WebSearch {"query": "Guerra do Paraguai balões de observação Caxias 1867 aeronauta James Allen; cotidiano acampamento Tuiuti soldados cartas rotina alimentação comerciantes André Rebouças diário", "mode": "exte
+🔧 WebSearch {"query": "Whigham Potthast 1999 \"The Paraguayan Rosetta Stone\" 1870 census 150,000-160,000 survivors 1864 population 420,000; women ratio 4 to 1 Areguá", "mode": "standard"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Battle_of_Tuyut%C3%AD", "prompt": "Date, forces, casualties both sides."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Battle_of_Piribebuy", "prompt": "Date, forces, casualties, hospital fire, Menna Barreto, executions, disputes."}
+🔧 WebFetch {"url": "https://commons.wikimedia.org/wiki/Category:War_of_the_Triple_Alliance", "prompt": "List subcategories and file names."}
+🔧 WebSearch {"query": "Forte de Coimbra 1864 Ludovina Portocarrero mulheres fizeram cartuchos com as roupas imagem Nossa Senhora do Carmo", "mode": "standard"}
+🔧 WebSearch {"query": "Itororó 6 dezembro 1868 Caxias \"Sigam-me os que forem brasileiros\" historiadores; Avaí 11 dezembro Osório ferido no maxilar; Lomas Valentinas López foge", "mode": "standard"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Volunt%C3%A1rios_da_P%C3%A1tria", "prompt": "All figures and table of troop composition with sources; zuavos."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/C%C3%A2ndido_da_Fonseca_Galv%C3%A3o", "prompt": "Biography: Dom Obá II, Paraguayan War service, wounded hand, later life."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Francisco_Solano_L%C3%B3pez", "prompt": "Birth, age, Europe trip, British engineers, railway, foundry, San Fernando executions, family, last words, death details
+🔧 WebSearch {"query": "Wikimedia Commons \"Batalha do Avaí\" Pedro Américo file; \"Combate Naval do Riachuelo\" Victor Meirelles file; Paraguayan War photography Bate &amp; Co Montevideo \"montón de cadáveres par
+🔧 WebSearch {"query": "Cándido López Curupaytí \"brazo derecho\" mano amputada gangrena batallón San Nicolás Museo Histórico Nacional biografía 1866 subteniente", "mode": "standard"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Hermenegildo_Portocarrero,_Baron_of_Forte_de_Coimbra", "prompt": "Ludovina's role, women making cartridges, the image of Our Lady of Carmo, court-martial or hono
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/New_Coimbra_Fort", "prompt": "The 1864 siege: women made cartridges, musician and Our Lady of Carmel image, ceasefire."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Christie_Question", "prompt": "Dates of rupture and restoration, what happened, Uruguaiana apology."}
+🔧 WebSearch {"query": "Guerra do Paraguai consequências Exército abolição queda da monarquia Questão Militar historiadores debate dívida 614 mil contos orçamento anual Doratioto", "mode": "standard"}
+🔧 WebSearch {"query": "Marquês de Olinda Carneiro de Campos presidente de Mato Grosso prisioneiro morreu 1867 Paraguai bandeira do Brasil tapete López", "mode": "standard"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/02-dossie.md", "content": "# Dossiê: Guerra do Paraguai, a mais sangrenta da América do Sul (document
+🔧 Bash {"command": "sed -i 's/inscrição \"La religión al Estado\" (grafia em espanhol a conferir na peça; a fonte em português traz \"Da religião ao Estado\")/inscrição traduzida pela fonte como \"Da religiã
+❌ sed command requires approval (contains potentially dangerous operations)
+🔧 Bash {"command": "grep -n \"La religión al Estado\\|tinha engenheiros britânicos\" /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/02-dossie.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/02-dossie.md", "offset": 133, "limit": 1}
+🔧 Bash {"command": "python3 - <<'EOF'\np='/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/02-dossie.md'\ns=open(p,encoding='utf-8').read()\ns=s.replace('O próprio Paraguai
+🔧 Agent {"subagent_type": "roteirista-historia", "description": "Roteiro documentário Guerra do Paraguai", "run_in_background": false, "prompt": "Escreva o roteiro (documentário de ~40 min) para /home/runner/
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/02-dossie.md", "allow_large": true}
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark; cat canais/historia/videos/2026-12-26/{estado.json,pautas.json,01-pauta.md}; cat canais/historia/briefing.md; tail -c 9000 canais/his
+❌ Brace expansion
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark; cat .claude/skills/yt-script/hooks.json | head -c 9000; ls -d canais/historia/longos/* 2>/dev/null; for d in $(ls -d canais/historia/
+❌ A variable in this command can't be checked before it runs
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26; cat estado.json pautas.json 01-pauta.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/briefing.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/historico.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/.claude/commands/roteiro.md"}
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark; ls canais/historia canais/historia/videos; ls .claude/skills/yt-script; head -c 7000 .claude/skills/yt-script/hooks.json"}
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos; python3 - <<'E'\nimport json\nfor d in [\"2026-12-12\",\"2026-12-18\",\"2026-12-19\",\"2026-12-21\",\"2026-12-
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark; cat .claude/skills/yt-script/hookscore.py | head -150; ls canais/historia/longos; ls canais/historia/videos/2026-12-19"}
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark; grep -h '\"titulo' canais/historia/videos/2026-11-13/*.json canais/historia/videos/2026-12-02/*.json | cut -c1-200\ncat > canais/hist
+❌ Commands that change directories and write via output redirection require explicit approval to ensure paths are evaluated correctly. For security, Claude Code cannot automatically determine the final working directory when 'cd' is used in compound commands.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/ganchos.txt", "content": "Você provavelmente acha que o Brasil entrou gigante na Guerra do Paraguai. 
+🔧 Bash {"command": "grep -h \"\\\"titulo\" /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-11-13/producao.json /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/
+🔧 Bash {"command": "python3 /home/runner/work/escritorio-dark/escritorio-dark/.claude/skills/yt-script/hookscore.py /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/ganchos
+🔧 Write {"file_path": "/tmp/rot/build.py", "content": "import json, re\nD = \"/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/\"\nRAW = open(\"/tmp/rot/blocos.txt\", encodi
+🔧 Write {"file_path": "/tmp/rot/blocos.txt", "content": "## O menor com o maior exército\nVocê provavelmente acha que o Brasil entrou gigante na Guerra do Paraguai. Só que o Paraguai tinha mais de sessenta mi
+🔧 Write {"file_path": "/tmp/rot/notas.md", "content": "# Roteiro: {TIT}\n\n**Tese:** {TESE}\n\n**Formato:** documentário · **Palavras:** {TOT} · **Duração estimada:** cerca de {MIN} min (150 palavras por minu
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/ganchos.txt", "old_string": "Só que o exército deles era quase quatro vezes o n
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/ganchos.txt", "old_string": "ele era sino de igreja antes da Guerra do Paraguai
+🔧 Bash {"command": "python3 /tmp/rot/build.py; python3 /home/runner/work/escritorio-dark/escritorio-dark/.claude/skills/yt-script/hookscore.py --json /home/runner/work/escritorio-dark/escritorio-dark/canais/
+🔧 Write {"file_path": "/tmp/rot/edita.py", "content": "p = \"/tmp/rot/blocos.txt\"\nt = open(p, encoding=\"utf-8\").read()\nR = [\n# 1\n(\"Você provavelmente acha que o Brasil entrou gigante na Guerra do Para
+🔧 Bash {"command": "python3 /tmp/rot/edita.py && python3 /tmp/rot/build.py; python3 /home/runner/work/escritorio-dark/escritorio-dark/.claude/skills/yt-script/hookscore.py --json /home/runner/work/escritorio
+🔧 Write {"file_path": "/tmp/rot/edita2.py", "content": "p = \"/tmp/rot/blocos.txt\"\nt = open(p, encoding=\"utf-8\").read()\nH = \"Você acha que o Brasil entrou gigante na Guerra do Paraguai? Só que eles tinh
+🔧 Bash {"command": "python3 /tmp/rot/edita2.py && python3 /home/runner/work/escritorio-dark/escritorio-dark/.claude/skills/yt-script/hookscore.py /home/runner/work/escritorio-dark/escritorio-dark/canais/hist
+🔧 Read {"file_path": "/tmp/rot/blocos.txt"}
+🔧 Write {"file_path": "/tmp/rot/edita3.py", "content": "def sub(p, R):\n    t = open(p, encoding=\"utf-8\").read()\n    for a, b in R:\n        assert t.count(a) == 1, a\n        t = t.replace(a, b)\n    open
+🔧 Bash {"command": "python3 /tmp/rot/edita3.py && python3 /tmp/rot/build.py && head -50 /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/03-roteiro.md && python3 -c \"impor
+🔧 Agent {"subagent_type": "checador", "description": "Checar roteiro Guerra do Paraguai", "run_in_background": false, "prompt": "Cheque cada afirmação do roteiro em /home/runner/work/escritorio-dark/escritori
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/03-roteiro.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/02-dossie.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/roteiro.json"}
+🔧 WebSearch {"query": "canhão El Cristiano Paraguai devolução Lula dezembro 2026", "mode": "extended"}
+🔧 WebSearch {"query": "Exército brasileiro reciprocidade canhão Cristiano navio retido no Paraguai Anhambaí 2026", "mode": "extended"}
+🔧 WebSearch {"query": "Retirada da Laguna 1867 coluna Mato Grosso Taunay engenheiro Camisão 1.680 700 Laguna fazenda falta de víveres cólera Guia Lopes", "mode": "standard"}
+🔧 WebSearch {"query": "Battle of Piribebuy Acosta Ñu López retreat rearguard Caballero August 1869 Conde d'Eu catches Paraguayan column", "mode": "standard"}
+🔧 WebSearch {"query": "Frederico Carneiro de Campos morte prisioneiro Paraguai 1867 Marquês de Olinda coronel presidente de Mato Grosso", "mode": "standard"}
+🔧 WebSearch {"query": "San Fernando 1868 López executions conspiracy number executed foreigners brothers brother-in-law mother sisters arrested", "mode": "standard"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Paraguayan_War", "prompt": "Quote sentences on: army sizes at start (Paraguay, Brazil, Argentina); Humaitá passage and occupation; Asunción occupation and Caxias
+🔧 WebFetch {"url": "https://pt.wikipedia.org/wiki/El_Cristiano", "prompt": "Give weight, casting, inscription, capture (where, when, how), where used (Curupaiti/Humaitá), current location, and all 2026 developme
+🔧 WebFetch {"url": "https://conjur.com.br/2026-set-05/el-cristiano-devolucao-do-canhao-ao-paraguai-depende-do-congresso-nacional/", "prompt": "What happened in 2026: authorization, Congress, dates, Army position
+🔧 WebSearch {"query": "canhão El Cristiano 2026 dezembro Congresso Museu Histórico Nacional devolução Peña presidente do Paraguai Alliana Lula Montevidéu", "mode": "extended"}
+🔧 WebFetch {"url": "https://ohoje.com/2026/12/04/lula-promete-devolver-ao-paraguai-trofeu-de-guerra-que-esta-no-brasil-ha-mais-de-150-anos/", "prompt": "Full account: date, who Lula met, what Lula committed, yea
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Battle_of_Riachuelo", "prompt": "What happened to Marquês de Olinda? Which ships did Amazonas ram? Casualties both sides. Width of river location."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Capture_of_the_steamer_Marqu%C3%AAs_de_Olinda", "prompt": "Date, Carneiro de Campos fate and death, flag/carpet, fate of ship."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/1868_San_Fernando_massacre", "prompt": "Numbers executed (Paraguayans, foreigners), relatives executed/arrested, mother and sisters, dates."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Christie_Question", "prompt": "Dates of rupture, Thornton apology at Uruguaiana, date received by Pedro II."}
+🔧 WebSearch {"query": "canhão \"El Cristiano\" fundido em 1867 sinos Assunção inscrição \"La religión al Estado\" Curupaiti Humaitá 1868 capturado", "mode": "extended"}
+🔧 WebFetch {"url": "https://www.ultimahora.com/la-historia-del-canon-cristiano", "prompt": "Casting year, where installed, weight, inscription, how and where captured."}
+🔧 WebFetch {"url": "https://www.bahianoticias.com.br/noticia/320167-exercito-brasileiro-defende-reciprocidade-e-cita-navio-retido-no-paraguai-em-debate-sobre-devolucao-do-canhao-el-cristiano", "prompt": "Date, w
+🔧 WebFetch {"url": "https://www.gazetadopovo.com.br/mundo/reuniao-montevideu-novo-presidente-paraguai-cobra-lula-devolver-canhao/", "prompt": "Date, who is Paraguay's president, what Lula committed."}
+🔧 WebSearch {"query": "Lula fala Guerra do Paraguai julho 2026 Paraguai convoca embaixador do Brasil", "mode": "standard"}
+🔧 WebSearch {"query": "Dom Pedro II recusou estátua equestre Guerra do Paraguai pediu dinheiro para escolas 1870", "mode": "standard"}
+🔧 WebSearch {"query": "Jovita Feitosa 17 anos cortou o cabelo alistar Voluntários da Pátria recusada propaganda 1865", "mode": "standard"}
+🔧 WebSearch {"query": "Ana Néri viúva filhos guerra do Paraguai enfermeira voltou com órfãos adotados filhos morreu filho combate", "mode": "standard"}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/C%C3%A2ndido_da_Fonseca_Galv%C3%A3o", "prompt": "Born free, Bahia, grandson of Yoruba king, 30 men, zouaves, wounded right hand 1866 (before or after Tuiuti), au
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Retreat_from_Laguna", "prompt": "Numbers at start of invasion and at end, dates, where Laguna is, Paraguayan attacks, Taunay role."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Battle_of_Acosta_%C3%91u", "prompt": "Strengths, casualties both sides, false beards, why the Paraguayan force was there (rearguard of López's retreat), who comm
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Battle_of_Piribebuy", "prompt": "Hospital fire, executions of prisoners, historians' views (Doratioto), where López was at the time."}
+🔧 WebSearch {"query": "López 1868 San Fernando madre Juana Carrillo arrestada hermanas Inocencia Rafaela presas; Venancio López muerte 1870; hermano Benigno fusilado cuñados Barrios Bedoya", "mode": "extended"}
+🔧 WebSearch {"query": "Jovita Feitosa aceita como sargento Teresina viagem ao Rio de Janeiro Ministro da Guerra recusou setembro 1865", "mode": "standard"}
+🔧 WebSearch {"query": "rendição de Uruguaiana Estigarribia espada entregue a quem imperador ministro da Guerra Barão de Porto Alegre 18 setembro 1865", "mode": "standard"}
+🔧 WebSearch {"query": "balões Guerra do Paraguai 1867 irmãos James e Ezra Allen observadores Chodasiewicz desenhar trincheiras Tuiuti Caxias", "mode": "standard"}
+🔧 WebSearch {"query": "devolução canhão El Cristiano reunião Brasília 16 dezembro 2026 Paraguai Alliana", "mode": "extended"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/ganchos.txt"}
+🔧 WebFetch {"url": "https://blog.bbm.usp.br/2020/retirada-da-laguna-a-doenca-como-pior-inimiga/", "prompt": "Numbers at start and end, Paraguayan attacks, Camisão, Guia Lopes."}
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Siege_of_Uruguaiana", "prompt": "To whom did Estigarribia surrender, his conditions, sword, date Pedro II arrived."}
+🔧 WebFetch {"url": "https://pt.wikipedia.org/wiki/Dom_Pedro_II_na_Guerra_do_Paraguai", "prompt": "Abdication threat, surrender to emperor condition, sword, statue refusal, Thornton apology date, war cost."}
+🔧 WebSearch {"query": "Ana Néri filho Justiniano morreu Guerra do Paraguai biografia", "mode": "standard"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/02-dossie.md", "limit": 3}
+🔧 WebSearch {"query": "Retirada da Laguna Camisão mandou abandonar os coléricos 26 de maio 1867 130 doentes Taunay", "mode": "standard"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/roteiro.json", "offset": 140}
+🔧 WebSearch {"query": "Piribebuy 1869 Doratioto degola Pablo Caballero hospital incendiado Conde d'Eu acusação historiadores", "mode": "standard"}
+🔧 WebSearch {"query": "\"Proclamação da República\" \"o dia em que o Brasil virou república sem perceber\" Ouro & Império", "mode": "standard"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/logs/20261224-022227-roteiro.log"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-11-14/publicacao.json"}
+❌ File does not exist. Note: your current working directory is /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-11-13/publicacao.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-11-16/publicacao.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-05/publicacao.json"}
+❌ File does not exist. Note: your current working directory is /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26.
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-19/publicacao.json"}
+❌ File does not exist. Note: your current working directory is /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/04-checagem.md", "content": "# Checagem: Guerra do Paraguai (26/12)\n\n## Veredito: CORRIGIR\n\nCheca
+🔧 Agent {"subagent_type": "roteirista-historia", "description": "Aplicar correções da checagem", "run_in_background": false, "prompt": "Volta 1 de correções (etapa 3) em /home/runner/work/escritorio-dark/escr
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/04-checagem.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/03-roteiro.md", "allow_large": true}
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26; ls -la; cat estado.json; python3 -c \"\nimport json;d=json.load(open('roteiro.json'));print({k:(v i
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26; cat > /tmp/fix.py <<'E'\nimport json,re\nR=[(1,\"Só que eles tinham mais de\",\"Só que o Paraguai t
+❌ A variable in this command can't be checked before it runs
+🔧 Write {"file_path": "/tmp/fix_roteiro/fix.py", "content": "import json,re\nP='/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/'\nR=[(1,\"Só que eles tinham mais de\",\"Só
+🔧 Bash {"command": "python3 /tmp/fix_roteiro/fix.py && python3 /home/runner/work/escritorio-dark/escritorio-dark/.claude/skills/yt-script/hookscore.py /home/runner/work/escritorio-dark/escritorio-dark/canais
+🔧 Bash {"command": "sed -i 's/\\*\\*65 pontos, The Statistic/**64 pontos, The Statistic/' /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/03-roteiro.md && grep -n \"64 pon
+❌ sed command requires approval (contains potentially dangerous operations)
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/03-roteiro.md", "old_string": "**65 pontos, The Statistic", "new_string": "**64
+💬 Os fatos do roteiro já foram corrigidos; agora o checador confere as mudanças e, em seguida, vem a análise de originalidade.
+🔧 Agent {"subagent_type": "checador", "description": "Rechecar correções do roteiro", "run_in_background": false, "prompt": "Segunda passada em /home/runner/work/escritorio-dark/escritorio-dark/canais/histori
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/04-checagem.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/roteiro.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/03-roteiro.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/ganchos.txt"}
+🔧 WebSearch {"query": "canhão El Cristiano devolução Paraguai dezembro 2026", "mode": "extended"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/04-checagem.md", "content": "# Checagem: Guerra do Paraguai (26/12)\n\n## Veredito: APROVADO\n\nSegun
+🔧 Agent {"subagent_type": "guardiao-originalidade", "description": "Avaliar originalidade do roteiro", "run_in_background": false, "prompt": "Etapa 5 em /home/runner/work/escritorio-dark/escritorio-dark/canai
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/roteiro.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/01-pauta.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/02-dossie.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/04-checagem.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/historico.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-19/roteiro.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-21/roteiro.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-23/roteiro.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-25/roteiro.json"}
+❌ File does not exist. Note: your current working directory is /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/05-originalidade.md", "content": "# Originalidade: Guerra do Paraguai (26/12)\n\n## Semáforo: 🟡 ajust
+🔧 Agent {"subagent_type": "roteirista-historia", "description": "Ajustes de originalidade no roteiro", "run_in_background": false, "prompt": "Etapa 5 (1 volta) em /home/runner/work/escritorio-dark/escritorio-
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/05-originalidade.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/roteiro.json", "allow_large": true}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/04-checagem.md"}
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26; cat estado.json; grep -n -v '^$' 03-roteiro.md | cut -c1-260; wc 02-dossie.md", "description": "Sho
+❌ This Bash command contains multiple operations. The following part requires approval: cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26; cat estado.json; grep -n -v '^$' 03-roteiro.md
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/03-roteiro.md", "allow_large": true}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/estado.json"}
+🔧 Write {"file_path": "/tmp/aj26/ajusta.py", "content": "import json, re, sys\nP = sys.argv[1]\nJ, M = P + \"/roteiro.json\", P + \"/03-roteiro.md\"\nd = json.load(open(J, encoding=\"utf-8\"))\nmd = open(M, e
+🔧 Bash {"command": "python3 /tmp/aj26/ajusta.py /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26", "description": "Apply script edits to both files and verify they match"}
+🔧 Bash {"command": "sed -i -e 's/sente cada um\\. E me diz nos/sente cada um. Me diz nos/' -e 's/^\\(### 1\\. .*\\)(121 palavras)/\\1(120 palavras)/' -e 's/\\*\\*Palavras:\\*\\* 6443/**Palavras:** 6442/' /ho
+❌ sed command requires approval (contains potentially dangerous operations)
+🔧 Bash {"command": "grep -nE \"cada um\\. Me diz|^### 1\\. |Palavras:|pergunta_para_miguel\" /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/roteiro.json /home/runner/work
+🔧 Bash {"command": "python3 -m json.tool /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/roteiro.json /dev/null", "description": "Validate the script JSON"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/roteiro.json", "limit": 9}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/03-roteiro.md", "limit": 46}
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/roteiro.json", "old_string": "sente cada um. E me diz nos", "new_string": "sent
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/03-roteiro.md", "old_string": "sente cada um. E me diz nos", "new_string": "sen
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/03-roteiro.md", "old_string": "(121 palavras)", "new_string": "(120 palavras)"}
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/03-roteiro.md", "old_string": "**Palavras:** 6443", "new_string": "**Palavras:*
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26; python3 - <<'E'\nimport json,re\nr=json.load(open('roteiro.json'));b=r['blocos'];md=open('03-roteir
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26; grep -l \"Proclama\" ../*/roteiro.json; grep -H . ../*/publicacao.json | grep -i -A3 proclama\npyth
+❌ A quote after an opening brace in this command can't be checked before it runs
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos; grep -l \"Proclama\" */roteiro.json; grep -i -c proclama */publicacao.json | grep -v ':0'"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/estado.json"}
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26; grep -n -E '\"(resumo_checagem|semaforo|resumo_originalidade)\"' roteiro.json"}
+💬 Revisão final feita; agora preencho os resumos no `roteiro.json` e o título no `estado.json`, e confirmo o vídeo citado no encerramento.
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/roteiro.json", "old_string": "  \"resumo_checagem\": \"\",\n  \"semaforo\": \"\
+🔧 Edit {"replace_all": false, "file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/estado.json", "old_string": "  \"nota_miguel\": \"\"", "new_string": "  \"nota_
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos; cat 2026-11-13/publicacao.json; grep -n titulo 2026-11-13/estado.json; python3 -m json.tool 2026-12-26/roteiro
+💬 O roteiro do documentário de sábado (26/12, 16h) está pronto em `canais/historia/videos/2026-12-26/`: **"Guerra do Paraguai: a mais sangrenta entre países da América do Sul"**. São 34 blocos e 6.442 palavras, cerca de 43 minutos.
+
+**Tese:** a guerra não durou tanto por ordem de Londres nem por destino. López se recusou a sair e o tratado dos aliados não admitia paz com ele no poder. O canhão El Cristiano, feito de sinos de igreja, é o fio que costura o vídeo.
+
+- **Checagem:** aprovada na segunda passada, depois de 15 correções. Os livros de Doratioto e Whigham não foram lidos, então o que se a
+
+=== resultado: success | turnos 17 | 1320s | erro=False
+O roteiro do documentário de sábado (26/12, 16h) está pronto em `canais/historia/videos/2026-12-26/`: **"Guerra do Paraguai: a mais sangrenta entre países da América do Sul"**. São 34 blocos e 6.442 palavras, cerca de 43 minutos.
+
+**Tese:** a guerra não durou tanto por ordem de Londres nem por destino. López se recusou a sair e o tratado dos aliados não admitia paz com ele no poder. O canhão El Cristiano, feito de sinos de igreja, é o fio que costura o vídeo.
+
+- **Checagem:** aprovada na segunda passada, depois de 15 correções. Os livros de Doratioto e Whigham não foram lidos, então o que se atribui a eles vem de fontes secundárias.
+- **Originalidade:** 🟡. Apliquei as 3 mudanças principais, mas não houve nova avaliação. Saíram as frases que você leria como se fossem experiências suas, e a estrutura de "quatro momentos" virou "duas portas trancadas".
+- **Chamadas e nicho:** as três chamadas estão nos blocos 1, 17 e 34, sem nada de ENEM ou prova. O vídeo sobre a Proclamação da República, citado no final, consta como publicado no canal.
+- **Antes de publicar:** vale reconferir se houve novidade sobre a devolução do canhão (bloco 34).
+
+Como a `nota_miguel` veio vazia, a opinião no roteiro é a leitura do canal. Se quiser colocar a sua, responda:
+
+> Você é Dom Pedro II em setembro de 1866, com López na mesa oferecendo conversa. Aceita uma paz com ele no poder ou vai até o fim? Por quê?
+
+A sua resposta entra no bloco 17.
+codigo de saida: 0
