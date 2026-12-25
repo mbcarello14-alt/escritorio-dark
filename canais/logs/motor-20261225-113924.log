@@ -1,0 +1,849 @@
+11:39:24 INFO ilustrações: higgsfield desligado (sem chave)
+11:39:24 INFO HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+11:39:24 INFO HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+11:39:25 INFO Processing audio with duration 00:34.032
+[0;93m2026-12-25 11:39:25.474075591 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+11:39:25 INFO VAD filter removed 00:00.000 of audio
+11:39:31 INFO Processing audio with duration 00:53.362
+11:39:31 INFO VAD filter removed 00:00.000 of audio
+11:39:40 INFO Processing audio with duration 00:23.070
+11:39:40 INFO VAD filter removed 00:00.000 of audio
+11:39:43 INFO Processing audio with duration 01:15.792
+11:39:43 INFO VAD filter removed 00:00.000 of audio
+11:39:52 INFO Processing audio with duration 00:57.672
+11:39:52 INFO VAD filter removed 00:00.208 of audio
+11:40:02 INFO Processing audio with duration 01:18.432
+11:40:02 INFO VAD filter removed 00:00.000 of audio
+11:40:11 WARNING áudio do bloco 6 reprovado (18 de 196 palavras ouvidas não estão no roteiro) — narrando de novo
+11:40:32 INFO Processing audio with duration 01:15.932
+11:40:32 INFO VAD filter removed 00:00.000 of audio
+11:40:44 WARNING voz falou fora do roteiro em bloco_06.wav — aparando ('Directors Notes Do Not Read Aloud. Narra em português do Brasil, com um sotaque …')
+11:40:44 INFO Processing audio with duration 00:59.812
+11:40:44 INFO VAD filter removed 00:00.000 of audio
+11:40:54 WARNING narração REPROVADA (tentativa 1): 18 de 199 palavras ouvidas não estão no roteiro — refazendo
+11:40:55 WARNING Gemini TTS instável (503) — tentando de novo
+11:41:28 INFO Processing audio with duration 01:13.742
+11:41:28 INFO VAD filter removed 00:00.000 of audio
+11:41:39 WARNING voz falou fora do roteiro em bloco_06.wav — aparando ('Directors Notes. Do not read aloud. Brazilian Portuguese. Natural, warm and live…')
+11:41:39 INFO Processing audio with duration 01:03.142
+11:41:39 INFO VAD filter removed 00:00.000 of audio
+11:41:49 WARNING narração REPROVADA (tentativa 2): 17 de 198 palavras ouvidas não estão no roteiro — refazendo
+11:42:09 INFO Processing audio with duration 01:13.082
+11:42:09 INFO VAD filter removed 00:00.000 of audio
+11:42:20 WARNING voz falou fora do roteiro em bloco_06.wav — aparando ('Directors Notes, do não ler aloud. Brasilian Português, natural, warm and lively…')
+11:42:20 INFO Processing audio with duration 01:04.062
+11:42:20 INFO VAD filter removed 00:00.000 of audio
+11:42:30 WARNING narração REPROVADA (tentativa 3): 17 de 196 palavras ouvidas não estão no roteiro — refazendo
+11:42:30 WARNING voz [google] falhou: segredo GOOGLE_TTS_API_KEY não configurado
+11:42:30 WARNING motor google indisponível: Nenhum motor de voz funcionou: google: segredo GOOGLE_TTS_API_KEY não configurado
+11:42:30 INFO voz [edge] teste_edge.wav
+11:42:30 INFO narrador do vídeo: edge
+11:42:32 INFO voz [edge] bloco_06.wav
+11:42:32 WARNING narração com a voz reserva (edge) para não arriscar instrução lida
+11:42:32 INFO Processing audio with duration 01:19.872
+11:42:33 INFO VAD filter removed 00:00.000 of audio
+11:42:43 WARNING áudio do bloco 7 reprovado (19 de 191 palavras ouvidas não estão no roteiro) — narrando de novo
+11:43:06 INFO Processing audio with duration 01:23.612
+11:43:06 INFO VAD filter removed 00:00.000 of audio
+11:43:19 WARNING voz falou fora do roteiro em bloco_07.wav — aparando ('Directors Notes – Do Not Read Aloud Na arre em português do Brasil, consultar qu…')
+11:43:19 INFO Processing audio with duration 01:06.392
+11:43:19 INFO VAD filter removed 00:00.000 of audio
+11:43:30 WARNING narração REPROVADA (tentativa 1): 22 de 188 palavras ouvidas não estão no roteiro — refazendo
+11:43:49 INFO Processing audio with duration 01:11.722
+11:43:49 INFO VAD filter removed 00:00.000 of audio
+11:44:00 WARNING voz falou fora do roteiro em bloco_07.wav — aparando ('Directors Notes, do now read aloud, Brazilian Portuguese, Natural Warman, Lively…')
+11:44:01 INFO Processing audio with duration 01:03.282
+11:44:01 INFO VAD filter removed 00:00.000 of audio
+11:44:11 WARNING narração REPROVADA (tentativa 2): 20 de 191 palavras ouvidas não estão no roteiro — refazendo
+11:44:30 INFO Processing audio with duration 01:08.852
+11:44:31 INFO VAD filter removed 00:00.000 of audio
+11:44:42 WARNING voz falou fora do roteiro em bloco_07.wav — aparando ('Dilector's Notes. Do not read aloud. Brazilian Portuguese. Natural, warm and liv…')
+11:44:42 INFO Processing audio with duration 01:00.452
+11:44:42 INFO VAD filter removed 00:00.016 of audio
+11:44:53 WARNING narração REPROVADA (tentativa 3): 26 de 190 palavras ouvidas não estão no roteiro — refazendo
+11:44:53 WARNING motor google indisponível: Nenhum motor de voz funcionou: 
+11:44:54 INFO voz [edge] teste_edge.wav
+11:44:54 INFO narrador do vídeo: edge
+11:45:14 INFO voz [edge] bloco_07.wav
+11:45:14 WARNING narração com a voz reserva (edge) para não arriscar instrução lida
+11:45:14 INFO Processing audio with duration 01:11.131
+11:45:15 INFO VAD filter removed 00:00.000 of audio
+11:45:25 INFO Processing audio with duration 00:59.291
+11:45:25 INFO VAD filter removed 00:00.000 of audio
+11:45:34 INFO Processing audio with duration 01:20.971
+11:45:34 INFO VAD filter removed 00:00.000 of audio
+11:45:45 INFO Processing audio with duration 01:16.611
+11:45:45 INFO VAD filter removed 00:00.000 of audio
+11:45:55 INFO Processing audio with duration 01:12.091
+11:45:55 INFO VAD filter removed 00:00.000 of audio
+11:46:06 INFO Processing audio with duration 00:58.811
+11:46:06 INFO VAD filter removed 00:00.000 of audio
+11:46:14 INFO Processing audio with duration 01:11.331
+11:46:14 INFO VAD filter removed 00:00.000 of audio
+11:46:25 INFO Processing audio with duration 01:00.611
+11:46:25 INFO VAD filter removed 00:00.000 of audio
+11:46:34 INFO Processing audio with duration 01:10.162
+11:46:34 INFO VAD filter removed 00:00.000 of audio
+11:46:46 INFO Processing audio with duration 01:37.752
+11:46:46 INFO VAD filter removed 00:00.000 of audio
+11:46:58 WARNING áudio do bloco 17 reprovado (19 de 233 palavras ouvidas não estão no roteiro) — narrando de novo
+11:47:28 INFO Processing audio with duration 01:36.342
+11:47:28 INFO VAD filter removed 00:00.000 of audio
+11:47:43 INFO Processing audio with duration 01:36.342
+11:47:43 INFO VAD filter removed 00:00.000 of audio
+11:47:58 WARNING narração REPROVADA (tentativa 1): instrução lida: 'Na arre em português do Brasil, consultar que brasileiro neutro, como um youtube'; palavras da instrução: antes brasileiro carismatico curtas dinamico explicando ironia jovem neutro pausas piadas portugues; 53 de 270 palavras ouvidas não estão no roteiro; falou 113% do tamanho do roteiro (sobrou fala) — refazendo
+11:48:24 INFO Processing audio with duration 01:27.312
+11:48:24 INFO VAD filter removed 00:00.000 of audio
+11:48:39 INFO Processing audio with duration 01:27.312
+11:48:39 INFO VAD filter removed 00:00.000 of audio
+11:48:53 WARNING narração REPROVADA (tentativa 2): instrução lida: 'Directors Notes Do Not Read Aloud Brasília Português Natural Warm and Lively You'; palavras da instrução: aloud directors notes portugues read transcript; 35 de 254 palavras ouvidas não estão no roteiro — refazendo
+11:49:20 INFO Processing audio with duration 01:29.632
+11:49:20 INFO VAD filter removed 00:00.000 of audio
+11:49:35 INFO Processing audio with duration 01:29.632
+11:49:35 INFO VAD filter removed 00:00.000 of audio
+11:49:49 WARNING narração REPROVADA (tentativa 3): instrução lida: 'Portugues brasileiros. Natura, quente e jovem narrador jovem.'; palavras da instrução: jovem narrador portugues; 38 de 252 palavras ouvidas não estão no roteiro — refazendo
+11:49:49 WARNING motor google indisponível: Nenhum motor de voz funcionou: 
+11:49:50 INFO voz [edge] teste_edge.wav
+11:49:50 INFO narrador do vídeo: edge
+11:49:52 INFO voz [edge] bloco_17.wav
+11:49:52 WARNING narração com a voz reserva (edge) para não arriscar instrução lida
+11:49:52 INFO Processing audio with duration 01:14.136
+11:49:52 INFO VAD filter removed 00:00.000 of audio
+11:50:01 INFO Processing audio with duration 01:03.182
+11:50:01 INFO VAD filter removed 00:00.112 of audio
+11:50:11 INFO Processing audio with duration 01:08.502
+11:50:11 INFO VAD filter removed 00:00.000 of audio
+11:50:21 INFO Processing audio with duration 00:55.002
+11:50:21 INFO VAD filter removed 00:00.000 of audio
+11:50:29 INFO Processing audio with duration 01:21.312
+11:50:29 INFO VAD filter removed 00:00.000 of audio
+11:50:39 INFO Processing audio with duration 01:13.776
+11:50:39 INFO VAD filter removed 00:00.000 of audio
+11:50:50 INFO Processing audio with duration 01:19.152
+11:50:50 INFO VAD filter removed 00:00.000 of audio
+11:51:00 INFO Processing audio with duration 01:07.968
+11:51:00 INFO VAD filter removed 00:00.000 of audio
+11:51:09 INFO Processing audio with duration 01:13.584
+11:51:09 INFO VAD filter removed 00:00.000 of audio
+11:51:18 INFO Processing audio with duration 01:19.752
+11:51:18 INFO VAD filter removed 00:00.000 of audio
+11:51:28 WARNING áudio do bloco 27 reprovado (16 de 186 palavras ouvidas não estão no roteiro) — narrando de novo
+11:51:52 INFO Processing audio with duration 01:20.292
+11:51:52 INFO VAD filter removed 00:00.000 of audio
+11:52:04 INFO Processing audio with duration 01:20.292
+11:52:04 INFO VAD filter removed 00:00.000 of audio
+11:52:16 WARNING narração REPROVADA (tentativa 1): instrução lida: 'Na reem português do Brasil, consulta aqui brasileiro neutro, como um youtuber j'; palavras da instrução: antes carismatico curtas dinamico explicando historia humor ironia jovem neutro pausas piadas; 46 de 222 palavras ouvidas não estão no roteiro; falou 116% do tamanho do roteiro (sobrou fala) — refazendo
+11:52:16 WARNING Gemini TTS: cota do modelo gemini-3.8-flash-tts acabou — trocando de modelo
+11:52:44 INFO Processing audio with duration 01:18.880
+11:52:44 INFO VAD filter removed 00:00.208 of audio
+11:52:54 INFO Processing audio with duration 01:18.880
+11:52:54 INFO VAD filter removed 00:00.208 of audio
+11:53:04 WARNING narração REPROVADA (tentativa 2): 16 de 187 palavras ouvidas não estão no roteiro — refazendo
+11:53:29 INFO Processing audio with duration 01:12.440
+11:53:29 INFO VAD filter removed 00:00.000 of audio
+11:53:39 INFO Processing audio with duration 01:12.440
+11:53:39 INFO VAD filter removed 00:00.000 of audio
+11:53:49 WARNING narração REPROVADA (tentativa 3): 15 de 187 palavras ouvidas não estão no roteiro — refazendo
+11:53:49 WARNING motor google indisponível: Nenhum motor de voz funcionou: 
+11:53:49 INFO voz [edge] teste_edge.wav
+11:53:49 INFO narrador do vídeo: edge
+11:53:52 INFO voz [edge] bloco_27.wav
+11:53:52 WARNING narração com a voz reserva (edge) para não arriscar instrução lida
+11:53:52 INFO Processing audio with duration 01:14.040
+11:53:52 INFO VAD filter removed 00:00.000 of audio
+11:54:02 INFO Processing audio with duration 01:25.896
+11:54:02 INFO VAD filter removed 00:00.000 of audio
+11:54:13 WARNING áudio do bloco 29 reprovado (24 de 182 palavras ouvidas não estão no roteiro) — narrando de novo
+11:54:41 WARNING Gemini TTS devolveu resposta sem áudio (gemini-3.1-flash-tts-preview, SAFETY) — tentando de novo
+11:55:12 INFO Processing audio with duration 01:25.680
+11:55:12 INFO VAD filter removed 00:00.000 of audio
+11:55:24 INFO Processing audio with duration 01:25.680
+11:55:24 INFO VAD filter removed 00:00.000 of audio
+11:55:35 WARNING narração REPROVADA (tentativa 1): 25 de 187 palavras ouvidas não estão no roteiro — refazendo
+11:56:02 WARNING Gemini TTS devolveu resposta sem áudio (gemini-3.1-flash-tts-preview, SAFETY) — tentando de novo
+11:56:47 INFO Processing audio with duration 01:18.491
+11:56:47 INFO VAD filter removed 00:00.000 of audio
+11:56:57 INFO Processing audio with duration 01:18.491
+11:56:57 INFO VAD filter removed 00:00.000 of audio
+11:57:07 WARNING narração REPROVADA (tentativa 2): 26 de 185 palavras ouvidas não estão no roteiro — refazendo
+11:57:38 INFO Processing audio with duration 01:15.651
+11:57:38 INFO VAD filter removed 00:00.000 of audio
+11:57:49 INFO Processing audio with duration 01:15.651
+11:57:49 INFO VAD filter removed 00:00.000 of audio
+11:58:00 WARNING narração REPROVADA (tentativa 3): 25 de 185 palavras ouvidas não estão no roteiro — refazendo
+11:58:00 WARNING motor google indisponível: Nenhum motor de voz funcionou: 
+11:58:01 INFO voz [edge] teste_edge.wav
+11:58:01 INFO narrador do vídeo: edge
+11:58:23 INFO voz [edge] bloco_29.wav
+11:58:23 WARNING narração com a voz reserva (edge) para não arriscar instrução lida
+11:58:23 INFO Processing audio with duration 01:24.384
+11:58:23 INFO VAD filter removed 00:00.000 of audio
+11:58:34 INFO Processing audio with duration 01:24.312
+11:58:34 INFO VAD filter removed 00:00.000 of audio
+11:58:46 INFO Processing audio with duration 01:26.040
+11:58:46 INFO VAD filter removed 00:00.000 of audio
+11:58:57 INFO Processing audio with duration 01:29.088
+11:58:58 INFO VAD filter removed 00:00.000 of audio
+11:59:09 INFO Processing audio with duration 01:44.760
+11:59:09 INFO VAD filter removed 00:00.000 of audio
+11:59:24 INFO gerando 136 ilustrações…
+12:00:43 INFO ilustrações prontas: 136 geradas (136 pedidas)
+12:00:44 INFO Processing audio with duration 00:33.887
+12:00:44 INFO VAD filter removed 00:00.000 of audio
+12:00:51 INFO bloco 1: 33.9s, 120 palavras reconhecidas
+12:01:03 INFO cena 1 pronta (1.9s, total 2s)
+12:01:12 INFO cena 2 pronta (1.0s, total 3s)
+12:01:18 INFO cena 3 pronta (2.8s, total 6s)
+12:01:26 INFO cena 4 pronta (2.8s, total 8s)
+12:01:33 INFO cena 5 pronta (1.5s, total 10s)
+12:01:41 INFO cena 6 pronta (3.0s, total 13s)
+12:01:48 INFO cena 7 pronta (2.6s, total 16s)
+12:02:29 INFO cena 8 pronta (2.9s, total 18s)
+12:02:37 INFO cena 9 pronta (2.8s, total 21s)
+12:02:43 INFO cena 10 pronta (3.7s, total 25s)
+12:02:49 INFO cena 11 pronta (1.9s, total 27s)
+12:03:02 INFO cena 12 pronta (4.5s, total 31s)
+12:03:10 INFO cena 13 pronta (2.5s, total 34s)
+12:03:11 INFO Processing audio with duration 00:53.153
+12:03:11 INFO VAD filter removed 00:00.000 of audio
+12:03:20 INFO bloco 2: 53.2s, 167 palavras reconhecidas
+12:03:34 INFO cena 14 pronta (7.0s, total 41s)
+12:03:43 INFO cena 15 pronta (4.1s, total 45s)
+12:03:54 INFO cena 16 pronta (5.4s, total 50s)
+12:03:54 WARNING nenhuma imagem livre para 'El Cristiano cannon inscription Paraguay museum Rio' — usando cartão
+12:03:55 WARNING nenhuma imagem livre para 'El Cristiano cannon inscription' — usando cartão
+12:03:56 WARNING nenhuma imagem livre para 'El Cristiano cannon' — usando cartão
+12:03:57 INFO imagem 'El Cristiano' ← wikimedia
+12:03:57 INFO imagem para 'El Cristiano cannon inscription Paraguay museum Rio' achada buscando 'El Cristiano'
+12:04:07 INFO cena 17 pronta (4.6s, total 55s)
+12:04:16 INFO cena 18 pronta (3.3s, total 58s)
+12:04:28 INFO cena 19 pronta (6.6s, total 65s)
+12:04:38 INFO cena 20 pronta (4.5s, total 69s)
+12:04:49 INFO cena 21 pronta (5.0s, total 74s)
+12:05:04 INFO cena 22 pronta (8.5s, total 83s)
+12:05:20 INFO cena 23 pronta (4.2s, total 87s)
+12:05:21 INFO Processing audio with duration 00:22.993
+12:05:21 INFO VAD filter removed 00:00.000 of audio
+12:05:24 WARNING transcrição muito diferente do roteiro (36%) — usando proporção de texto
+12:05:25 INFO bloco 3: 23.0s, 69 palavras reconhecidas
+12:05:31 INFO cena 24 pronta (1.6s, total 89s)
+12:05:38 INFO cena 25 pronta (1.9s, total 91s)
+12:05:44 INFO cena 26 pronta (1.0s, total 92s)
+12:05:51 INFO cena 27 pronta (1.9s, total 93s)
+12:05:56 INFO cena 28 pronta (1.4s, total 95s)
+12:06:03 INFO cena 29 pronta (1.8s, total 97s)
+12:06:38 INFO cena 30 pronta (1.9s, total 99s)
+12:06:45 INFO cena 31 pronta (1.8s, total 100s)
+12:06:51 INFO cena 32 pronta (1.2s, total 102s)
+12:06:58 INFO cena 33 pronta (2.3s, total 104s)
+12:07:05 INFO cena 34 pronta (1.9s, total 106s)
+12:07:13 INFO cena 35 pronta (3.3s, total 109s)
+12:07:18 INFO cena 36 pronta (1.0s, total 110s)
+12:07:19 INFO Processing audio with duration 01:15.183
+12:07:20 INFO VAD filter removed 00:00.000 of audio
+12:07:30 INFO bloco 4: 75.2s, 172 palavras reconhecidas
+12:07:48 INFO cena 37 pronta (10.3s, total 120s)
+12:08:02 INFO cena 38 pronta (8.1s, total 128s)
+12:08:23 INFO cena 39 pronta (8.9s, total 137s)
+12:08:40 INFO cena 40 pronta (9.9s, total 147s)
+12:08:53 INFO cena 41 pronta (6.3s, total 154s)
+12:09:03 INFO cena 42 pronta (4.6s, total 158s)
+12:09:17 INFO cena 43 pronta (6.6s, total 165s)
+12:09:30 INFO cena 44 pronta (6.3s, total 171s)
+12:09:51 INFO cena 45 pronta (9.5s, total 180s)
+12:10:01 INFO cena 46 pronta (4.8s, total 185s)
+12:10:02 INFO Processing audio with duration 00:57.179
+12:10:02 INFO VAD filter removed 00:00.000 of audio
+12:10:12 INFO bloco 5: 57.2s, 177 palavras reconhecidas
+12:10:27 INFO cena 47 pronta (7.3s, total 193s)
+12:10:40 INFO cena 48 pronta (6.2s, total 199s)
+12:10:53 INFO cena 49 pronta (3.4s, total 202s)
+12:11:00 INFO cena 50 pronta (6.2s, total 208s)
+12:11:09 INFO cena 51 pronta (3.9s, total 212s)
+12:11:21 INFO cena 52 pronta (5.3s, total 218s)
+12:11:33 INFO cena 53 pronta (6.1s, total 224s)
+12:11:48 INFO cena 54 pronta (6.7s, total 230s)
+12:12:02 INFO cena 55 pronta (7.0s, total 237s)
+12:12:13 INFO cena 56 pronta (5.2s, total 243s)
+12:12:15 INFO Processing audio with duration 01:17.816
+12:12:15 INFO VAD filter removed 00:00.000 of audio
+12:12:25 INFO bloco 6: 77.8s, 196 palavras reconhecidas
+12:12:41 INFO cena 57 pronta (7.6s, total 250s)
+12:12:47 INFO cena 58 pronta (3.6s, total 254s)
+12:13:02 INFO cena 59 pronta (5.3s, total 259s)
+12:13:23 INFO cena 60 pronta (5.1s, total 264s)
+12:13:33 INFO cena 61 pronta (4.0s, total 268s)
+12:13:50 INFO cena 62 pronta (7.3s, total 275s)
+12:14:05 INFO cena 63 pronta (7.7s, total 283s)
+12:14:26 INFO cena 64 pronta (4.7s, total 288s)
+12:14:33 INFO cena 65 pronta (5.0s, total 293s)
+12:14:50 INFO cena 66 pronta (9.9s, total 303s)
+12:15:01 INFO cena 67 pronta (5.4s, total 308s)
+12:15:15 INFO cena 68 pronta (7.5s, total 315s)
+12:15:27 INFO cena 69 pronta (4.8s, total 320s)
+12:15:28 INFO Processing audio with duration 01:19.164
+12:15:28 INFO VAD filter removed 00:00.000 of audio
+12:15:40 INFO bloco 7: 79.2s, 190 palavras reconhecidas
+12:15:56 INFO cena 70 pronta (8.5s, total 329s)
+12:16:05 INFO cena 71 pronta (4.7s, total 333s)
+12:16:20 INFO cena 72 pronta (7.5s, total 341s)
+12:16:32 INFO cena 73 pronta (6.6s, total 348s)
+12:16:42 INFO cena 74 pronta (5.0s, total 353s)
+12:16:54 INFO cena 75 pronta (6.5s, total 359s)
+12:17:05 INFO cena 76 pronta (5.8s, total 365s)
+12:17:24 INFO cena 77 pronta (7.3s, total 372s)
+12:17:36 INFO cena 78 pronta (6.6s, total 379s)
+12:17:53 INFO cena 79 pronta (10.2s, total 389s)
+12:18:04 INFO cena 80 pronta (6.4s, total 395s)
+12:18:14 INFO cena 81 pronta (4.0s, total 399s)
+12:18:15 INFO Processing audio with duration 01:11.054
+12:18:15 INFO VAD filter removed 00:00.000 of audio
+12:18:26 INFO bloco 8: 71.1s, 183 palavras reconhecidas
+12:18:36 INFO cena 82 pronta (3.4s, total 403s)
+12:18:46 INFO cena 83 pronta (4.2s, total 407s)
+12:18:46 WARNING nenhuma imagem livre para 'Voluntários da Pátria decreto 1865' — usando cartão
+12:18:47 WARNING nenhuma imagem livre para 'Voluntários da Pátria decreto' — usando cartão
+12:18:49 INFO imagem 'Voluntários da Pátria' ← openverse
+12:18:49 INFO imagem para 'Voluntários da Pátria decreto 1865' achada buscando 'Voluntários da Pátria'
+12:18:59 INFO cena 84 pronta (4.0s, total 411s)
+12:19:12 INFO cena 85 pronta (6.6s, total 418s)
+12:19:24 INFO cena 86 pronta (5.9s, total 424s)
+12:19:31 INFO cena 87 pronta (2.2s, total 426s)
+12:19:32 WARNING nenhuma imagem livre para 'Jovita Feitosa voluntária portrait 1865' — usando cartão
+12:19:32 WARNING nenhuma imagem livre para 'Jovita Feitosa voluntária 1865' — usando cartão
+12:19:33 WARNING nenhuma imagem livre para 'Jovita Feitosa voluntária' — usando cartão
+12:19:34 INFO imagem 'Jovita Feitosa' ← wikimedia
+12:19:34 INFO imagem para 'Jovita Feitosa voluntária portrait 1865' achada buscando 'Jovita Feitosa'
+12:19:44 INFO cena 88 pronta (5.3s, total 431s)
+12:19:55 INFO cena 89 pronta (4.8s, total 436s)
+12:20:12 INFO cena 90 pronta (5.9s, total 442s)
+12:20:21 INFO cena 91 pronta (2.5s, total 444s)
+12:20:31 INFO cena 92 pronta (4.6s, total 449s)
+12:20:43 INFO cena 93 pronta (5.7s, total 455s)
+12:20:58 INFO cena 94 pronta (8.6s, total 463s)
+12:21:12 INFO cena 95 pronta (7.4s, total 471s)
+12:21:13 INFO Processing audio with duration 00:59.249
+12:21:13 INFO VAD filter removed 00:00.000 of audio
+12:21:22 INFO bloco 9: 59.2s, 165 palavras reconhecidas
+12:21:38 INFO cena 96 pronta (7.8s, total 478s)
+12:21:46 INFO cena 97 pronta (2.9s, total 481s)
+12:21:56 INFO cena 98 pronta (4.4s, total 486s)
+12:22:08 INFO cena 99 pronta (6.2s, total 492s)
+12:22:22 INFO cena 100 pronta (6.3s, total 498s)
+12:22:32 INFO cena 101 pronta (4.4s, total 503s)
+12:22:47 INFO cena 102 pronta (8.5s, total 511s)
+12:23:01 INFO cena 103 pronta (6.7s, total 518s)
+12:23:17 INFO cena 104 pronta (8.0s, total 526s)
+12:23:26 INFO cena 105 pronta (3.9s, total 530s)
+12:23:27 INFO Processing audio with duration 01:20.958
+12:23:27 INFO VAD filter removed 00:00.000 of audio
+12:23:38 INFO bloco 10: 81.0s, 203 palavras reconhecidas
+12:23:59 INFO cena 106 pronta (10.8s, total 541s)
+12:24:10 INFO cena 107 pronta (4.8s, total 545s)
+12:24:11 WARNING nenhuma imagem livre para 'Tratado da Tríplice Aliança 1865 documento' — usando cartão
+12:24:12 INFO imagem 'Tratado da Tríplice Aliança' ← wikimedia
+12:24:12 INFO imagem para 'Tratado da Tríplice Aliança 1865 documento' achada buscando 'Tratado da Tríplice Aliança'
+12:24:29 INFO cena 108 pronta (8.9s, total 554s)
+12:24:37 INFO cena 109 pronta (3.0s, total 557s)
+12:24:48 INFO cena 110 pronta (5.2s, total 562s)
+12:25:02 INFO cena 111 pronta (6.5s, total 569s)
+12:25:12 INFO cena 112 pronta (4.8s, total 574s)
+12:25:23 INFO cena 113 pronta (5.7s, total 580s)
+12:25:36 INFO cena 114 pronta (7.0s, total 586s)
+12:25:48 INFO cena 115 pronta (5.7s, total 592s)
+12:26:01 INFO cena 116 pronta (6.5s, total 599s)
+12:26:12 INFO cena 117 pronta (5.3s, total 604s)
+12:26:25 INFO cena 118 pronta (6.7s, total 611s)
+12:26:26 INFO Processing audio with duration 01:16.440
+12:26:26 INFO VAD filter removed 00:00.000 of audio
+12:26:37 INFO bloco 11: 76.4s, 174 palavras reconhecidas
+12:26:52 INFO cena 119 pronta (9.1s, total 620s)
+12:27:04 INFO cena 120 pronta (5.1s, total 625s)
+12:27:21 INFO cena 121 pronta (10.7s, total 636s)
+12:27:24 INFO imagem 'Victor Meirelles Batalha Naval do Riachuelo painting' ← wikimedia
+12:27:36 INFO cena 122 pronta (5.5s, total 641s)
+12:27:47 INFO cena 123 pronta (4.5s, total 646s)
+12:27:56 INFO cena 124 pronta (10.0s, total 656s)
+12:28:07 INFO cena 125 pronta (4.2s, total 660s)
+12:28:20 INFO cena 126 pronta (6.5s, total 666s)
+12:28:38 INFO cena 127 pronta (9.6s, total 676s)
+12:28:47 INFO cena 128 pronta (4.5s, total 680s)
+12:29:00 INFO cena 129 pronta (6.8s, total 687s)
+12:29:02 INFO Processing audio with duration 01:12.009
+12:29:02 INFO VAD filter removed 00:00.000 of audio
+12:29:14 INFO bloco 12: 72.0s, 189 palavras reconhecidas
+12:29:32 INFO cena 130 pronta (4.8s, total 692s)
+12:29:43 INFO cena 131 pronta (4.6s, total 697s)
+12:29:53 INFO cena 132 pronta (4.1s, total 701s)
+12:30:16 INFO cena 133 pronta (8.4s, total 709s)
+12:30:28 INFO cena 134 pronta (5.6s, total 715s)
+12:30:38 INFO cena 135 pronta (4.6s, total 719s)
+12:30:56 INFO cena 136 pronta (7.8s, total 727s)
+12:31:07 INFO cena 137 pronta (4.9s, total 732s)
+12:31:19 INFO cena 138 pronta (6.4s, total 738s)
+12:31:28 INFO cena 139 pronta (4.6s, total 743s)
+12:31:41 INFO cena 140 pronta (6.6s, total 750s)
+12:31:59 INFO cena 141 pronta (9.7s, total 759s)
+12:32:00 INFO Processing audio with duration 00:58.720
+12:32:00 INFO VAD filter removed 00:00.000 of audio
+12:32:09 INFO bloco 13: 58.7s, 162 palavras reconhecidas
+12:32:24 INFO cena 142 pronta (7.8s, total 767s)
+12:32:36 INFO cena 143 pronta (5.2s, total 772s)
+12:33:29 INFO cena 144 pronta (4.2s, total 776s)
+12:33:43 INFO cena 145 pronta (6.0s, total 782s)
+12:33:50 INFO cena 146 pronta (6.4s, total 789s)
+12:34:01 INFO cena 147 pronta (5.3s, total 794s)
+12:34:16 INFO cena 148 pronta (7.4s, total 801s)
+12:34:27 INFO cena 149 pronta (5.9s, total 807s)
+12:34:36 INFO cena 150 pronta (4.0s, total 811s)
+12:34:50 INFO cena 151 pronta (6.7s, total 818s)
+12:34:51 INFO Processing audio with duration 01:11.331
+12:34:51 INFO VAD filter removed 00:00.000 of audio
+12:35:03 INFO bloco 14: 71.3s, 194 palavras reconhecidas
+12:35:21 INFO cena 152 pronta (6.0s, total 824s)
+12:35:31 INFO cena 153 pronta (5.0s, total 829s)
+12:35:49 INFO cena 154 pronta (9.6s, total 839s)
+12:36:04 INFO cena 155 pronta (7.6s, total 846s)
+12:36:18 INFO cena 156 pronta (7.5s, total 854s)
+12:36:34 INFO cena 157 pronta (9.1s, total 863s)
+12:37:34 INFO cena 158 pronta (4.8s, total 868s)
+12:37:46 INFO cena 159 pronta (6.3s, total 874s)
+12:37:56 INFO cena 160 pronta (4.9s, total 879s)
+12:38:08 INFO cena 161 pronta (5.7s, total 885s)
+12:38:18 INFO cena 162 pronta (4.8s, total 889s)
+12:38:19 INFO Processing audio with duration 01:00.541
+12:38:19 INFO VAD filter removed 00:00.000 of audio
+12:38:29 INFO bloco 15: 60.5s, 171 palavras reconhecidas
+12:38:47 INFO cena 163 pronta (3.5s, total 893s)
+12:38:48 WARNING busca British parliamentary blue book 19th century falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=British+parliamentary+blue+book+19th+century&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+12:38:48 WARNING nenhuma imagem livre para 'British parliamentary blue book 19th century' — usando cartão
+12:38:48 WARNING busca British parliamentary blue book falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=British+parliamentary+blue+book&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+12:38:48 WARNING nenhuma imagem livre para 'British parliamentary blue book' — usando cartão
+12:38:48 WARNING busca British parliamentary blue falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=British+parliamentary+blue&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+12:38:48 WARNING nenhuma imagem livre para 'British parliamentary blue' — usando cartão
+12:38:50 INFO imagem 'British parliamentary' ← wikimedia
+12:38:50 INFO imagem para 'British parliamentary blue book 19th century' achada buscando 'British parliamentary'
+12:39:05 INFO cena 164 pronta (7.1s, total 900s)
+12:39:23 INFO cena 165 pronta (7.1s, total 907s)
+12:39:33 INFO cena 166 pronta (5.4s, total 912s)
+12:39:44 INFO cena 167 pronta (5.2s, total 918s)
+12:39:55 INFO cena 168 pronta (5.2s, total 923s)
+12:40:15 INFO cena 169 pronta (8.7s, total 932s)
+12:40:28 INFO cena 170 pronta (6.3s, total 938s)
+12:40:37 INFO cena 171 pronta (4.2s, total 942s)
+12:40:53 INFO cena 172 pronta (7.8s, total 950s)
+12:40:54 INFO Processing audio with duration 01:09.998
+12:40:54 INFO VAD filter removed 00:00.000 of audio
+12:41:05 INFO bloco 16: 70.0s, 205 palavras reconhecidas
+12:41:14 INFO cena 173 pronta (5.1s, total 955s)
+12:41:32 INFO cena 174 pronta (5.5s, total 961s)
+12:41:33 WARNING busca Batalha de Tuiuti Cândido López painting falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Batalha+de+Tuiuti+C%C3%A2ndido+L%C3%B3pez+painting&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+12:41:33 WARNING nenhuma imagem livre para 'Batalha de Tuiuti Cândido López painting' — usando cartão
+12:41:33 WARNING busca Batalha de Tuiuti Cândido falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Batalha+de+Tuiuti+C%C3%A2ndido&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+12:41:33 WARNING nenhuma imagem livre para 'Batalha de Tuiuti Cândido' — usando cartão
+12:41:34 INFO imagem 'Batalha de Tuiuti' ← wikimedia
+12:41:34 INFO imagem para 'Batalha de Tuiuti Cândido López painting' achada buscando 'Batalha de Tuiuti'
+12:41:43 INFO cena 175 pronta (3.4s, total 964s)
+12:41:52 INFO cena 176 pronta (6.2s, total 970s)
+12:42:01 INFO cena 177 pronta (4.0s, total 974s)
+12:42:13 INFO cena 178 pronta (5.0s, total 979s)
+12:42:32 INFO cena 179 pronta (10.7s, total 990s)
+12:42:49 INFO cena 180 pronta (8.9s, total 999s)
+12:43:00 INFO cena 181 pronta (2.9s, total 1002s)
+12:43:13 INFO cena 182 pronta (6.1s, total 1008s)
+12:43:13 WARNING busca Dom Obá II d'África portrait falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Dom+Ob%C3%A1+II+d%27%C3%81frica+portrait&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+12:43:13 WARNING nenhuma imagem livre para 'Dom Obá II d'África portrait' — usando cartão
+12:43:14 WARNING busca Dom Obá II d'África falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Dom+Ob%C3%A1+II+d%27%C3%81frica&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+12:43:14 WARNING nenhuma imagem livre para 'Dom Obá II d'África' — usando cartão
+12:43:14 WARNING busca Dom Obá II falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Dom+Ob%C3%A1+II&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+12:43:14 WARNING nenhuma imagem livre para 'Dom Obá II' — usando cartão
+12:43:15 INFO imagem 'Dom Obá' ← wikimedia
+12:43:15 INFO imagem para 'Dom Obá II d'África portrait' achada buscando 'Dom Obá'
+12:43:26 INFO cena 183 pronta (4.5s, total 1012s)
+12:43:41 INFO cena 184 pronta (7.5s, total 1020s)
+12:43:43 INFO Processing audio with duration 01:37.193
+12:43:43 INFO VAD filter removed 00:00.000 of audio
+12:43:56 INFO bloco 17: 97.2s, 234 palavras reconhecidas
+12:44:06 INFO cena 185 pronta (4.5s, total 1024s)
+12:44:23 INFO cena 186 pronta (8.7s, total 1033s)
+12:44:34 INFO cena 187 pronta (5.1s, total 1038s)
+12:45:00 INFO cena 188 pronta (11.3s, total 1049s)
+12:45:12 INFO cena 189 pronta (5.4s, total 1055s)
+12:45:34 INFO cena 190 pronta (8.9s, total 1064s)
+12:45:47 INFO cena 191 pronta (6.7s, total 1070s)
+12:46:02 INFO cena 192 pronta (8.1s, total 1078s)
+12:46:15 INFO cena 193 pronta (6.9s, total 1085s)
+12:46:29 INFO cena 194 pronta (7.6s, total 1093s)
+12:46:50 INFO cena 195 pronta (9.2s, total 1102s)
+12:47:07 INFO cena 196 pronta (9.4s, total 1111s)
+12:47:17 INFO cena 197 pronta (5.6s, total 1117s)
+12:47:18 INFO Processing audio with duration 01:13.597
+12:47:18 INFO VAD filter removed 00:00.000 of audio
+12:47:28 INFO bloco 18: 73.6s, 173 palavras reconhecidas
+12:47:38 INFO cena 198 pronta (4.5s, total 1122s)
+12:47:57 INFO cena 199 pronta (10.5s, total 1132s)
+12:48:07 INFO cena 200 pronta (5.4s, total 1137s)
+12:48:20 INFO cena 201 pronta (5.2s, total 1143s)
+12:48:30 INFO cena 202 pronta (4.3s, total 1147s)
+12:48:39 INFO cena 203 pronta (6.6s, total 1154s)
+12:48:53 INFO cena 204 pronta (8.0s, total 1162s)
+12:49:00 INFO cena 205 pronta (5.9s, total 1168s)
+12:49:10 INFO cena 206 pronta (4.6s, total 1172s)
+12:49:20 INFO cena 207 pronta (4.5s, total 1177s)
+12:49:33 INFO cena 208 pronta (7.1s, total 1184s)
+12:49:46 INFO cena 209 pronta (6.9s, total 1191s)
+12:49:47 INFO Processing audio with duration 01:02.823
+12:49:47 INFO VAD filter removed 00:00.000 of audio
+12:49:57 INFO bloco 19: 62.8s, 171 palavras reconhecidas
+12:49:58 WARNING busca Cándido López pintor portrait Argentina falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=C%C3%A1ndido+L%C3%B3pez+pintor+portrait+Argentina&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+12:49:58 WARNING nenhuma imagem livre para 'Cándido López pintor portrait Argentina' — usando cartão
+12:49:58 WARNING busca Cándido López pintor Argentina falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=C%C3%A1ndido+L%C3%B3pez+pintor+Argentina&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+12:49:58 WARNING nenhuma imagem livre para 'Cándido López pintor Argentina' — usando cartão
+12:49:59 INFO imagem 'Cándido López pintor' ← wikimedia
+12:49:59 INFO imagem para 'Cándido López pintor portrait Argentina' achada buscando 'Cándido López pintor'
+12:50:11 INFO cena 210 pronta (4.6s, total 1195s)
+12:50:20 INFO cena 211 pronta (4.1s, total 1199s)
+12:50:34 INFO cena 212 pronta (7.3s, total 1207s)
+12:50:35 WARNING busca Cándido López Guerra del Paraguay painting camp falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=C%C3%A1ndido+L%C3%B3pez+Guerra+del+Paraguay+painting+camp&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+12:50:35 WARNING nenhuma imagem livre para 'Cándido López Guerra del Paraguay painting camp' — usando cartão
+12:50:35 WARNING busca Cándido López Guerra del falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=C%C3%A1ndido+L%C3%B3pez+Guerra+del&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+12:50:35 WARNING nenhuma imagem livre para 'Cándido López Guerra del' — usando cartão
+12:50:36 WARNING busca Cándido López Guerra falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=C%C3%A1ndido+L%C3%B3pez+Guerra&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+12:50:36 WARNING nenhuma imagem livre para 'Cándido López Guerra' — usando cartão
+12:50:36 WARNING busca Cándido López falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=C%C3%A1ndido+L%C3%B3pez&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+12:50:36 WARNING nenhuma imagem livre para 'Cándido López' — usando cartão
+12:50:37 INFO imagem 'Paraguay camp' ← wikimedia
+12:50:37 INFO imagem para 'Cándido López Guerra del Paraguay painting camp' achada buscando 'Paraguay camp'
+12:50:46 INFO cena 213 pronta (3.3s, total 1210s)
+12:50:58 INFO cena 214 pronta (6.0s, total 1216s)
+12:50:58 WARNING busca Cándido López batalla panoramic painting tiny soldiers falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=C%C3%A1ndido+L%C3%B3pez+batalla+panoramic+painting+tiny+soldiers&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+12:50:58 WARNING nenhuma imagem livre para 'Cándido López batalla panoramic painting tiny soldiers' — usando cartão
+12:50:59 WARNING busca Cándido López batalla panoramic falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=C%C3%A1ndido+L%C3%B3pez+batalla+panoramic&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+12:50:59 WARNING nenhuma imagem livre para 'Cándido López batalla panoramic' — usando cartão
+12:51:00 INFO imagem 'Cándido López batalla' ← wikimedia
+12:51:00 INFO imagem para 'Cándido López batalla panoramic painting tiny soldiers' achada buscando 'Cándido López batalla'
+12:51:11 INFO cena 215 pronta (5.1s, total 1221s)
+12:51:28 INFO cena 216 pronta (10.7s, total 1232s)
+12:51:41 INFO cena 217 pronta (6.3s, total 1238s)
+12:51:50 INFO cena 218 pronta (4.3s, total 1242s)
+12:52:11 INFO cena 219 pronta (9.1s, total 1251s)
+12:52:17 INFO cena 220 pronta (2.1s, total 1253s)
+12:52:18 INFO Processing audio with duration 01:08.424
+12:52:19 INFO VAD filter removed 00:00.000 of audio
+12:52:29 INFO bloco 20: 68.4s, 187 palavras reconhecidas
+12:52:39 INFO cena 221 pronta (3.8s, total 1257s)
+12:52:53 INFO cena 222 pronta (7.6s, total 1265s)
+12:53:08 INFO cena 223 pronta (8.0s, total 1273s)
+12:53:15 INFO cena 224 pronta (3.2s, total 1276s)
+12:53:32 INFO cena 225 pronta (9.2s, total 1285s)
+12:53:46 INFO cena 226 pronta (8.1s, total 1293s)
+12:53:57 INFO cena 227 pronta (8.8s, total 1302s)
+12:54:08 INFO cena 228 pronta (5.4s, total 1308s)
+12:54:09 WARNING busca Black Brazilian soldier Paraguayan War photograph falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Black+Brazilian+soldier+Paraguayan+War+photograph&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+12:54:09 WARNING nenhuma imagem livre para 'Black Brazilian soldier Paraguayan War photograph' — usando cartão
+12:54:09 WARNING busca Black Brazilian soldier Paraguayan falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Black+Brazilian+soldier+Paraguayan&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+12:54:09 WARNING nenhuma imagem livre para 'Black Brazilian soldier Paraguayan' — usando cartão
+12:54:09 WARNING busca Black Brazilian soldier falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Black+Brazilian+soldier&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+12:54:09 WARNING nenhuma imagem livre para 'Black Brazilian soldier' — usando cartão
+12:54:11 INFO imagem 'Black Brazilian' ← wikimedia
+12:54:11 INFO imagem para 'Black Brazilian soldier Paraguayan War photograph' achada buscando 'Black Brazilian'
+12:54:21 INFO cena 229 pronta (4.7s, total 1312s)
+12:54:29 INFO cena 230 pronta (4.0s, total 1316s)
+12:54:39 INFO cena 231 pronta (5.5s, total 1322s)
+12:54:40 INFO Processing audio with duration 00:54.941
+12:54:40 INFO VAD filter removed 00:00.000 of audio
+12:54:49 INFO bloco 21: 54.9s, 162 palavras reconhecidas
+12:54:57 INFO cena 232 pronta (3.3s, total 1325s)
+12:55:12 INFO cena 233 pronta (8.5s, total 1334s)
+12:55:25 INFO cena 234 pronta (6.7s, total 1340s)
+12:55:38 INFO cena 235 pronta (6.9s, total 1347s)
+12:55:39 WARNING busca Ana Néri enfermeira portrait falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Ana+N%C3%A9ri+enfermeira+portrait&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+12:55:39 WARNING nenhuma imagem livre para 'Ana Néri enfermeira portrait' — usando cartão
+12:55:40 INFO imagem 'Ana Néri enfermeira' ← wikimedia
+12:55:40 INFO imagem para 'Ana Néri enfermeira portrait' achada buscando 'Ana Néri enfermeira'
+12:55:49 INFO cena 236 pronta (4.1s, total 1351s)
+12:55:59 INFO cena 237 pronta (3.1s, total 1354s)
+12:56:09 INFO cena 238 pronta (4.6s, total 1359s)
+12:56:26 INFO cena 239 pronta (9.7s, total 1369s)
+12:56:39 INFO cena 240 pronta (8.1s, total 1377s)
+12:56:40 INFO Processing audio with duration 01:20.736
+12:56:41 INFO VAD filter removed 00:00.000 of audio
+12:56:52 INFO bloco 22: 80.7s, 185 palavras reconhecidas
+12:57:01 INFO cena 241 pronta (3.8s, total 1381s)
+12:57:16 INFO cena 242 pronta (10.3s, total 1391s)
+12:57:30 INFO cena 243 pronta (8.3s, total 1399s)
+12:57:43 INFO cena 244 pronta (5.9s, total 1405s)
+12:57:56 INFO cena 245 pronta (6.5s, total 1412s)
+12:58:13 INFO cena 246 pronta (9.0s, total 1421s)
+12:58:21 INFO cena 247 pronta (3.7s, total 1424s)
+12:58:32 INFO cena 248 pronta (5.0s, total 1429s)
+12:58:41 INFO cena 249 pronta (6.4s, total 1436s)
+12:58:55 INFO cena 250 pronta (8.3s, total 1444s)
+12:59:27 INFO cena 251 pronta (13.4s, total 1458s)
+12:59:28 INFO Processing audio with duration 01:13.183
+12:59:28 INFO VAD filter removed 00:00.000 of audio
+12:59:39 INFO bloco 23: 73.2s, 168 palavras reconhecidas
+12:59:58 INFO cena 252 pronta (10.5s, total 1468s)
+13:01:01 INFO cena 253 pronta (8.3s, total 1476s)
+13:01:10 INFO cena 254 pronta (4.1s, total 1480s)
+13:01:22 INFO cena 255 pronta (6.9s, total 1487s)
+13:01:34 INFO cena 256 pronta (5.5s, total 1493s)
+13:02:04 INFO cena 257 pronta (11.1s, total 1504s)
+13:02:15 INFO cena 258 pronta (5.4s, total 1509s)
+13:02:27 INFO cena 259 pronta (7.7s, total 1517s)
+13:02:37 INFO cena 260 pronta (4.6s, total 1522s)
+13:02:53 INFO cena 261 pronta (9.1s, total 1531s)
+13:02:55 INFO Processing audio with duration 01:18.531
+13:02:55 INFO VAD filter removed 00:00.000 of audio
+13:03:06 INFO bloco 24: 78.5s, 186 palavras reconhecidas
+13:03:24 INFO cena 262 pronta (10.1s, total 1541s)
+13:03:36 INFO cena 263 pronta (6.3s, total 1547s)
+13:03:53 INFO cena 264 pronta (6.5s, total 1554s)
+13:04:14 INFO cena 265 pronta (7.6s, total 1561s)
+13:04:31 INFO cena 266 pronta (9.8s, total 1571s)
+13:04:44 INFO cena 267 pronta (5.8s, total 1577s)
+13:04:59 INFO cena 268 pronta (7.9s, total 1585s)
+13:05:09 INFO cena 269 pronta (5.9s, total 1591s)
+13:05:27 INFO cena 270 pronta (9.1s, total 1600s)
+13:05:44 INFO cena 271 pronta (9.5s, total 1609s)
+13:05:45 INFO Processing audio with duration 01:07.318
+13:05:45 INFO VAD filter removed 00:00.000 of audio
+13:05:54 INFO bloco 25: 67.3s, 151 palavras reconhecidas
+13:06:04 INFO cena 272 pronta (5.1s, total 1614s)
+13:06:20 INFO cena 273 pronta (6.0s, total 1620s)
+13:06:35 INFO cena 274 pronta (8.3s, total 1629s)
+13:06:45 INFO cena 275 pronta (5.3s, total 1634s)
+13:06:56 INFO cena 276 pronta (5.0s, total 1639s)
+13:07:13 INFO cena 277 pronta (10.7s, total 1650s)
+13:07:31 INFO cena 278 pronta (9.9s, total 1660s)
+13:07:42 INFO cena 279 pronta (5.5s, total 1665s)
+13:07:53 INFO cena 280 pronta (5.0s, total 1670s)
+13:08:04 INFO cena 281 pronta (6.3s, total 1676s)
+13:08:06 INFO Processing audio with duration 01:12.966
+13:08:06 INFO VAD filter removed 00:00.000 of audio
+13:08:16 INFO bloco 26: 73.0s, 176 palavras reconhecidas
+13:08:37 INFO cena 282 pronta (10.9s, total 1687s)
+13:08:47 INFO cena 283 pronta (5.2s, total 1693s)
+13:08:48 INFO imagem 'Pedro Américo Batalha do Avaí painting' ← wikimedia
+13:09:07 INFO cena 284 pronta (9.3s, total 1702s)
+13:09:27 INFO cena 285 pronta (7.6s, total 1709s)
+13:09:44 INFO cena 286 pronta (9.8s, total 1719s)
+13:10:01 INFO cena 287 pronta (9.1s, total 1728s)
+13:10:16 INFO cena 288 pronta (6.9s, total 1735s)
+13:10:25 INFO cena 289 pronta (4.3s, total 1739s)
+13:10:35 INFO cena 290 pronta (9.9s, total 1749s)
+13:10:36 INFO Processing audio with duration 01:19.151
+13:10:36 INFO VAD filter removed 00:00.000 of audio
+13:10:47 INFO bloco 27: 79.2s, 186 palavras reconhecidas
+13:11:01 INFO cena 291 pronta (7.8s, total 1757s)
+13:11:11 INFO cena 292 pronta (4.4s, total 1762s)
+13:11:28 INFO cena 293 pronta (8.9s, total 1770s)
+13:11:40 INFO cena 294 pronta (6.1s, total 1777s)
+13:12:11 INFO cena 295 pronta (12.0s, total 1789s)
+13:12:44 INFO cena 296 pronta (13.2s, total 1802s)
+13:12:53 INFO cena 297 pronta (3.6s, total 1805s)
+13:13:04 INFO cena 298 pronta (5.0s, total 1811s)
+13:13:18 INFO cena 299 pronta (7.7s, total 1818s)
+13:13:27 INFO cena 300 pronta (6.6s, total 1825s)
+13:13:36 INFO cena 301 pronta (3.7s, total 1829s)
+13:13:37 INFO Processing audio with duration 01:13.452
+13:13:37 INFO VAD filter removed 00:00.000 of audio
+13:13:48 INFO bloco 28: 73.5s, 170 palavras reconhecidas
+13:13:56 INFO cena 302 pronta (4.3s, total 1833s)
+13:14:14 INFO cena 303 pronta (9.7s, total 1843s)
+13:14:24 INFO cena 304 pronta (4.5s, total 1847s)
+13:14:37 INFO cena 305 pronta (6.9s, total 1854s)
+13:14:46 INFO cena 306 pronta (4.3s, total 1858s)
+13:15:01 INFO cena 307 pronta (7.6s, total 1866s)
+13:15:12 INFO cena 308 pronta (5.2s, total 1871s)
+13:15:30 INFO cena 309 pronta (9.8s, total 1881s)
+13:15:42 INFO cena 310 pronta (6.4s, total 1887s)
+13:15:55 INFO cena 311 pronta (6.5s, total 1894s)
+13:16:09 INFO cena 312 pronta (8.1s, total 1902s)
+13:16:11 INFO Processing audio with duration 01:25.298
+13:16:11 INFO VAD filter removed 00:00.000 of audio
+13:16:23 INFO bloco 29: 85.3s, 183 palavras reconhecidas
+13:16:32 INFO cena 313 pronta (4.3s, total 1906s)
+13:16:49 INFO cena 314 pronta (9.0s, total 1915s)
+13:17:01 INFO cena 315 pronta (6.2s, total 1922s)
+13:17:11 INFO cena 316 pronta (4.1s, total 1926s)
+13:17:25 INFO cena 317 pronta (8.3s, total 1934s)
+13:17:38 INFO cena 318 pronta (6.7s, total 1941s)
+13:17:54 INFO cena 319 pronta (6.9s, total 1948s)
+13:18:09 INFO cena 320 pronta (8.5s, total 1956s)
+13:18:28 INFO cena 321 pronta (10.6s, total 1967s)
+13:18:43 INFO cena 322 pronta (4.0s, total 1971s)
+13:18:54 INFO cena 323 pronta (5.4s, total 1976s)
+13:19:09 INFO cena 324 pronta (4.6s, total 1981s)
+13:19:21 INFO cena 325 pronta (6.7s, total 1987s)
+13:19:23 INFO Processing audio with duration 01:23.732
+13:19:23 INFO VAD filter removed 00:00.000 of audio
+13:19:35 INFO bloco 30: 83.7s, 194 palavras reconhecidas
+13:19:51 INFO cena 326 pronta (8.6s, total 1996s)
+13:20:05 INFO cena 327 pronta (7.1s, total 2003s)
+13:20:14 INFO cena 328 pronta (4.3s, total 2007s)
+13:20:25 INFO cena 329 pronta (4.5s, total 2012s)
+13:20:42 INFO cena 330 pronta (6.7s, total 2019s)
+13:20:54 INFO cena 331 pronta (5.6s, total 2024s)
+13:21:06 INFO cena 332 pronta (6.9s, total 2031s)
+13:21:24 INFO cena 333 pronta (9.6s, total 2041s)
+13:21:52 INFO cena 334 pronta (11.6s, total 2052s)
+13:22:02 INFO cena 335 pronta (5.7s, total 2058s)
+13:22:10 INFO cena 336 pronta (6.5s, total 2064s)
+13:22:23 INFO cena 337 pronta (6.7s, total 2071s)
+13:22:24 INFO Processing audio with duration 01:23.693
+13:22:24 INFO VAD filter removed 00:00.000 of audio
+13:22:35 INFO bloco 31: 83.7s, 190 palavras reconhecidas
+13:22:47 INFO cena 338 pronta (2.7s, total 2074s)
+13:23:04 INFO cena 339 pronta (10.2s, total 2084s)
+13:23:19 INFO cena 340 pronta (8.5s, total 2093s)
+13:23:30 INFO cena 341 pronta (8.0s, total 2101s)
+13:23:53 INFO cena 342 pronta (8.6s, total 2109s)
+13:23:54 WARNING busca 1870 census manuscript Paraguay archive falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=1870+census+manuscript+Paraguay+archive&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+13:23:54 WARNING nenhuma imagem livre para '1870 census manuscript Paraguay archive' — usando cartão
+13:23:54 WARNING busca 1870 census manuscript Paraguay falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=1870+census+manuscript+Paraguay&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+13:23:54 WARNING nenhuma imagem livre para '1870 census manuscript Paraguay' — usando cartão
+13:23:55 WARNING busca 1870 census manuscript falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=1870+census+manuscript&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+13:23:55 WARNING nenhuma imagem livre para '1870 census manuscript' — usando cartão
+13:23:55 WARNING busca 1870 census falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=1870+census&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+13:23:55 WARNING nenhuma imagem livre para '1870 census' — usando cartão
+13:23:56 WARNING busca Paraguay archive falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Paraguay+archive&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+13:23:56 WARNING nenhuma imagem livre para 'Paraguay archive' — usando cartão
+13:24:08 INFO cena 343 pronta (4.6s, total 2114s)
+13:24:17 INFO cena 344 pronta (5.5s, total 2119s)
+13:24:30 INFO cena 345 pronta (5.8s, total 2125s)
+13:24:47 INFO cena 346 pronta (9.2s, total 2134s)
+13:24:57 INFO cena 347 pronta (5.2s, total 2140s)
+13:25:05 INFO cena 348 pronta (5.1s, total 2145s)
+13:25:22 INFO cena 349 pronta (10.3s, total 2155s)
+13:25:23 INFO Processing audio with duration 01:25.399
+13:25:23 INFO VAD filter removed 00:00.000 of audio
+13:25:35 INFO bloco 32: 85.4s, 202 palavras reconhecidas
+13:25:47 INFO cena 350 pronta (5.6s, total 2160s)
+13:26:03 INFO cena 351 pronta (9.1s, total 2170s)
+13:26:27 INFO cena 352 pronta (10.7s, total 2180s)
+13:26:27 WARNING busca Treaty of the Triple Alliance 1865 original document falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Treaty+of+the+Triple+Alliance+1865+original+document&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+13:26:27 WARNING nenhuma imagem livre para 'Treaty of the Triple Alliance 1865 original document' — usando cartão
+13:26:28 WARNING busca Treaty Triple Alliance 1865 falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Treaty+Triple+Alliance+1865&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+13:26:28 WARNING nenhuma imagem livre para 'Treaty Triple Alliance 1865' — usando cartão
+13:26:29 INFO imagem 'Treaty Triple Alliance' ← wikimedia
+13:26:29 INFO imagem para 'Treaty of the Triple Alliance 1865 original document' achada buscando 'Treaty Triple Alliance'
+13:26:43 INFO cena 353 pronta (7.7s, total 2188s)
+13:26:56 INFO cena 354 pronta (7.3s, total 2195s)
+13:27:06 INFO cena 355 pronta (4.1s, total 2199s)
+13:27:21 INFO cena 356 pronta (9.5s, total 2209s)
+13:27:31 INFO cena 357 pronta (4.6s, total 2213s)
+13:27:48 INFO cena 358 pronta (10.5s, total 2224s)
+13:28:01 INFO cena 359 pronta (11.9s, total 2236s)
+13:28:15 INFO cena 360 pronta (4.4s, total 2240s)
+13:28:17 INFO Processing audio with duration 01:28.437
+13:28:17 INFO VAD filter removed 00:00.000 of audio
+13:28:29 INFO bloco 33: 88.4s, 210 palavras reconhecidas
+13:28:46 INFO cena 361 pronta (7.1s, total 2247s)
+13:30:05 INFO cena 362 pronta (6.8s, total 2254s)
+13:30:15 INFO cena 363 pronta (9.3s, total 2264s)
+13:30:27 INFO cena 364 pronta (6.2s, total 2270s)
+13:30:43 INFO cena 365 pronta (7.8s, total 2278s)
+13:31:00 INFO cena 366 pronta (9.7s, total 2287s)
+13:31:08 INFO cena 367 pronta (7.3s, total 2295s)
+13:31:29 INFO cena 368 pronta (9.0s, total 2304s)
+13:31:40 INFO cena 369 pronta (5.7s, total 2309s)
+13:31:54 INFO cena 370 pronta (7.8s, total 2317s)
+13:32:07 INFO cena 371 pronta (7.1s, total 2324s)
+13:32:17 INFO cena 372 pronta (4.6s, total 2329s)
+13:32:18 INFO Processing audio with duration 01:44.123
+13:32:19 INFO VAD filter removed 00:00.000 of audio
+13:32:35 INFO bloco 34: 104.1s, 273 palavras reconhecidas
+13:32:48 INFO cena 373 pronta (6.1s, total 2335s)
+13:33:02 INFO cena 374 pronta (7.1s, total 2342s)
+13:33:13 INFO cena 375 pronta (5.1s, total 2347s)
+13:33:25 INFO cena 376 pronta (5.9s, total 2353s)
+13:33:26 WARNING busca Museu Histórico Nacional Rio de Janeiro courtyard cannons falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Museu+Hist%C3%B3rico+Nacional+Rio+de+Janeiro+courtyard+cannons&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+13:33:26 WARNING nenhuma imagem livre para 'Museu Histórico Nacional Rio de Janeiro courtyard cannons' — usando cartão
+13:33:26 WARNING busca Museu Histórico Nacional Rio falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Museu+Hist%C3%B3rico+Nacional+Rio&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+13:33:26 WARNING nenhuma imagem livre para 'Museu Histórico Nacional Rio' — usando cartão
+13:33:26 WARNING busca Museu Histórico Nacional falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Museu+Hist%C3%B3rico+Nacional&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+13:33:26 WARNING nenhuma imagem livre para 'Museu Histórico Nacional' — usando cartão
+13:33:27 WARNING busca Museu Histórico falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Museu+Hist%C3%B3rico&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+13:33:27 WARNING nenhuma imagem livre para 'Museu Histórico' — usando cartão
+13:33:27 WARNING busca courtyard cannons falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=courtyard+cannons&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+13:33:27 WARNING nenhuma imagem livre para 'courtyard cannons' — usando cartão
+13:33:41 INFO cena 377 pronta (5.5s, total 2358s)
+13:33:57 INFO cena 378 pronta (8.7s, total 2367s)
+13:34:08 INFO cena 379 pronta (6.1s, total 2373s)
+13:34:21 INFO cena 380 pronta (6.5s, total 2380s)
+13:34:40 INFO cena 381 pronta (7.1s, total 2387s)
+13:34:50 INFO cena 382 pronta (5.1s, total 2392s)
+13:35:04 INFO cena 383 pronta (7.1s, total 2399s)
+13:35:17 INFO cena 384 pronta (6.1s, total 2405s)
+13:35:39 INFO cena 385 pronta (10.6s, total 2416s)
+13:35:56 INFO cena 386 pronta (7.1s, total 2423s)
+13:36:22 INFO cena 387 pronta (10.2s, total 2433s)
+13:36:27 INFO sem trilha em musica/misterio — vídeo sai só com narração
+13:36:37 INFO upload 1%
+13:36:37 INFO upload 3%
+13:36:38 INFO upload 5%
+13:36:38 INFO upload 7%
+13:36:38 INFO upload 8%
+13:36:38 INFO upload 10%
+13:36:39 INFO upload 12%
+13:36:39 INFO upload 14%
+13:36:39 INFO upload 16%
+13:36:40 INFO upload 17%
+13:36:40 INFO upload 19%
+13:36:40 INFO upload 21%
+13:36:41 INFO upload 23%
+13:36:41 INFO upload 25%
+13:36:41 INFO upload 26%
+13:36:42 INFO upload 28%
+13:36:42 INFO upload 30%
+13:36:43 INFO upload 32%
+13:36:43 INFO upload 34%
+13:36:44 INFO upload 35%
+13:36:44 INFO upload 37%
+13:36:45 INFO upload 39%
+13:36:45 INFO upload 41%
+13:36:46 INFO upload 43%
+13:36:46 INFO upload 44%
+13:36:47 INFO upload 46%
+13:36:47 INFO upload 48%
+13:36:47 INFO upload 50%
+13:36:48 INFO upload 51%
+13:36:48 INFO upload 53%
+13:36:49 INFO upload 55%
+13:36:49 INFO upload 57%
+13:36:49 INFO upload 59%
+13:36:50 INFO upload 60%
+13:36:50 INFO upload 62%
+13:36:51 INFO upload 64%
+13:36:51 INFO upload 66%
+13:36:51 INFO upload 68%
+13:36:52 INFO upload 69%
+13:36:52 INFO upload 71%
+13:36:53 INFO upload 73%
+13:36:53 INFO upload 75%
+13:36:54 INFO upload 77%
+13:36:55 INFO upload 78%
+13:36:56 INFO upload 80%
+13:36:57 INFO upload 82%
+13:36:58 INFO upload 84%
+13:36:58 INFO upload 86%
+13:36:59 INFO upload 87%
+13:37:00 INFO upload 89%
+13:37:01 INFO upload 91%
+13:37:02 INFO upload 93%
+13:37:02 INFO upload 94%
+13:37:03 INFO upload 96%
+13:37:03 INFO upload 98%
+13:37:04 INFO vídeo enviado: https://youtu.be/-moo_cFuNSw (agendado para 2026-12-26T19:00:00Z)
+13:37:08 INFO na playlist 'História do Brasil'
+13:37:08 WARNING Encountered 403 Forbidden with reason "forbidden"
+13:37:08 WARNING comentário inicial não publicado (403) — sai quando o vídeo estiver público
+13:37:52 INFO corte 1 pronto (31s)
+13:38:53 INFO corte 2 pronto (45s)
+13:39:50 INFO corte 3 pronto (41s)
+13:39:52 INFO Short agendado: https://youtube.com/shorts/7J1gKYjsnI8 (2026-12-27T15:00:00Z)
+13:39:57 INFO Short agendado: https://youtube.com/shorts/vR4WpvFa5RY (2026-12-28T15:00:00Z)
+13:40:01 INFO upload 95%
+13:40:01 INFO Short agendado: https://youtube.com/shorts/7V8YkovYBXs (2026-12-29T15:00:00Z)
+13:40:04 INFO PRONTO: /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-26/saida/video.mp4 (40.5 min) → https://youtu.be/-moo_cFuNSw
