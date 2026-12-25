@@ -182,6 +182,9 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 ### 2026-12-23
 - Longo em formato "e se" sobre a Revolução Pernambucana de 1817 (o Nordeste poderia ter virado outro país?), aproveitando a boa largada do longo de Dom João (34 views em 46h); checar fontes antes.
 
+### 2026-12-25
+- Longo sobre o último dia de outro império, com data e personagem (ex.: o sultão otomano saindo de Istambul num navio britânico em 1922), na linha do longo do fim da URSS (37 views em 30h); checar fontes antes.
+
 ## Padrões (após 6 longos com dados, 23/11)
 
 **Funcionando**
