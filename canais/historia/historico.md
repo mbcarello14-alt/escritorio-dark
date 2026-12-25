@@ -184,6 +184,7 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 
 ### 2026-12-25
 - Longo sobre o último dia de outro império, com data e personagem (ex.: o sultão otomano saindo de Istambul num navio britânico em 1922), na linha do longo do fim da URSS (37 views em 30h); checar fontes antes.
+- Exércitos que ninguém sabe contar: como cronistas inflavam números de batalhas, a partir do Short de 8 mil ou 80 mil (905 views); checar fontes antes.
 
 ## Padrões (após 6 longos com dados, 23/11)
 
