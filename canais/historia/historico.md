@@ -208,3 +208,8 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 - Data por extenso, cena ou promessa ("até o fim você vai ver") nos primeiros 30 s: 5 de 7 curvas novas perdem mais de 25% na abertura.
 - Repetir o tema na mesma leva (três de Hitler, dois da Trégua de Natal).
 - Contar com Short muito visto para puxar o longo (824 e 603 views em Shorts, 22 e 8 nos longos).
+
+## Ideias vindas da audiência (26/12)
+Indicadas pelos dados (não houve comentário pendente nesta rodada); checar fontes antes.
+- A queda de Constantinopla em 1453: o dia em que um império de mais de mil anos acabou (molde do longo do fim da URSS: grande potência com data marcada).
+- Por que a América espanhola se dividiu e o Brasil não, como longo próprio (o Short do tema fez 825 views).
