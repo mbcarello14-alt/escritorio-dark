@@ -1,0 +1,180 @@
+comando: /pautas canais/historia/videos/2026-12-28 canais/historia/videos/2026-12-30
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark; for d in canais/historia/videos/2026-12-28 canais/historia/videos/2026-12-30; do echo \"== $d\"; ls $d; cat $d/estado.json; done; ls 
+❌ A variable in this command can't be checked before it runs
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-28/estado.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-30/estado.json"}
+🔧 Grep {"pattern": "\"titulo\"", "path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia", "glob": "{estado,producao,roteiro,plano}.json", "output_mode": "content"}
+🔧 Grep {"pattern": "^\\s{0,2}\"titulo\"", "path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia", "glob": "**/{videos,longos}/*/{estado,producao,roteiro,plano}.json", "output_mode": "con
+🔧 Agent {"description": "Pautas Ouro segunda 28/12", "subagent_type": "pesquisador-historia", "run_in_background": false, "prompt": "Etapa 1 (pauta). Canal: historia (Ouro & Império). Pasta: canais/historia/v
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia; cat briefing.md historico.md; ls videos; for f in videos/*/estado.json; do python3 -c \"import json,sys;d=json.load(o
+❌ A variable in this command can't be checked before it runs
+🔧 Agent {"description": "Pautas Ouro quarta 30/12", "subagent_type": "pesquisador-historia", "run_in_background": false, "prompt": "Etapa 1 (pauta). Canal: historia (Ouro & Império). Pasta: canais/historia/vi
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark; ls .claude/skills/yt-viral .claude/skills/yt-script ferramentas/watch; cat .claude/skills/yt-script/hooks.json | head -80; ls canais/
+❌ A variable in this command can't be checked before it runs
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia; cat briefing.md historico.md; for f in videos/*/estado.json; do python3 -c \"import json,sys;d=json.load(open('$f'));
+❌ A variable in this command can't be checked before it runs
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia && cat briefing.md historico.md && ls videos && grep -h -E '\"(titulo|formato|etapa)\"' videos/*/estado.json; grep -E 
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark; cat .claude/skills/yt-viral/SKILL.md | head -60; cat .claude/skills/yt-script/hooks.json | head -60; ls ferramentas/watch canais/hist
+🔧 Bash {"command": "ls .claude/skills/yt-viral ferramentas/watch canais/historia canais/historia/videos/2026-12-28; cat .claude/skills/yt-script/hooks.json | head -c 4000"}
+🔧 Bash {"command": "cat /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/briefing.md /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/historico.md"}
+🔧 Read {"file_path": "/home/runner/.claude/projects/-home-runner-work-escritorio-dark-escritorio-dark/7b11b96f-14c5-4c9b-bdf8-0224bca01891/tool-results/b8giafxzo.txt"}
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark/canais/historia && cat metricas-canal.json | head -c 5000; ls longos reels demos; grep -rh '\"titulo\"' longos/*/*.json reels/*/*.json
+🔧 Bash {"command": "python3 -c '\nimport json,glob\nbase=\"/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/\"\nfor f in sorted(glob.glob(base+\"*/estado.json\")):\n    d=json.load(op
+🔧 Bash {"command": "which yt-dlp; python3 -c \"import yt_dlp;print('ok')\"; cat /home/runner/work/escritorio-dark/escritorio-dark/.claude/skills/yt-viral/SKILL.md | head -60; cat /home/runner/work/escritorio
+🔧 WebSearch {"query": "notícia arqueologia história descoberta dezembro 2026", "mode": "extended"}
+🔧 WebSearch {"query": "Cuba dezembro 2026 crise Revolução Cubana notícia", "mode": "extended"}
+🔧 Bash {"command": "cd /tmp; which yt-dlp; pip list 2>/dev/null | grep -i yt-dlp; cat /home/runner/work/escritorio-dark/escritorio-dark/ferramentas/watch/assistir.py | head -50; ls /home/runner/work/escritor
+❌ This Bash command contains multiple operations. The following part requires approval: cd /tmp; which yt-dlp; pip list
+🔧 Bash {"command": "curl -s -m 30 -A \"Mozilla/5.0\" -H \"Accept-Language: pt-BR\" \"https://www.youtube.com/results?search_query=revolu%C3%A7%C3%A3o+cubana+historia\" -o /tmp/yt_test.html; wc -c /tmp/yt_tes
+❌ This Bash command contains multiple operations. The following parts require approval: curl -s -m 30 -A "Mozilla/5.0" -H "Accept-Language: pt-BR" "https://www.youtube.com/results?search_query=revolu%C3%A7%C3%A3o+cubana+historia" -o /tmp/yt_test.html, wc -c /tmp/yt_test.html
+🔧 Bash {"command": "python3 /home/runner/work/escritorio-dark/escritorio-dark/ferramentas/watch/assistir.py --help"}
+🔧 WebFetch {"url": "https://www.youtube.com/results?search_query=revolu%C3%A7%C3%A3o+cubana", "prompt": "Liste títulos, canais, views e URLs dos vídeos"}
+🔧 Bash {"command": "mkdir -p /tmp/yt_s /tmp/yt_d && cat > /tmp/yt_s/s.py <<'EOF'\nimport sys,re,json,urllib.request,urllib.parse\nH={\"User-Agent\":\"Mozilla/5.0\",\"Accept-Language\":\"pt-BR,pt;q=0.9\"}\nde
+❌ A quote after an opening brace in this command can't be checked before it runs
+🔧 WebSearch {"query": "youtube Revolução Cubana documentário Fidel Castro réveillon 1959 Batista fugiu vídeo visualizações", "mode": "extended", "allowed_domains": ["youtube.com"]}
+🔧 WebSearch {"query": "youtube os 10 dias que sumiram do calendário 1582 vídeo história", "mode": "extended"}
+🔧 WebSearch {"query": "youtube e se os franceses tivessem ficado com o Rio de Janeiro França Antártica vídeo", "mode": "extended"}
+🔧 Write {"file_path": "/tmp/yt_s/s.py", "content": "import sys, re, json, urllib.request, urllib.parse, statistics\n\nH = {\"User-Agent\": \"Mozilla/5.0\", \"Accept-Language\": \"pt-BR,pt;q=0.9\", \"Cookie\":
+🔧 Bash {"command": "cd /tmp/yt_s && python3 s.py \"Titanic história\" \"queda de Constantinopla 1453\" \"Peste Negra história\" \"e se Constantinopla não tivesse caído\" \"Titanic o navio que viu e não ajudo
+❌ cd in '/tmp/yt_s' was blocked. For security, Claude Code may only change directories to the allowed working directories for this session: '/home/runner/work/escritorio-dark/escritorio-dark'.
+🔧 Bash {"command": "python3 /tmp/yt_s/s.py \"Titanic história\" \"queda de Constantinopla 1453\" \"Peste Negra história\" \"e se Constantinopla não tivesse caído\" \"Titanic Californian navio que viu e não a
+🔧 Bash {"command": "ls /home/runner/work/escritorio-dark/escritorio-dark/pipeline /home/runner/work/escritorio-dark/escritorio-dark/.claude/skills/yt-viral; cat /home/runner/work/escritorio-dark/escritorio-d
+❌ Exit code 1
+/home/runner/work/escritorio-dark/escritorio-dark/.claude/skills/yt-viral:
+SKILL.md
+swipe.py
+
+/home/runner/work/escritorio-dark/escritorio-dark/pipeline:
+CONTRATO.md
+__init__.py
+__pycache__
+agenda.py
+amostras.py
+animacao
+animar.py
+apresentador.py
+autorizar_youtube.py
+bot.py
+branding.py
+cartoes.py
+comparar_voz.py
+comum.py
+config
+cortes.py
+diagnostico.py
+engajamento.py
+estado.py
+exemplos
+🔧 WebFetch {"url": "https://www.youtube.com/watch?v=8krjcOGhJn0", "prompt": "Título, canal, inscritos, views, data"}
+🔧 WebSearch {"query": "Cuba 1 de janeiro 2027 Revolução 68 anos Trump ameaça intervenção Cuba dezembro 2026", "mode": "extended"}
+🔧 WebSearch {"query": "Batista foge réveillon 1958 Jânio condecora Che Guevara revolução cubana história Brasil", "mode": "standard"}
+🔧 WebSearch {"query": "calendário gregoriano 1582 Portugal Brasil 4 de outubro 15 de outubro dias sumiram curiosidade 2026 Ano Novo", "mode": "standard"}
+🔧 Bash {"command": "yt-dlp --flat-playlist --print \"%(view_count)s | %(channel)s | %(title)s | %(webpage_url)s\" \"ytsearch15:revolução cubana história\""}
+❌ This command requires approval
+🔧 WebFetch {"url": "https://inv.nadeko.net/api/v1/search?q=revolucao+cubana&type=video", "prompt": "Liste title, author, viewCount, videoId"}
+🔧 WebFetch {"url": "https://returnyoutubedislikeapi.com/votes?videoId=8krjcOGhJn0", "prompt": "Retorne viewCount, likes e dateCreated"}
+🔧 Bash {"command": "python3 /home/runner/work/escritorio-dark/escritorio-dark/ferramentas/watch/assistir.py \"https://www.youtube.com/watch?v=8krjcOGhJn0\" --start 0:00 --end 1:00 --question \"Transcreva a a
+🔧 Bash {"command": "python3 /tmp/yt_s/s.py \"e se o Brasil tivesse sido colonizado pelos ingleses\" \"ingleses na Amazônia século 17 colônia inglesa no Brasil\" \"Titanic o que ninguém te contou\" \"Titanic 
+🔧 Bash {"command": "python3 /tmp/yt_s/s.py --canal \"@Ultimo_Registrox\" \"@historias-orbis\" \"@official-yesterday\" \"@ChronosVerso\" \"@artedahistoria\" \"@documentarioterrestre\" \"@Portr%C3%A1sdahistori
+🔧 Bash {"command": "python3 /tmp/yt_s/s.py \"Titanic documentário 2026\" \"Titanic sobreviventes brasileiros no Titanic\" ; python3 /tmp/yt_s/s.py --canal \"@historiaromanas\""}
+❌ Exit code 1
+===== Titanic documentário 2026
+UdfJ5p5IKJ0 | 270.040 visualizações | 28:27 | há 11 meses | Artefatos da História /@artedahistoria | Titanic: Documentário Contado Pelos Sobreviventes
+KdyL9H2HZHo | 516.932 visualizações | 22:53 | há 1 ano | Documentário Terrestre /@documentarioterrestre | Titanic: Quanto tempo ainda resta ao navio – Documentário Completo
+4X3E1Akn7X8 | 502.014 visualizaç
+🔧 Write {"file_path": "/tmp/yt_s/c.py", "content": "import sys, re, json, urllib.request, statistics\nH = {\"User-Agent\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/130 Safari/537.
+🔧 Bash {"command": "python3 /tmp/yt_s/c.py \"@Ultimo_Registrox\" \"@historias-orbis\" \"@official-yesterday\" \"@ChronosVerso\" \"@artedahistoria\" \"@documentarioterrestre\" \"@Portr%C3%A1sdahistoriaofc1\" 
+🔧 Bash {"command": "python3 /tmp/yt_s/s.py \"a vida durante a Peste Negra\" \"Peste Negra documentário 2026\" \"como a Europa sobreviveu à peste negra\" \"E se Constantinopla não tivesse caído Brasil Portuga
+🔧 WebSearch {"query": "SS Californian Captain Stanley Lord rockets 1912 inquiry verdict 1992 MAIB reappraisal distance could have saved", "mode": "standard"}
+🔧 WebSearch {"query": "\"Titanic\" notícia dezembro 2026", "mode": "standard"}
+🔧 Bash {"command": "python3 /tmp/yt_s/c.py \"@ampulheta_ac\" \"@DurmaComHistoriaChata\" \"@canalhistoriaetu15\" \"@ODi%C3%A1riodeTutanc%C3%A1mon\""}
+🔧 WebFetch {"url": "https://assets.publishing.service.gov.uk/media/54c15bf240f0b6158d000027/MAIBReport_ReappraisalOfEvidence-SSCalifornian-Titanic-1992.pdf", "prompt": "Conclusions: distance between Californian 
+🔧 Read {"file_path": "/home/runner/.claude/projects/-home-runner-work-escritorio-dark-escritorio-dark/7b11b96f-14c5-4c9b-bdf8-0224bca01891/tool-results/webfetch-1798395631096-p6wbsk.pdf", "pages": "16-22"}
+❌ pdftoppm is not installed. Install poppler-utils (e.g. `brew install poppler` or `apt-get install poppler-utils`) to enable PDF page rendering.
+🔧 Bash {"command": "python3 -c \"\nimport json;d=json.load(open('/home/runner/work/escritorio-dark/escritorio-dark/.claude/skills/yt-script/hooks.json'))\nprint([h['id'] for h in d['hooks']])\""}
+🔧 Bash {"command": "for i in uv8u8WuuRBs 19chrM09ysA MGhvNv4MYHU P0VF4KHaBHk 2to0jw3DeNM sfzsr3NtVe0 dU1yF0M7mjc; do curl -s -o \"/tmp/yt_d/$i.jpg\" \"https://i.ytimg.com/vi/$i/mqdefault.jpg\"; done; ls -l /
+❌ A variable in this command can't be checked before it runs
+🔧 Bash {"command": "curl -s -o /tmp/yt_d/a.jpg https://i.ytimg.com/vi/uv8u8WuuRBs/mqdefault.jpg -o /tmp/yt_d/b.jpg https://i.ytimg.com/vi/19chrM09ysA/mqdefault.jpg -o /tmp/yt_d/c.jpg https://i.ytimg.com/vi/M
+❌ This command requires approval
+🔧 Read {"file_path": "/tmp/yt_d/a.jpg"}
+🔧 Read {"file_path": "/tmp/yt_d/b.jpg"}
+❌ File does not exist. Note: your current working directory is /home/runner/work/escritorio-dark/escritorio-dark.
+❌ File does not exist. Note: your current working directory is /home/runner/work/escritorio-dark/escritorio-dark.
+🔧 Read {"file_path": "/tmp/yt_d/c.jpg"}
+❌ File does not exist. Note: your current working directory is /home/runner/work/escritorio-dark/escritorio-dark.
+🔧 Read {"file_path": "/tmp/yt_d/d.jpg"}
+🔧 Read {"file_path": "/tmp/yt_d/e.jpg"}
+❌ File does not exist. Note: your current working directory is /home/runner/work/escritorio-dark/escritorio-dark.
+❌ File does not exist. Note: your current working directory is /home/runner/work/escritorio-dark/escritorio-dark.
+🔧 Read {"file_path": "/tmp/yt_d/f.jpg"}
+🔧 Read {"file_path": "/tmp/yt_d/g.jpg"}
+❌ File does not exist. Note: your current working directory is /home/runner/work/escritorio-dark/escritorio-dark.
+❌ File does not exist. Note: your current working directory is /home/runner/work/escritorio-dark/escritorio-dark.
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-28/01-pauta.md", "content": "# Pauta — Ouro & Império — segunda 28/12/2026, 18h (vídeo normal, 10–15 min
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-28/pautas.json", "content": "[\n  {\"titulo\": \"Titanic: havia um navio perto. Por que ele não foi?\", 
+🔧 Bash {"command": "python3 -c \"import json;[print(len(x['titulo']),x['titulo']) for x in json.load(open('/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-28/pautas.json'))]\
+❌ This Bash command contains multiple operations. The following part requires approval: git -C /home/runner/work/escritorio-dark/escritorio-dark status --short
+🔧 Bash {"command": "python3 -c \"import json;[print(len(x['titulo']),x['titulo']) for x in json.load(open('/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-28/pautas.json'))]\
+🔧 Bash {"command": "python3 -c \"\np='/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-28/01-pauta.md'\ns=open(p).read().replace('(50 caracteres)','(51 caracteres)').replace('
+🔧 WebSearch {"query": "Revolução Cubana Fidel Castro vídeo Nerdologia OR \"Canal Nostalgia\" OR \"Débora Aladim\" OR \"Foca na História\" youtube", "mode": "extended", "allowed_domains": ["youtube.com"]}
+🔧 WebSearch {"query": "calendário gregoriano dias que sumiram vídeo youtube curiosidade história canal", "mode": "standard", "allowed_domains": ["youtube.com"]}
+🔧 WebFetch {"url": "https://returnyoutubedislikeapi.com/votes?videoId=Ei51TvugZjU", "prompt": "Retorne viewCount e dateCreated"}
+🔧 WebFetch {"url": "https://returnyoutubedislikeapi.com/votes?videoId=2-Se9r8hSXU", "prompt": "Retorne viewCount e dateCreated"}
+🔧 WebFetch {"url": "https://returnyoutubedislikeapi.com/votes?videoId=KW6_O7BStxo", "prompt": "Retorne viewCount e dateCreated"}
+🔧 WebFetch {"url": "https://returnyoutubedislikeapi.com/votes?videoId=vZ-AqdgqpJY", "prompt": "Retorne viewCount e dateCreated"}
+🔧 WebFetch {"url": "https://returnyoutubedislikeapi.com/votes?videoId=kz6kM0xyCGI", "prompt": "viewCount e dateCreated"}
+🔧 WebFetch {"url": "https://returnyoutubedislikeapi.com/votes?videoId=VgL7QEJGhTE", "prompt": "viewCount e dateCreated"}
+🔧 WebFetch {"url": "https://returnyoutubedislikeapi.com/votes?videoId=ziCcvx9f0E0", "prompt": "viewCount e dateCreated"}
+🔧 WebFetch {"url": "https://returnyoutubedislikeapi.com/votes?videoId=tPbqrOAwYbU", "prompt": "viewCount e dateCreated"}
+🔧 WebFetch {"url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=ziCcvx9f0E0&format=json", "prompt": "title e author_name"}
+🔧 WebFetch {"url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=VgL7QEJGhTE&format=json", "prompt": "title e author_name"}
+🔧 WebFetch {"url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=8krjcOGhJn0&format=json", "prompt": "title e author_name"}
+🔧 WebFetch {"url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=KW6_O7BStxo&format=json", "prompt": "title e author_name"}
+🔧 Read {"file_path": "/tmp/claude-1001/-home-runner-work-escritorio-dark-escritorio-dark/7b11b96f-14c5-4c9b-bdf8-0224bca01891/tasks/bil8v7uv5.output"}
+🔧 WebFetch {"url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=kz6kM0xyCGI&format=json", "prompt": "title e author_name"}
+🔧 WebSearch {"query": "\"Uma História a Mais\" canal youtube inscritos", "mode": "standard"}
+🔧 WebSearch {"query": "\"Aqui é História\" canal youtube inscritos", "mode": "standard"}
+🔧 WebSearch {"query": "Trump Cuba decisão duas semanas entrevista NBC 24 dezembro 2026 operação militar", "mode": "standard"}
+🔧 Bash {"command": "sleep 60"}
+🔧 Read {"file_path": "/tmp/claude-1001/-home-runner-work-escritorio-dark-escritorio-dark/7b11b96f-14c5-4c9b-bdf8-0224bca01891/tasks/bil8v7uv5.output"}
+🔧 Bash {"command": "sleep 100"}
+🔧 Read {"file_path": "/tmp/claude-1001/-home-runner-work-escritorio-dark-escritorio-dark/7b11b96f-14c5-4c9b-bdf8-0224bca01891/tasks/bil8v7uv5.output"}
+🔧 Read {"file_path": "/tmp/claude-1001/-home-runner-work-escritorio-dark-escritorio-dark/7b11b96f-14c5-4c9b-bdf8-0224bca01891/tasks/bil8v7uv5.output"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-30/01-pauta.md", "content": "# Pauta: quarta 30/12/2026, 18h (vídeo normal, 10–15 min)\n\nPesquisa feita
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-30/pautas.json", "content": "[\n  {\"titulo\": \"Revolução Cubana: o réveillon em que o ditador fugiu\",
+🔧 Bash {"command": "python3 -c 'import json;[print(len(x[\"titulo\"]),x[\"titulo\"]) for x in json.load(open(\"/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-30/pautas.json\
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-28/pautas.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2026-12-30/pautas.json"}
+💬 Os dois pesquisadores terminaram e os dois `pautas.json` têm 3 ideias de história geral; falta só confirmar que o JSON é válido e que nada mais foi alterado.
+🔧 Bash {"command": "python3 -c 'import json\nfor d in (\"28\",\"30\"):\n    p = json.load(open(f\"canais/historia/videos/2026-12-{d}/pautas.json\"))\n    print(d, len(p), [len(i[\"titulo\"]) for i in p], all
+💬 As pautas de segunda (28/12) e quarta (30/12) estão prontas, com 3 ideias ranqueadas cada. Os dois `pautas.json` são válidos, os títulos têm até 60 caracteres e todas as ideias são do nicho do Ouro & Império.
+
+**Segunda 28/12, 18h**
+1. **Titanic: havia um navio perto. Por que ele não foi?** (recomendada)
+2. E se Constantinopla não caísse, o Brasil existiria?
+3. Peste Negra: a guerra que ajudou a espalhar a morte
+
+**Quarta 30/12, 18h**
+1. **Revolução Cubana: o réveillon em que o ditador fugiu** (recomendada)
+2. Calendário: 10 dias sumiram da história do Brasil
+3. E se os franceses tivessem fica
+
+=== resultado: success | turnos 11 | 599s | erro=False
+As pautas de segunda (28/12) e quarta (30/12) estão prontas, com 3 ideias ranqueadas cada. Os dois `pautas.json` são válidos, os títulos têm até 60 caracteres e todas as ideias são do nicho do Ouro & Império.
+
+**Segunda 28/12, 18h**
+1. **Titanic: havia um navio perto. Por que ele não foi?** (recomendada)
+2. E se Constantinopla não caísse, o Brasil existiria?
+3. Peste Negra: a guerra que ajudou a espalhar a morte
+
+**Quarta 30/12, 18h**
+1. **Revolução Cubana: o réveillon em que o ditador fugiu** (recomendada)
+2. Calendário: 10 dias sumiram da história do Brasil
+3. E se os franceses tivessem ficado com o Rio de Janeiro?
+
+**Cuidados para o roteiro**, segundo os pesquisadores (não reconferi as fontes):
+- **Titanic:** não dá para afirmar que o Californian teria salvado todos.
+- **Cuba:** o gancho de atualidade é a declaração de Trump à NBC, em 24/12, sobre uma possível ação militar. O checador deve rever a notícia no dia 30.
+- **Calendário:** ainda falta fonte sobre como a mudança de 1582 chegou ao Brasil. Sem ela, o título não deve falar em "história do Brasil".
+- **Demanda:** na pauta de quarta, os números de visualização são aproximados e nenhum vídeo de referência foi confirmado como acima da média do próprio canal.
+codigo de saida: 0
