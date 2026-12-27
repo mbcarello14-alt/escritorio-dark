@@ -213,3 +213,7 @@ Atualizado pelo `analista` após cada vídeo. Os agentes leem antes de propor qu
 Indicadas pelos dados (não houve comentário pendente nesta rodada); checar fontes antes.
 - A queda de Constantinopla em 1453: o dia em que um império de mais de mil anos acabou (molde do longo do fim da URSS: grande potência com data marcada).
 - Por que a América espanhola se dividiu e o Brasil não, como longo próprio (o Short do tema fez 825 views).
+
+## Ideias vindas da audiência (27/12)
+Indicada pelos dados (sem comentário pendente); checar fontes antes.
+- Como se mandava dinheiro e carta antes dos bancos modernos, com uma imagem atual (molde do Short do Pix dos Templários, 1.260 views).
