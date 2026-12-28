@@ -15,3 +15,8 @@ Janela de 7 dias até 24/11 (a janela fechou cedo), parcial de 3 views. **Dados 
 1. Reler este vídeo em 28 dias (21/12) antes de concluir.
 2. Termo de busca específico no título trouxe as 2 views: manter o assunto conhecido primeiro.
 3. Ligar um Short de Geografia ao longo no mesmo dia; sem relacionados o vídeo fica com 2 a 3 views.
+
+
+## Atualização 28 dias (até 22/12)
+- 3 views · 1 min · 50 s · **8,6% assistido** · busca 2, relacionados 1
+- Dados insuficientes. Canal pausado.

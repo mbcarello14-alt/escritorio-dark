@@ -18,3 +18,8 @@ Janela de 7 dias até 03/12. Amostra pequena (10 views).
 1. **Tema com data de prova no título e busca específica** traz gente (7 de 10 por busca): repetir com Fuvest/Unicamp nas próximas semanas, que é a temporada.
 2. **Entregar a regra que zera a nota (a "caixinha") antes de 0:30**: os Shorts da redação fazem 220 a 270 views com esse gancho; o longo abre sem ele.
 3. Manter o Short irmão com título citando o longo: 3 das 10 views vieram de relacionados.
+
+
+## Atualização 28 dias (até 24/12)
+- 13 views (eram 10) · 2 min · 50 s · **8,0% assistido** · busca 10, relacionados 3
+- A busca continuou trazendo gente, mas a permanência não mudou. A lição de entregar a regra que zera a nota até 0:30 se mantém. Canal pausado.

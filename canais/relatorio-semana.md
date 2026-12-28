@@ -1,15 +1,15 @@
-# Relatório da semana — 21/12
+# Semana de 21 a 27/12
 
 **Meta até 31/01: 1.000 inscritos e 4.000 h (depois de 01/02, 8.000 h)**
-- Ouro & Império: 22 inscritos (2,2%) · 242,8 h (6,1%). Eram 16 e 84,5 h em 08/12.
-- Marca-Página (pausado): 13 inscritos (1,3%) · 48,1 h (1,2%)
-- Mapeado (pausado): 14 inscritos (1,4%) · 31,1 h (0,8%)
-- No ritmo atual o Ouro chegaria a ~740 h e ~41 inscritos em 31/01. Não bate a meta.
+- Ouro & Império: 27 inscritos (2,7%) · 386,6 h (9,7%). Eram 22 e 242,8 h.
+- Marca-Página (pausado): 15 inscritos (1,5%) · 61 h (1,5%). Mapeado (pausado): 15 (1,5%) · 31,1 h (0,8%).
+- No ritmo desta semana: ~1.085 h e ~51 inscritos em 31/01. Não bate a meta. As horas incluem Shorts, que não contam.
 
-**Melhor:** Brasil Holandês (02/12): 151 views e 61% assistido. "E se" com o Brasil, puxado por vídeos relacionados.
-**Pior:** Trégua de Natal (08/12): só 4 views em 7 dias. O Short fez 603, mas não levou gente ao longo. Causa não dá para saber (sem CTR).
+**Melhor:** fim da URSS (23/12): 251 views e 2 inscritos até agora. O porquê ainda não dá para saber (hipótese: data de Natal e tema forte).
+**Pior:** Natal proibido (18/12): 4 views em 7 dias. Sem CTR, a causa fica em aberto (hipótese: tema longe do que vinha puxando).
+**Dom João (21/12):** 57 views e 44% assistido, mas só 58% chegam aos 30 s.
 
 **3 ações**
-1. Nos primeiros 30 s, fazer logo a pergunta do título. Data, cena e "até o fim você vai ver" ficam para depois.
-2. Não repetir o mesmo tema na mesma leva (foram 3 de Hitler e 2 da Trégua).
-3. Conferir no Studio de onde vêm as horas (os de dormir não têm métrica) e o documentário Gengis Khan, ainda não publicado.
+1. Principal: fazer a pergunta do título nos primeiros 8 s; acordo, data e número vêm depois.
+2. Manter o que funciona: pergunta "e se" ligada ao Brasil, fato antes da hipótese e ritmo de cenas (no Dom João, quase ninguém sai depois de 1 min).
+3. No Studio: ver as horas válidas para monetização, as horas dos vídeos para dormir (sem métrica) e por que o Gengis Khan não saiu.

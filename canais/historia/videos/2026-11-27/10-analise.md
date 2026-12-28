@@ -18,3 +18,9 @@ Janela de 7 dias até 04/12. Amostra pequena (13 views): vale como pista, não c
 1. **Ponte Short para longo vale mais que título:** 9 de 13 views vieram de relacionados. Todo longo sai com um Short irmão no mesmo dia, citando o título exato.
 2. **Contradição no título repetiu o desempenho acima da média** (13 views contra ~6), mas só dois longos (Napoleão e este) têm esse molde: repetir mais 2 vezes antes de concluir.
 3. **Abrir já com o primeiro número ou fato surpreendente até 0:30** (aqui, os 5 relatos lado a lado) e deixar o contexto histórico para depois.
+
+
+## Atualização 28 dias (até 25/12)
+- 15 views (eram 13) · 28 min · 2m48 · **19,2% assistido** · 0 inscritos
+- Tráfego: relacionados 10, inscritos 2, busca 2, página do canal 1. Sem curva, impressões ou CTR.
+- Quase não houve cauda. A leitura de 7 dias se mantém, sem lição nova.
