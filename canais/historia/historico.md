@@ -224,3 +224,4 @@ Indicada pelos dados (sem comentário pendente); checar fontes antes.
 ## Ideias vindas da audiência (28/12)
 Indicada pelos dados (sem comentário pendente); checar fontes antes.
 - A noite em que a Lei Seca começou nos EUA (entrou em vigor em 17/01/1920), publicada perto do aniversário, como o longo do fim da URSS no Natal (254 views em cerca de 4 dias).
+- A abertura da câmara funerária de Tutancâmon (fevereiro de 1923), publicada perto do aniversário, com a tensão no título (molde do longo do fim da URSS, 254 views); checar fontes antes.
