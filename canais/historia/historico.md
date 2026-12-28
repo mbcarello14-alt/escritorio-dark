@@ -217,3 +217,7 @@ Indicadas pelos dados (não houve comentário pendente nesta rodada); checar fon
 ## Ideias vindas da audiência (27/12)
 Indicada pelos dados (sem comentário pendente); checar fontes antes.
 - Como se mandava dinheiro e carta antes dos bancos modernos, com uma imagem atual (molde do Short do Pix dos Templários, 1.260 views).
+
+## Ideias vindas da audiência (28/12)
+Indicada pelos dados (sem comentário pendente); checar fontes antes.
+- A noite em que a Lei Seca começou nos EUA (entrou em vigor em 17/01/1920), publicada perto do aniversário, como o longo do fim da URSS no Natal (254 views em cerca de 4 dias).
