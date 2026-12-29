@@ -194,12 +194,9 @@ def eventos(cena: dict, dur: float) -> list[tuple[float, str, float]]:
     if m == "mapa":
         ev.append((0.0, "whoosh", -15))
     if m == "mapa":
-        pops = [_entrada(c, i, 0.12, 0.09) for i, c in enumerate(cena.get("cidades", []))]
-        pops += [_entrada(c, i, 0.1, 0.1) for i, c in enumerate(cena.get("rotulos", []))]
-        for x in sorted(pops)[:6]:
-            ev.append((x * dur, "pop", -17))
+        # sem "pop" nos marcadores (Miguel, 28/12: bipes soam artificiais)
         for i, r in enumerate(cena.get("rotas", [])):
-            ev.append((_entrada(r, i, 0.15, 0.15) * dur, "whoosh", -21))
+            ev.append((_entrada(r, i, 0.15, 0.15) * dur, "whoosh", -25))
     # sem "plim" no número nem "pop" na linha do tempo (Miguel, 28/12: soa artificial, cara de IA)
     ti = cena.get("titulo_inferior")
     if ti and ti.get("titulo") and not ti.get("pequeno") and not ti.get("mudo"):

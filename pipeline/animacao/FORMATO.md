@@ -5,8 +5,7 @@ dourado e letra serifada; Mapeado = quadro branco, tinta azul, laranja e letra d
 
 Estilo de referência: documentário animado (mapas de papel antigo com mar azul, marcadores laranja que brilham,
 rotas tracejadas que se desenham, títulos grandes com linha dourada, grão de papel). Tudo é desenhado por
-`cena.html` quadro a quadro; o motor põe os efeitos sonoros sozinho (whoosh na entrada, "pop" nos marcadores,
-"cha-ching" no contador, batida grave no título).
+`cena.html` quadro a quadro; o motor põe os efeitos sonoros sozinho (sopro na entrada, batida grave na tarja grande; sem pop nem plim).
 
 **Tempos:** todo campo `em` é a **fração da cena** (0 = começo, 1 = fim) em que o item aparece. Pode omitir:
 os itens entram escalonados sozinhos, na ordem da lista. Use `em` para casar com a palavra da narração
@@ -41,21 +40,44 @@ os itens entram escalonados sozinhos, na ordem da lista. Use `em` para casar com
 - **Continuidade:** como o mapa mental do Mapeado, repita o MESMO mapa em cenas seguidas acrescentando itens
   (cena 1: só a região; cena 2: + a cidade; cena 3: + a rota). Fica parecendo um mapa só que vai se construindo.
 
-## `contador`
-```json
-{ "tipo": "contador", "de": 0, "ate": 300000000, "prefixo": "", "sufixo": " denários",
-  "rotulo": "O custo do exército por ano", "comparacao": "≈ metade de tudo que Roma arrecadava" }
-```
-O número conta subindo, dá um pulso e um brilho ao terminar, com moedas caindo ao fundo. `casas` (opcional) = casas decimais.
+## Linguagem de movimento (skills `motion-art-direction` e `animation-principles`)
+Documentário editorial: calmo, com picos nos momentos certos. Entradas com desaceleração (`expo.out`/`power3.out`),
+saídas aceleradas (`power2.in`), câmera `sine.inOut`; unidade de 0,4 s; cascata de 0,06 s; **um só destaque por
+quadro**; nada de quique (overshoot) em tema sério; 0,3 s de pausa depois de cada batida. O motor já aplica isso:
+os agentes escolhem O QUE se move e QUANDO (`em`), não as curvas.
 
-## `linha_tempo`
+Som: o motor não toca mais "pop", "cha-ching" nem plim. Só um sopro curto na entrada de mapa, gráfico e linha do
+tempo, a batida grave da tarja grande e o `ambiente` que a cena pedir.
+
+## `grafico` (skills `chart-animation` e `animated-infographic`)
+Desenhado **sobre a imagem da cena anterior** (escurecida e desfocada): o gráfico vive dentro do vídeo, nunca numa
+tela chapada. O assunto ocupa o quadro, no máximo 6 palavras, o valor anima com curva.
 ```json
-{ "tipo": "linha_tempo", "foco": 2,
-  "eventos": [ { "ano": "27 a.C.", "texto": "Augusto vira imperador" }, { "ano": "64", "texto": "O grande incêndio" },
-               { "ano": "301", "texto": "Diocleciano tabela os preços" } ] }
+{ "tipo": "grafico", "grafico": "pictograma", "total": 30, "destaque": 10,
+  "titulo": "Europa · 1347–1351", "legenda": "pelo menos 1 em cada 3 morreu", "ambiente": "vento" }
 ```
-Mostra os eventos até o `foco`, e a câmera desliza do anterior para o foco. Repita a mesma lista nas cenas seguintes
-aumentando `foco` (0, 1, 2…) — a linha vai andando com a narração.
+```json
+{ "tipo": "grafico", "grafico": "barras", "titulo": "A bordo × lugares nos botes", "sufixo": "",
+  "itens": [ { "rotulo": "A bordo", "valor": 2224 }, { "rotulo": "Nos botes", "valor": 1178, "destaque": true } ] }
+```
+- **pictograma:** `total` bonecos (10–60) aparecem em cascata; `destaque` deles escurecem em vermelho e caem. Para
+  proporções de gente ("1 em cada 3", "metade do exército").
+- **barras:** 2 a 5 itens que crescem um depois do outro, valores contando; `destaque: true` = vermelho. Para comparar.
+- No máximo **8% das cenas** (o validador cobra), só para o número que o espectador precisa guardar.
+
+## `linha_tempo` (nova, desde 29/12)
+```json
+{ "tipo": "linha_tempo",
+  "eventos": [ { "ano": "1347", "texto": "Sicília", "em": 0.05 }, { "ano": "1348", "texto": "Paris e Londres", "em": 0.38 },
+               { "ano": "1349", "texto": "Noruega", "em": 0.72 } ] }
+```
+Sobre a imagem da cena: um traço dourado avança e cada marco acende quando a narração fala a data (`em`); o anterior
+apaga um pouco. 2 a 6 eventos, texto de até 4 palavras. Conta junto com `grafico` no limite de 8%.
+
+## `ambiente` (qualquer cena)
+`vento` (rua, campo, cidade vazia), `mar` (porto, navio, costa), `fogo` (incêndio, batalha, forja), `multidao`
+(praça, mercado, corte), `chuva`, `interior` (sala, igreja, palácio). Repita o mesmo ambiente nas cenas seguidas do
+mesmo lugar para o som soar contínuo. Sem ambiente = só a narração e a trilha.
 
 ## Extras em `ilustracao` e `imagem` (a imagem ganha vida)
 Qualquer `ilustracao`/`imagem` aceita, junto com os campos normais:

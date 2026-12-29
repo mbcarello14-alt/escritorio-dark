@@ -62,11 +62,13 @@ python -m pipeline.validar canais/<canal>/videos/<pasta>
 | `mapa_mental` | `mapa` (objeto abaixo), `revelar` (quantos ramos mostrar) | **Mapeado**: o mapa vai se construindo |
 | `comparacao` | `esquerda`, `direita` (cada um `{titulo, itens}`) | antes × depois, A × B |
 | `mapa_animado` | `regiao` + `paises`, `areas`, `cidades`, `rotas`, `rotulos`, `camera_para`, `titulo_inferior` | **só canais com `estilo.animado`** (Ouro & Império): mapa que se desenha — ver `pipeline/animacao/FORMATO.md` |
-| `contador` | `ate`, `de`, `prefixo`, `sufixo`, `rotulo`, `comparacao` | **animado**: valor em dinheiro contando |
-| `linha_tempo` | `eventos` (`{ano, texto}`), `foco` | **animado**: datas em sequência |
+| `contador` | — | **proibido no Ouro e no Marca-Página** (Miguel, 28/12); o motor converte em faixa sobre a imagem. Número que importa → `grafico` ou `titulo_inferior` |
+| `linha_tempo` | `eventos` (2–6 × `{ano, texto ≤4 palavras, em}`) | **animado, sobre a imagem da cena**: um traço dourado avança e cada marco acende quando é falado (desde 29/12; ver `FORMATO.md`) |
+| `grafico` | `grafico` (`pictograma` ou `barras`), `titulo` (≤6 palavras) + `total`/`destaque`/`legenda` ou `itens` | **animado, sobre a imagem da cena**: pessoas que se acendem/caem ou barras que crescem (ver `FORMATO.md`) |
 | `cena_animada` | `cenario` (lugar sem pessoas, inglês), `personagens` (figurino, x, acoes, fala…) | **animado**: bonecos que andam, gesticulam e falam — ver `pipeline/animacao/FORMATO.md` |
 
 Em canais animados, `ilustracao` e `imagem` também aceitam `titulo_inferior`, `particulas`, `neblina` e `luzes` (ver `pipeline/animacao/FORMATO.md`).
+Toda cena (exceto no Mapeado) aceita `ambiente`: `vento`, `mar`, `fogo`, `multidao`, `chuva` ou `interior` — um som de fundo bem baixo, sintetizado pelo motor, sob a narração. Nada de plim, pop ou cha-ching.
 
 ### `mapa`
 ```json
