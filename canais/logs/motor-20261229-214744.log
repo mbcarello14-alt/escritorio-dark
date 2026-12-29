@@ -1,0 +1,72 @@
+21:47:44 INFO ilustrações: higgsfield desligado (sem chave)
+21:47:53 INFO HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+21:47:53 INFO HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+21:47:54 INFO Processing audio with duration 00:30.162
+[0;93m2026-12-29 21:47:54.977025307 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+21:47:55 INFO VAD filter removed 00:00.000 of audio
+21:48:03 WARNING voz falou fora do roteiro em bloco_01.wav — aparando ('Directors Notes. Do not read aloud. Narra em português do Brasil, consulta que b…')
+21:48:03 INFO Processing audio with duration 00:12.722
+21:48:03 INFO VAD filter removed 00:00.000 of audio
+21:48:29 INFO narrador gemini (Charon): bloco 1/5
+21:48:37 INFO Processing audio with duration 00:26.362
+21:48:37 INFO VAD filter removed 00:00.000 of audio
+21:48:44 WARNING voz falou fora do roteiro em bloco_02.wav — aparando ('Narre em português do Brasil, consultar aqui brasileiro Neutro, como um youtuber…')
+21:48:44 INFO Processing audio with duration 00:11.202
+21:48:44 INFO VAD filter removed 00:00.000 of audio
+21:49:10 INFO narrador gemini (Charon): bloco 2/5
+21:49:17 INFO Processing audio with duration 00:20.472
+21:49:17 INFO VAD filter removed 00:00.000 of audio
+21:49:22 WARNING voz falou fora do roteiro em bloco_03.wav — aparando ('Directors Notes do Not Read Alouda. Narra em português do Brasil com um sotaque …')
+21:49:22 INFO Processing audio with duration 00:04.432
+21:49:22 INFO VAD filter removed 00:00.000 of audio
+21:49:47 INFO narrador gemini (Charon): bloco 3/5
+21:49:53 INFO Processing audio with duration 00:17.192
+21:49:53 INFO VAD filter removed 00:00.000 of audio
+21:49:56 INFO Processing audio with duration 00:17.192
+21:49:56 INFO VAD filter removed 00:00.000 of audio
+21:50:21 INFO narrador gemini (Charon): bloco 4/5
+21:50:26 INFO Processing audio with duration 00:14.052
+21:50:26 INFO VAD filter removed 00:00.000 of audio
+21:50:30 INFO Processing audio with duration 00:14.052
+21:50:30 INFO VAD filter removed 00:00.000 of audio
+21:50:33 WARNING narração REPROVADA (tentativa 1): falou 206% do tamanho do roteiro (sobrou fala) — refazendo
+21:50:39 INFO Processing audio with duration 00:16.312
+21:50:39 INFO VAD filter removed 00:00.000 of audio
+21:50:43 INFO Processing audio with duration 00:16.312
+21:50:43 INFO VAD filter removed 00:00.000 of audio
+21:50:47 WARNING narração REPROVADA (tentativa 2): instrução lida: 'Directors Notes Do Not Read Aloud Brasilian Português Natural Warm and Lively Yo'; palavras da instrução: aloud directors notes portugues read transcript; 23 de 36 palavras ouvidas não estão no roteiro; falou 225% do tamanho do roteiro (sobrou fala) — refazendo
+21:50:52 INFO Processing audio with duration 00:17.572
+21:50:52 INFO VAD filter removed 00:00.000 of audio
+21:50:57 WARNING voz falou fora do roteiro em bloco_05.wav — aparando ('Pra acionaria com o final aberto, director's notes do not read aloud. Brasília e…')
+21:50:57 INFO Processing audio with duration 00:05.472
+21:50:57 INFO VAD filter removed 00:00.000 of audio
+21:50:59 INFO narração aprovada na tentativa 3
+21:51:21 INFO narrador gemini (Charon): bloco 5/5
+21:51:21 INFO gerando 5 ilustrações…
+21:51:26 INFO ilustrações prontas: 5 geradas (5 pedidas)
+21:51:26 INFO Processing audio with duration 00:12.445
+21:51:26 INFO VAD filter removed 00:00.000 of audio
+21:51:30 INFO bloco 1: 12.4s, 39 palavras reconhecidas
+21:51:47 INFO cena 1 pronta (3.6s, total 4s)
+21:51:58 INFO cena 2 pronta (3.8s, total 7s)
+21:52:16 INFO cena 3 pronta (5.0s, total 12s)
+21:52:17 INFO Processing audio with duration 00:11.049
+21:52:17 INFO VAD filter removed 00:00.000 of audio
+21:52:21 INFO bloco 2: 11.0s, 30 palavras reconhecidas
+21:52:50 INFO cena 4 pronta (6.1s, total 19s)
+21:53:28 INFO cena 5 pronta (4.9s, total 24s)
+21:53:28 INFO Processing audio with duration 00:04.397
+21:53:28 INFO VAD filter removed 00:00.000 of audio
+21:53:30 INFO bloco 3: 4.4s, 12 palavras reconhecidas
+21:53:43 INFO cena 6 pronta (4.4s, total 28s)
+21:53:43 INFO Processing audio with duration 00:17.192
+21:53:43 INFO VAD filter removed 00:00.000 of audio
+21:53:46 INFO bloco 4: 17.2s, 24 palavras reconhecidas
+21:54:48 INFO cena 7 pronta (17.2s, total 45s)
+21:54:48 INFO Processing audio with duration 00:05.438
+21:54:48 INFO VAD filter removed 00:00.000 of audio
+21:54:51 INFO bloco 5: 5.4s, 16 palavras reconhecidas
+21:55:09 INFO cena 8 pronta (5.4s, total 51s)
+21:55:09 INFO sem trilha em musica/misterio — vídeo sai só com narração
+21:55:10 INFO sem cortes.json — nenhum Short neste vídeo
+21:55:10 INFO PRONTO: /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/testes/2026-12-29-peste-negra/saida/video.mp4 (0.8 min)
