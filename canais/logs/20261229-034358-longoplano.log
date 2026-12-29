@@ -1,0 +1,56 @@
+comando: /longo-plano canais/historia/longos/2026-12-29-mesopotamia-e-babilonia-o-berco-da-civil
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark; d=canais/historia/longos/2026-12-29-mesopotamia-e-babilonia-o-berco-da-civil; ls $d; cat $d/estado.json; grep -n -A25 '^longos:' pipe
+❌ A variable in this command can't be checked before it runs
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-29-mesopotamia-e-babilonia-o-berco-da-civil/estado.json"}
+🔧 Grep {"pattern": "^longos:", "path": "/home/runner/work/escritorio-dark/escritorio-dark/pipeline/config/historia.yaml", "output_mode": "content", "-A": 25}
+🔧 Agent {"description": "Planejar vídeo longo Mesopotâmia", "subagent_type": "roteirista-longo-historia", "run_in_background": false, "prompt": "Etapa 1 (/longo-plano). Pasta: canais/historia/longos/2026-12-2
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/.claude/commands/longo-plano.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-29-mesopotamia-e-babilonia-o-berco-da-civil/estado.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/briefing.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/pipeline/config/historia.yaml"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos"}
+❌ EISDIR: illegal operation on a directory, read '/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos'
+🔧 WebSearch {"query": "Mesopotamia daily life Sumer Babylon museum Uruk cuneiform beer rations school tablets Met Museum essay", "mode": "standard"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/logs/20261229-034358-longoplano.log"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/logs/20261229-034358-longoplano.log.jsonl"}
+🔧 WebSearch {"query": "Uruk first city cuneiform beer rations British Museum tablet Sumer daily life", "mode": "standard"}
+🔧 WebSearch {"query": "Babylon Nebuchadnezzar Ishtar Gate Hammurabi Ur Royal Cemetery Ashurbanipal library Gilgamesh Britannica World History Encyclopedia", "mode": "standard"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/.git/index"}
+❌ File content (421.6KB) exceeds maximum allowed size (256KB). Use offset and limit parameters to read specific portions of the file, or search for specific content instead of reading the whole file. To read it anyway, up to what still fits in your context, call Read again with allow_large: true — only if you genuinely need all of it or the user asked for the whole file.
+🔧 WebSearch {"query": "Royal Cemetery of Ur Woolley Puabi Royal Game of Ur British Museum Irving Finkel rules tablet", "mode": "standard"}
+🔧 WebSearch {"query": "Met Museum essay Uruk first city; Sumerian school eduba; Enheduanna first named author; Ea-nasir complaint tablet British Museum", "mode": "standard"}
+🔧 WebSearch {"query": "Ashurbanipal library Nineveh Flood Tablet George Smith 1872 British Museum Gilgamesh; Babylonian astronomy sexagesimal; Cyrus takes Babylon 539 BC", "mode": "standard"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/.git/index", "limit": 120}
+❌ File content (92935 tokens) exceeds maximum allowed tokens (50000). That count is for the range asked for. With this offset, set limit to 58 or less, or search for specific content. To read it anyway, up to what still fits in your context, call Read again with allow_large: true — only if you genuinely need all of it or the user asked for the whole file.
+🔧 WebSearch {"query": "Cyrus takes Babylon 539 BC Cyrus Cylinder British Museum; Babylonian sexagesimal astronomy 60 minutes legacy; Ea-nasir complaint tablet", "mode": "standard"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/.git/index", "offset": 20, "limit": 25}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/.git/index", "offset": 48, "limit": 22}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-11-26-egito-antigo/plano.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-21-imperio-otomano-de-constantinopla-aos-su/plano.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-18-china-imperial-das-dinastias-a-cidade-pr/plano.json"}
+🔧 WebSearch {"query": "Britannica Mesopotamia Sumer irrigation ziggurat Ur Sargon Akkad collapse Third Dynasty of Ur Mari palace", "mode": "standard"}
+🔧 WebSearch {"query": "Babylonian mathematics astronomy sexagesimal Plimpton 322 astronomical diaries; Ea-nasir complaint letter British Museum; Sumerian school eduba tablets", "mode": "standard"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-29-mesopotamia-e-babilonia-o-berco-da-civil/plano.json", "content": "{\n  \"titulo\": \"Mesopotâmia e Ba
+🔧 Bash {"command": "python -m pipeline.longo validar canais/historia/longos/2026-12-29-mesopotamia-e-babilonia-o-berco-da-civil"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-29-mesopotamia-e-babilonia-o-berco-da-civil/plano.json"}
+💬 O plano do vídeo longo está pronto em `plano.json`. A validação (`pipeline.longo validar`) deu **OK**.
+
+- **Título:** "Mesopotâmia e Babilônia: 2h30 de História para Dormir no Berço da Civilização" (menos de 100 caracteres).
+- **Capítulos:** 15, o mesmo número de `longos.blocos` no config do canal.
+- **Nicho:** é narrativa e curiosidade histórica, sem ENEM.
+- **Ângulo:** "a história guardada no barro". Os capítulos vão puxando objetos e registros que sobreviveram, como a tabuinha da cerveja, o Jogo de Ur, a queixa sobre o cobre, a estela de Hamurábi e a Porta de Ishtar.
+
+**Atenção na hora de e
+
+=== resultado: success | turnos 7 | 113s | erro=False
+O plano do vídeo longo está pronto em `plano.json`. A validação (`pipeline.longo validar`) deu **OK**.
+
+- **Título:** "Mesopotâmia e Babilônia: 2h30 de História para Dormir no Berço da Civilização" (menos de 100 caracteres).
+- **Capítulos:** 15, o mesmo número de `longos.blocos` no config do canal.
+- **Nicho:** é narrativa e curiosidade histórica, sem ENEM.
+- **Ângulo:** "a história guardada no barro". Os capítulos vão puxando objetos e registros que sobreviveram, como a tabuinha da cerveja, o Jogo de Ur, a queixa sobre o cobre, a estela de Hamurábi e a Porta de Ishtar.
+
+**Atenção na hora de escrever os blocos:** as fontes do plano vieram quase todas de resultados de busca, sem abrir as páginas, e algumas são da Wikipédia. O link da Britannica não foi conferido. Ea-nasir, os mercadores de Kanesh, a escola de escribas, a estela de Hamurábi e a última tabuinha cuneiforme vieram do conhecimento do roteirista, sem confirmação nas buscas. O roteirista e o checador precisam confirmar cada um desses pontos com fonte no bloco correspondente.
+
+Não escrevi nenhum bloco; isso fica para o `/longo-escrever`.
+codigo de saida: 0
