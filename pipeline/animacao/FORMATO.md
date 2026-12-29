@@ -46,15 +46,15 @@ saídas aceleradas (`power2.in`), câmera `sine.inOut`; unidade de 0,4 s; cascat
 quadro**; nada de quique (overshoot) em tema sério; 0,3 s de pausa depois de cada batida. O motor já aplica isso:
 os agentes escolhem O QUE se move e QUANDO (`em`), não as curvas.
 
-Som: o motor não toca mais "pop", "cha-ching" nem plim. Só um sopro curto na entrada de mapa, gráfico e linha do
-tempo, a batida grave da tarja grande e o `ambiente` que a cena pedir.
+Som: o motor não toca mais "pop", "cha-ching", plim nem ambiente de fundo (soava como zunido). Só um sopro curto ao
+entrar num mapa, gráfico ou linha do tempo vindo de outro tipo de cena (no máximo 1 a cada 40 s) e a batida grave da tarja grande.
 
 ## `grafico` (skills `chart-animation` e `animated-infographic`)
 Desenhado **sobre uma imagem** (escurecida e desfocada): dê uma `cena` (em inglês, como numa ilustração) com o fundo que combina com o dado — ex.: praça vazia na peste, convés do navio — senão o motor usa a imagem da cena anterior: o gráfico vive dentro do vídeo, nunca numa
 tela chapada. O assunto ocupa o quadro, no máximo 6 palavras, o valor anima com curva.
 ```json
 { "tipo": "grafico", "grafico": "pictograma", "total": 30, "destaque": 10,
-  "titulo": "Europa · 1347–1351", "legenda": "pelo menos 1 em cada 3 morreu", "ambiente": "vento" }
+  "titulo": "Europa · 1347–1351", "legenda": "pelo menos 1 em cada 3 morreu" }
 ```
 ```json
 { "tipo": "grafico", "grafico": "barras", "titulo": "A bordo × lugares nos botes", "sufixo": "",
@@ -73,11 +73,6 @@ tela chapada. O assunto ocupa o quadro, no máximo 6 palavras, o valor anima com
 ```
 Sobre uma imagem (mesma regra: `cena` própria, ex.: mapa antigo sobre a mesa; senão a cena anterior): um traço dourado avança e cada marco acende quando a narração fala a data (`em`); o anterior
 apaga um pouco. 2 a 6 eventos, texto de até 4 palavras. Conta junto com `grafico` no limite de 8%.
-
-## `ambiente` (qualquer cena)
-`vento` (rua, campo, cidade vazia), `mar` (porto, navio, costa), `fogo` (incêndio, batalha, forja), `multidao`
-(praça, mercado, corte), `chuva`, `interior` (sala, igreja, palácio). Repita o mesmo ambiente nas cenas seguidas do
-mesmo lugar para o som soar contínuo. Sem ambiente = só a narração e a trilha.
 
 ## Extras em `ilustracao` e `imagem` (a imagem ganha vida)
 Qualquer `ilustracao`/`imagem` aceita, junto com os campos normais:

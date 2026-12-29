@@ -68,7 +68,7 @@ python -m pipeline.validar canais/<canal>/videos/<pasta>
 | `cena_animada` | `cenario` (lugar sem pessoas, inglês), `personagens` (figurino, x, acoes, fala…) | **animado**: bonecos que andam, gesticulam e falam — ver `pipeline/animacao/FORMATO.md` |
 
 Em canais animados, `ilustracao` e `imagem` também aceitam `titulo_inferior`, `particulas`, `neblina` e `luzes` (ver `pipeline/animacao/FORMATO.md`).
-Toda cena (exceto no Mapeado) aceita `ambiente`: `vento`, `mar`, `fogo`, `multidao`, `chuva` ou `interior` — um som de fundo bem baixo, sintetizado pelo motor, sob a narração. Nada de plim, pop ou cha-ching.
+Som: o motor não põe ambiente nem plim, pop ou cha-ching (Miguel, 28 e 29/12). Só um sopro de vez em quando ao entrar num mapa ou gráfico.
 
 ### `mapa`
 ```json

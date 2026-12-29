@@ -133,8 +133,6 @@ def _efeitos(pasta: Path) -> dict[str, Path]:
         _gravar(arq("impacto"), (y + ruido) * 0.9)
     for nome in ("whoosh", "pop", "moeda", "impacto"):
         out[nome] = arq(nome)
-    for nome in AMBIENTES:
-        out["amb_" + nome] = _ambiente(nome, pasta, sr, rng)
     return out
 
 
@@ -191,21 +189,18 @@ def eventos(cena: dict, dur: float) -> list[tuple[float, str, float]]:
     """(segundo, efeito, volume em dB) — os mesmos tempos que o cena.html usa."""
     ev = []
     m = cena.get("modelo")
-    if m == "mapa":
-        ev.append((0.0, "whoosh", -15))
+    if cena.get("_sopro"):
+        ev.append((0.0, "whoosh", -20))
     if m == "mapa":
         # sem "pop" nos marcadores (Miguel, 28/12: bipes soam artificiais)
         for i, r in enumerate(cena.get("rotas", [])):
-            ev.append((_entrada(r, i, 0.15, 0.15) * dur, "whoosh", -25))
+            pass   # rota se desenha em silêncio
     # sem "plim" no número nem "pop" na linha do tempo (Miguel, 28/12: soa artificial, cara de IA)
     ti = cena.get("titulo_inferior")
     if ti and ti.get("titulo") and not ti.get("pequeno") and not ti.get("mudo"):
         ev.append(((ti.get("em") if ti.get("em") is not None else 0.12) * dur, "impacto", -13))
-    amb = cena.get("ambiente")
-    if amb in AMBIENTES:
-        ev.append((0.0, "amb_" + amb, -24))
-    if m in ("grafico", "linha_tempo_cena"):
-        ev.append((0.0, "whoosh", -22))   # só um sopro na entrada; nada de plim nem pop
+    # Miguel (29/12): nada de ambiente sintetizado (soava como zunido) e o sopro só de vez em quando,
+    # quando o motor marca `_sopro` (entrada num mapa/gráfico vindo de outro tipo, no máximo 1 a cada ~40 s)
     return [(t, n, v) for t, n, v in ev if t < dur - 0.2]
 
 

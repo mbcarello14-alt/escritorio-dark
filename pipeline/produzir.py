@@ -32,7 +32,10 @@ class Contexto:
         self.ilustrador = None if sem_rede else Ilustrador(pasta / "saida", cfg)
         self.animado = bool(cfg["estilo"].get("animado"))   # no quadro branco, só as cenas animadas explícitas (o desenho continua)
         self.animador = animar.Animador()
-        self.ultima_img: Path | None = None   # última imagem da tela: substitui cartões de texto parados
+        self.ultima_img: Path | None = None
+        self.t = 0.0                 # segundo do vídeo em que a cena começa
+        self.ultimo_sopro = -999.0
+        self.tipo_anterior = ""   # última imagem da tela: substitui cartões de texto parados
         self.hf = None
         if self.animado and cfg["estilo"].get("motor_animacao") == "hyperframes":
             from .hf import AnimadorHF, tema_do_canal
@@ -77,6 +80,11 @@ def _visual(ctx: Contexto, cena: dict, idx: int, audio: Path, dur: float, bloco:
     t = v["tipo"]
     saida = tmp / f"cena_{idx:03d}.mp4"
     movimento = v.get("movimento") or "zoom_in"
+    # sopro só de vez em quando: ao ENTRAR num mapa/gráfico/linha do tempo vindo de outro tipo, e no máximo 1 a cada 40 s
+    if t in ("mapa_animado", "grafico", "linha_tempo") and ctx.tipo_anterior != t and ctx.t - ctx.ultimo_sopro >= 40:
+        v = {**v, "_sopro": True}
+        ctx.ultimo_sopro = ctx.t
+    ctx.tipo_anterior, ctx.t = t, ctx.t + dur
     if t in ("contador", "numero", "cartao", "lista", "comparacao", "citacao") \
             and not ctx.branco and ctx.ultima_img:
         # Miguel (21 e 28/12): nada de tela só com número ou texto — vira faixa discreta sobre a imagem
