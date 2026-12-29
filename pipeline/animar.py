@@ -148,8 +148,7 @@ def eventos(cena: dict, dur: float) -> list[tuple[float, str, float]]:
     if m == "mapa":
         pops = [_entrada(c, i, 0.12, 0.09) for i, c in enumerate(cena.get("cidades", []))]
         pops += [_entrada(c, i, 0.1, 0.1) for i, c in enumerate(cena.get("rotulos", []))]
-        for x in sorted(pops)[:6]:
-            ev.append((x * dur, "pop", -17))
+        pops = pops[:0]   # Miguel (28/12): sem bipes nos marcadores
         for i, r in enumerate(cena.get("rotas", [])):
             pass   # rota se desenha em silêncio
     # sem "plim" no número nem "pop" na linha do tempo (Miguel, 28/12: soa artificial, cara de IA)
