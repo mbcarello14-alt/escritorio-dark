@@ -47,6 +47,12 @@ def _em(it: dict, i: int, base: float, passo: float) -> float:
     return it["em"] if it.get("em") is not None else min(0.8, base + i * passo)
 
 
+# ---------------------------------------------------------------- linguagem de movimento (skills motion-art-direction + animation-principles)
+# Documentário editorial: calmo com picos. Entradas "expo.out"/"power3.out", saídas "power2.in", câmera "sine.inOut".
+# Unidade 0,4 s (entra 0,4 · movimento grande 0,8 · detalhe 0,2), cascata de 0,06 s, nada de quique em tema sério,
+# um herói por quadro, pelo menos 0,3 s parado depois de cada batida.
+U = 0.4
+
 # ---------------------------------------------------------------- peças comuns
 CSS_BASE = """
 @font-face { font-family: "Oswald"; src: url("assets/fonts/Oswald-Bold.ttf"); font-weight: 700; }
@@ -63,6 +69,9 @@ html, body { width:1920px; height:1080px; overflow:hidden; background:#0d0b08; }
 #tit { position:absolute; left:84px; bottom:178px; font-weight:700; font-size:100px; letter-spacing:2px; color:var(--creme); text-shadow:0 4px 18px rgba(0,0,0,.55); white-space:nowrap; }
 #tit.peq { font-size:62px; bottom:150px; }
 #tit span, #sub span { display:inline-block; }
+#tarja { position:absolute; left:0; bottom:0; width:1920px; height:1080px; pointer-events:none; }
+#barraTit { position:absolute; left:64px; bottom:104px; width:6px; height:150px; background:var(--ouro); transform-origin:50% 100%; }
+#tit.peq ~ #barraTit { height:118px; }
 #linhaTit { position:absolute; left:84px; bottom:160px; height:5px; background:var(--ouro); transform-origin:0 50%; }
 #tit.peq ~ #linhaTit { bottom:136px; }
 #sub { position:absolute; left:84px; bottom:104px; font-weight:500; font-size:34px; letter-spacing:4px; color:rgba(243,235,221,.92); text-shadow:0 2px 10px rgba(0,0,0,.6); white-space:nowrap; text-transform:uppercase; }
@@ -76,8 +85,8 @@ def _titulo_html(ti: dict | None) -> str:
     t = str(ti["titulo"]).upper()
     larg = min(1700, max(300, int(len(t) * (34 if ti.get("pequeno") else 56))))
     sub = f'<div id="sub">{_palavras(ti["subtitulo"])}</div>' if ti.get("subtitulo") else ""
-    return (f'<div id="sombraTit"></div><div id="tit" class="{"peq" if ti.get("pequeno") else ""}">{_letras(t)}</div>'
-            f'<div id="linhaTit" style="width:{larg}px"></div>{sub}')
+    return (f'<div id="tarja"><div id="sombraTit"></div><div id="tit" class="{"peq" if ti.get("pequeno") else ""}">{_e(t)}</div>'
+            f'<div id="barraTit"></div><div id="linhaTit" style="width:{larg}px"></div>{sub}</div>')
 
 
 def _titulo_js(ti: dict | None) -> str:
@@ -85,12 +94,16 @@ def _titulo_js(ti: dict | None) -> str:
         return ""
     em = ti.get("em") if ti.get("em") is not None else 0.12
     return f"""
-gsap.set("#sombraTit", {{ opacity: 0 }}); gsap.set("#tit span", {{ opacity: 0, filter: "blur(10px)" }});
-gsap.set("#linhaTit", {{ scaleX: 0 }}); gsap.set("#sub span", {{ opacity: 0 }});
-tl.to("#sombraTit", {{ opacity: 1, duration: 0.5, ease: "power2.out" }}, em({em}));
-tl.to("#tit span", {{ opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power2.out", stagger: 0.04 }}, em({em}) + 0.15);
-tl.to("#linhaTit", {{ scaleX: 1, duration: 0.7, ease: "expo.out" }}, em({em}) + 0.4);
-tl.to("#sub span", {{ opacity: 1, duration: 0.2, ease: "power2.out", stagger: 0.08 }}, em({em}) + 0.7);
+const T0 = em({em});
+gsap.set("#sombraTit", {{ opacity: 0 }}); gsap.set("#barraTit", {{ scaleY: 0 }});
+gsap.set("#tit", {{ clipPath: "inset(0 100% 0 0)", x: -24 }}); gsap.set("#linhaTit", {{ scaleX: 0 }});
+gsap.set("#sub", {{ opacity: 0, y: 14 }});
+tl.to("#sombraTit", {{ opacity: 1, duration: 2 * {U}, ease: "power2.out" }}, T0);
+tl.to("#barraTit", {{ scaleY: 1, duration: {U}, ease: "expo.out" }}, T0);
+tl.to("#tit", {{ clipPath: "inset(0 0% 0 0)", x: 0, duration: 2 * {U}, ease: "expo.out" }}, T0 + 0.15);
+tl.to("#linhaTit", {{ scaleX: 1, duration: 2 * {U}, ease: "expo.out" }}, T0 + 0.35);
+tl.to("#sub", {{ opacity: 1, y: 0, duration: {U}, ease: "power3.out" }}, T0 + 0.55);
+if (D - T0 > 3.2) tl.to("#tarja", {{ opacity: 0, y: 18, duration: {U}, ease: "power2.in" }}, D - 0.55);
 """
 
 
@@ -348,6 +361,139 @@ mostra();
     return _pagina(dur, css, corpo, js)
 
 
+def _fundo_imagem(cena: dict, pasta: Path, escuro: float = 0.42) -> tuple[str, str, str]:
+    """(css, html, js) da imagem da cena como chão do gráfico; sem imagem, papel antigo."""
+    img = cena.get("imagem")
+    if img and Path(img).exists():
+        destino = pasta / "assets" / ("fundo" + (Path(img).suffix or ".jpg"))
+        shutil.copy(img, destino)
+        css = (f"#fundoI {{ position:absolute; inset:-40px; background:url('assets/{destino.name}') center/cover; "
+               f"filter:blur(7px) brightness({escuro}) saturate(.8); }}")
+        return css, '<div id="fundoI"></div>', "tl.fromTo('#fundoI', { scale: 1.04 }, { scale: 1.12, duration: D, ease: 'sine.inOut' }, 0);"
+    return ("#fundoI { position:absolute; inset:0; background:radial-gradient(ellipse at 50% 45%, #3A2E20, #17120C 80%); }",
+            '<div id="fundoI"></div>', "")
+
+
+_PESSOA = ('<svg viewBox="0 0 40 80" width="100%" height="100%"><circle cx="20" cy="12" r="10"/>'
+           '<path d="M6 30 Q6 24 12 24 L28 24 Q34 24 34 30 L34 52 L28 52 L28 80 L12 80 L12 52 L6 52 Z"/></svg>')
+
+
+def _grafico(cena: dict, dur: float, pasta: Path) -> str:
+    """Gráfico desenhado sobre a cena (skills chart-animation + animated-infographic): o assunto ocupa o quadro,
+    poucas palavras, o valor é animado com curva (nunca linear), sem brilho neon nem número gigante isolado."""
+    css0, fundo, js0 = _fundo_imagem(cena, pasta)
+    tipo = cena.get("grafico", "barras")
+    titulo = _e(cena.get("titulo", ""))
+    css = css0 + """
+#tituloG { position:absolute; left:50%; top:96px; translate:-50% 0; font-weight:700; font-size:64px; letter-spacing:3px; color:var(--creme);
+  text-transform:uppercase; white-space:nowrap; text-shadow:0 3px 14px rgba(0,0,0,.6); }
+.num { font-variant-numeric: tabular-nums; }
+"""
+    js = [js0, "gsap.set('#tituloG', { opacity: 0, y: 20 }); tl.to('#tituloG', { opacity: 1, y: 0, duration: 2 * %s, ease: 'expo.out' }, em(0.04));" % U]
+    if tipo == "pictograma":
+        total = max(10, min(60, int(cena.get("total", 30))))
+        dest = max(0, min(total, int(cena.get("destaque", total // 3))))
+        cols = 10 if total <= 40 else 15
+        linhas = -(-total // cols)
+        lw = min(150, int(1500 / cols)); lh = min(int(lw * 1.7), int(600 / linhas))
+        lw = int(lh / 1.7)
+        larg_total = cols * lw
+        icones = "".join(f'<div class="pe{" d" if i in set(range(0, total, max(1, total // max(1, dest)))[:dest]) else ""}" '
+                         f'style="left:{(i % cols) * lw}px; top:{(i // cols) * lh}px; width:{lw - 14}px; height:{lh - 12}px">{_PESSOA}</div>'
+                         for i in range(total))
+        css += f"""
+#grade {{ position:absolute; left:{(W - larg_total) // 2}px; top:{230 + (640 - linhas * lh) // 2}px; width:{larg_total}px; height:{linhas * lh}px; }}
+.pe {{ position:absolute; fill:#E9DDC1; }}
+.pe svg {{ display:block; }}
+#legG {{ position:absolute; left:50%; top:900px; translate:-50% 0; font-weight:500; font-size:46px; letter-spacing:4px; color:var(--creme);
+  white-space:nowrap; text-transform:uppercase; text-shadow:0 2px 10px rgba(0,0,0,.6); }}
+#legG b {{ color:#C8553D; font-weight:700; }}
+"""
+        corpo = (fundo + f'<div id="tituloG">{titulo}</div><div id="grade">{icones}</div>'
+                 + f'<div id="legG">{_e(cena.get("legenda", ""))}</div>')
+        js.append(f"""
+gsap.set('.pe', {{ opacity: 0, y: 26 }});
+tl.to('.pe', {{ opacity: 1, y: 0, duration: {U}, ease: 'power3.out', stagger: {{ each: Math.min(0.03, em(0.3) / {total}), from: 'start' }} }}, em(0.1));
+const tD = em(0.1) + Math.min(0.03, em(0.3) / {total}) * {total} + 0.5;
+tl.to('.pe.d', {{ fill: '#8E2F22', duration: 2 * {U}, ease: 'power2.out', stagger: 0.04 }}, tD);
+tl.to('.pe.d', {{ opacity: 0.55, y: 10, duration: 2 * {U}, ease: 'power2.in', stagger: 0.04 }}, tD + 0.6);
+gsap.set('#legG', {{ opacity: 0, y: 16 }}); tl.to('#legG', {{ opacity: 1, y: 0, duration: {U}, ease: 'power3.out' }}, tD + 0.2);
+""")
+    else:   # barras horizontais: 2 a 5 itens, o destaque em vermelho, valores contando com curva
+        itens = (cena.get("itens") or [])[:5]
+        mx = max([float(i.get("valor", 0)) for i in itens] + [1])
+        n = max(1, len(itens)); alt = min(120, int(560 / n)); gap = int(alt * 0.45)
+        y0 = 260 + (640 - (n * alt + (n - 1) * gap)) // 2
+        barras = ""
+        for k, it in enumerate(itens):
+            larg = int(1180 * float(it.get("valor", 0)) / mx)
+            cor = "#B5452F" if it.get("destaque") else "#C9A24A"
+            barras += (f'<div class="rotB" style="top:{y0 + k * (alt + gap)}px; height:{alt}px">{_e(it.get("rotulo", ""))}</div>'
+                       f'<div class="bar" id="b{k}" style="top:{y0 + k * (alt + gap)}px; height:{alt}px; width:{larg}px; background:{cor}"></div>'
+                       f'<div class="valB num" id="v{k}" data-v="{float(it.get("valor", 0))}" style="top:{y0 + k * (alt + gap)}px; height:{alt}px; left:{460 + larg + 24}px">0</div>')
+        css += """
+.rotB { position:absolute; left:120px; width:310px; display:flex; align-items:center; justify-content:flex-end; text-align:right;
+  font-weight:500; font-size:38px; letter-spacing:2px; color:var(--creme); text-transform:uppercase; line-height:1.05; }
+.bar { position:absolute; left:460px; border-radius:0 6px 6px 0; transform-origin:0 50%; box-shadow:0 6px 18px rgba(0,0,0,.35); }
+.valB { position:absolute; display:flex; align-items:center; font-weight:700; font-size:58px; color:var(--creme); white-space:nowrap; }
+"""
+        corpo = fundo + f'<div id="tituloG">{titulo}</div>{barras}'
+        sufx = json.dumps(cena.get("sufixo", ""))
+        js.append(f"""
+const SUF = {sufx};
+document.querySelectorAll('.bar').forEach((b, k) => {{
+  const t = em(0.12) + k * 0.12 * 3;
+  gsap.set(b, {{ scaleX: 0 }});
+  tl.to(b, {{ scaleX: 1, duration: 3 * {U}, ease: 'power3.out' }}, t);
+  const v = document.getElementById('v' + k), alvo = +v.dataset.v, o = {{ x: 0 }};
+  gsap.set(v, {{ opacity: 0 }});
+  tl.to(v, {{ opacity: 1, duration: {U} }}, t + 0.2);
+  tl.to(o, {{ x: alvo, duration: 3 * {U}, ease: 'power3.out', onUpdate: () => {{ v.textContent = Math.round(o.x).toLocaleString('pt-BR') + SUF; }} }}, t);
+}});
+gsap.set('.rotB', {{ opacity: 0, x: -16 }});
+tl.to('.rotB', {{ opacity: 1, x: 0, duration: {U}, ease: 'power3.out', stagger: 0.36 }}, em(0.1));
+""")
+    corpo += _titulo_html(cena.get("titulo_inferior"))
+    js.append(_titulo_js(cena.get("titulo_inferior")))
+    return _pagina(dur, css, corpo, "\n".join(js))
+
+
+def _linha_tempo_cena(cena: dict, dur: float, pasta: Path) -> str:
+    """Linha do tempo desenhada SOBRE a imagem da cena: um traço dourado avança e cada marco acende quando é falado.
+    Poucas palavras (ano + até 3 palavras), sem tela de fundo chapado, sem quique."""
+    css0, fundo, js0 = _fundo_imagem(cena, pasta, escuro=0.5)
+    ev = (cena.get("eventos") or [])[:6]
+    n = max(1, len(ev)); x0, x1 = 220, 1700; passo = (x1 - x0) / max(1, n - 1) if n > 1 else 0
+    marcos = ""
+    for i, e in enumerate(ev):
+        x = x0 + i * passo if n > 1 else W / 2
+        marcos += (f'<div class="mc" id="mc{i}" style="left:{x:.0f}px"><div class="anoT">{_e(e.get("ano", ""))}</div>'
+                   f'<div class="pto"></div><div class="txtT">{_e(e.get("texto", ""))}</div></div>')
+    css = css0 + f"""
+#trilho {{ position:absolute; left:{x0 - 60}px; top:700px; width:{x1 - x0 + 120}px; height:4px; background:rgba(243,235,221,.25); }}
+#traco {{ position:absolute; left:{x0 - 60}px; top:699px; width:{x1 - x0 + 120}px; height:6px; background:var(--ouro); transform-origin:0 50%; }}
+.mc {{ position:absolute; top:700px; width:0; height:0; }}
+.mc .pto {{ position:absolute; left:-14px; top:-12px; width:28px; height:28px; border-radius:50%; background:#1b150f; border:5px solid var(--ouro); }}
+.mc .anoT {{ position:absolute; left:0; bottom:44px; translate:-50% 0; font-weight:700; font-size:76px; color:var(--creme); white-space:nowrap; text-shadow:0 3px 14px rgba(0,0,0,.6); }}
+.mc .txtT {{ position:absolute; left:0; top:44px; translate:-50% 0; width:330px; text-align:center; font-weight:500; font-size:32px; letter-spacing:2px;
+  color:rgba(243,235,221,.9); text-transform:uppercase; line-height:1.2; text-shadow:0 2px 10px rgba(0,0,0,.6); }}
+"""
+    corpo = fundo + '<div id="trilho"></div><div id="traco"></div>' + marcos + _titulo_html(cena.get("titulo_inferior"))
+    tempos = [_em(e, i, 0.08, 0.8 / n) for i, e in enumerate(ev)]
+    js = [js0, "gsap.set('#traco', { scaleX: 0 }); gsap.set('.mc', { opacity: 0 }); gsap.set('.mc .anoT', { y: 24 });"]
+    for i, t in enumerate(tempos):
+        frac = (i * passo + 60) / (x1 - x0 + 120) if n > 1 else 0.5
+        js.append(f"tl.to('#traco', {{ scaleX: {frac:.3f}, duration: 2 * {U}, ease: 'power2.inOut' }}, Math.max(0, em({t}) - 0.5));")
+        js.append(f"tl.to('#mc{i}', {{ opacity: 1, duration: {U}, ease: 'power3.out' }}, em({t}));")
+        js.append(f"tl.to('#mc{i} .anoT', {{ y: 0, duration: 2 * {U}, ease: 'expo.out' }}, em({t}));")
+        js.append(f"tl.fromTo('#mc{i} .pto', {{ scale: 0.4 }}, {{ scale: 1, duration: {U}, ease: 'power3.out' }}, em({t}));")
+        if i:
+            js.append(f"tl.to('#mc{i - 1}', {{ opacity: 0.45, duration: {U}, ease: 'power2.out' }}, em({t}));")
+    js.append("tl.to('#traco', { scaleX: 1, duration: 3 * %s, ease: 'power2.inOut' }, Math.max(em(%s) + 0.6, D - 1.6));" % (U, tempos[-1] if tempos else 0.5))
+    js.append(_titulo_js(cena.get("titulo_inferior")))
+    return _pagina(dur, css, corpo, "\n".join(js))
+
+
 def _linha_tempo(cena: dict, dur: float, pasta: Path) -> str:
     ev = cena.get("eventos") or []
     foco = min(int(cena.get("foco", len(ev) - 1)), len(ev) - 1)
@@ -501,7 +647,8 @@ def _personagens(cena: dict, dur: float, pasta: Path) -> str:
     return _pagina(dur, css, corpo, "\n".join(js))
 
 
-MODELOS = {"mapa": _mapa, "contador": _contador, "linha_tempo": _linha_tempo, "imagem": _imagem, "personagens": _personagens}
+MODELOS = {"mapa": _mapa, "contador": _contador, "linha_tempo": _linha_tempo, "imagem": _imagem, "personagens": _personagens,
+           "grafico": _grafico, "linha_tempo_cena": _linha_tempo_cena}
 
 
 # ---------------------------------------------------------------- render

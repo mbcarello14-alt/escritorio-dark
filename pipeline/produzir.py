@@ -77,7 +77,7 @@ def _visual(ctx: Contexto, cena: dict, idx: int, audio: Path, dur: float, bloco:
     t = v["tipo"]
     saida = tmp / f"cena_{idx:03d}.mp4"
     movimento = v.get("movimento") or "zoom_in"
-    if t in ("contador", "linha_tempo", "numero", "cartao", "lista", "comparacao", "citacao") \
+    if t in ("contador", "numero", "cartao", "lista", "comparacao", "citacao") \
             and not ctx.branco and ctx.ultima_img:
         # Miguel (21 e 28/12): nada de tela só com número ou texto — vira faixa discreta sobre a imagem
         return _texto_sobre_imagem(ctx, v, idx, audio, dur, saida)
@@ -136,6 +136,8 @@ def _visual(ctx: Contexto, cena: dict, idx: int, audio: Path, dur: float, bloco:
             return render.clipe_imagem(img, audio, dur, saida, movimento, None, textura=ctx.animado and not ctx.branco)
         quadro = cartoes.cartao(cfg, (v.get("titulo_inferior") or {}).get("titulo", ""), "")
     elif t in animar.MODELOS:
+        if t in ("grafico", "linha_tempo") and ctx.ultima_img and not v.get("imagem"):
+            v = {**v, "imagem": str(ctx.ultima_img.resolve())}   # gráfico e linha do tempo vivem dentro da cena
         feito = ctx.animar(animar.cena_de(v), audio, dur, saida)
         if feito:
             return feito
@@ -197,6 +199,8 @@ def _texto_da_cena(v: dict) -> tuple[str, str]:
         return str(v.get("valor", "")), v.get("rotulo", "")
     if t == "contador":
         return f"{v.get('prefixo', '')}{v.get('ate', 0):,.0f}{v.get('sufixo', '')}".replace(",", "."), v.get("rotulo", "")
+    if t == "grafico":
+        return v.get("titulo", ""), v.get("legenda", "")
     if t == "linha_tempo" and v.get("eventos"):
         e = v["eventos"][min(int(v.get("foco", len(v["eventos"]) - 1)), len(v["eventos"]) - 1)]
         return str(e.get("ano", "")), e.get("texto", "")

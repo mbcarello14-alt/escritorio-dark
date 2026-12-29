@@ -22,7 +22,8 @@ from .comum import FPS, RAIZ, log, rodar
 
 DIR = RAIZ / "pipeline" / "animacao"
 PARTICULAS = ("folhas", "poeira", "neve", "brasas", "moedas", "chuva")
-MODELOS = {"mapa_animado": "mapa", "contador": "contador", "linha_tempo": "linha_tempo", "cena_animada": "personagens"}
+MODELOS = {"mapa_animado": "mapa", "contador": "contador", "linha_tempo": "linha_tempo_cena", "cena_animada": "personagens",
+           "grafico": "grafico"}
 AAC = ["-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2"]
 
 
@@ -132,7 +133,54 @@ def _efeitos(pasta: Path) -> dict[str, Path]:
         _gravar(arq("impacto"), (y + ruido) * 0.9)
     for nome in ("whoosh", "pop", "moeda", "impacto"):
         out[nome] = arq(nome)
+    for nome in AMBIENTES:
+        out["amb_" + nome] = _ambiente(nome, pasta, sr, rng)
     return out
+
+
+# Ambientes (camada "textura" da direção de som): ruído moldado, 14 s em loop, sempre bem baixo sob a narração.
+AMBIENTES = ("vento", "mar", "fogo", "multidao", "chuva", "interior")
+
+
+def _ambiente(nome: str, pasta: Path, sr: int, rng) -> Path:
+    import numpy as np
+    alvo = pasta / f"amb_{nome}.wav"
+    if alvo.exists():
+        return alvo
+    n = 14 * sr
+    t = np.arange(n) / sr
+
+    def passa_baixa(x, a):
+        y = np.empty_like(x); acc = 0.0
+        for i in range(len(x)):
+            acc += a * (x[i] - acc); y[i] = acc
+        return y
+
+    def suave(x, k):   # média móvel por convolução (rápida) = passa-baixa
+        return np.convolve(x, np.ones(k) / k, mode="same")
+
+    branco = rng.standard_normal(n)
+    if nome == "vento":
+        y = suave(branco, 60) * (0.55 + 0.45 * np.sin(2 * math.pi * 0.09 * t) * np.sin(2 * math.pi * 0.031 * t + 1))
+    elif nome == "mar":
+        marrom = np.cumsum(branco); marrom -= suave(marrom, 4000); marrom /= np.abs(marrom).max() + 1e-9
+        y = (suave(branco, 18) * 0.5 + marrom * 0.5) * (0.35 + 0.65 * (0.5 + 0.5 * np.sin(2 * math.pi * 0.11 * t)) ** 2)
+    elif nome == "fogo":
+        base = suave(branco, 120) * 0.6
+        estalos = np.zeros(n)
+        for p in rng.integers(0, n - 400, 90):
+            k = np.arange(300); estalos[p:p + 300] += rng.uniform(.3, 1) * rng.standard_normal(300) * np.exp(-k / 40)
+        y = base + estalos * 0.5
+    elif nome == "multidao":
+        banda = suave(branco, 6) - suave(branco, 40)
+        y = banda * (0.6 + 0.4 * np.sin(2 * math.pi * 0.21 * t + rng.uniform(0, 6)) * np.sin(2 * math.pi * 0.07 * t))
+    elif nome == "chuva":
+        y = (branco - suave(branco, 8)) * 0.6 + suave(branco, 30) * 0.4
+    else:   # interior: ar de sala, quase nada
+        y = suave(branco, 200) * 0.5
+    fade = np.minimum(1, np.minimum(t, t[-1] - t) / 0.06)   # emendas curtas: cenas seguidas com o mesmo ambiente soam contínuas
+    y = y / (np.abs(y).max() + 1e-9) * 0.6 * fade
+    return _gravar(alvo, y)
 
 
 def _entrada(it: dict, i: int, base: float, passo: float) -> float:
@@ -156,6 +204,11 @@ def eventos(cena: dict, dur: float) -> list[tuple[float, str, float]]:
     ti = cena.get("titulo_inferior")
     if ti and ti.get("titulo") and not ti.get("pequeno") and not ti.get("mudo"):
         ev.append(((ti.get("em") if ti.get("em") is not None else 0.12) * dur, "impacto", -13))
+    amb = cena.get("ambiente")
+    if amb in AMBIENTES:
+        ev.append((0.0, "amb_" + amb, -24))
+    if m in ("grafico", "linha_tempo_cena"):
+        ev.append((0.0, "whoosh", -22))   # só um sopro na entrada; nada de plim nem pop
     return [(t, n, v) for t, n, v in ev if t < dur - 0.2]
 
 
@@ -183,7 +236,7 @@ def cena_de(v: dict, imagem: Path | None = None) -> dict:
         cena["modelo"] = MODELOS[t]
         return cena
     cena = {"modelo": "imagem", "imagem": str(imagem.resolve()) if imagem else None, "movimento": v.get("movimento") or "zoom_in"}
-    for k in ("particulas", "neblina", "luzes", "titulo_inferior", "impacto"):
+    for k in ("particulas", "neblina", "luzes", "titulo_inferior", "impacto", "ambiente"):
         if v.get(k):
             cena[k] = v[k]
     return cena
@@ -266,6 +319,20 @@ def nomes_validos() -> tuple[set[str], dict]:
 def erros_cena(v: dict, onde: str) -> list[str]:
     erros = []
     t = v.get("tipo")
+    if t == "grafico":
+        g = v.get("grafico")
+        if g not in ("barras", "pictograma"):
+            erros.append(f"{onde}: grafico deve ser 'barras' ou 'pictograma'")
+        if g == "barras" and not (2 <= len(v.get("itens") or []) <= 5):
+            erros.append(f"{onde}: grafico de barras precisa de 2 a 5 itens ({{rotulo, valor}})")
+        if len(str(v.get("titulo", "")).split()) > 6:
+            erros.append(f"{onde}: titulo do gráfico com mais de 6 palavras (regra da chart-animation: poucas palavras)")
+    if t == "linha_tempo":
+        ev = v.get("eventos") or []
+        if not 2 <= len(ev) <= 6:
+            erros.append(f"{onde}: linha_tempo precisa de 2 a 6 eventos")
+        if any(len(str(e.get("texto", "")).split()) > 4 for e in ev):
+            erros.append(f"{onde}: texto de evento da linha_tempo com mais de 4 palavras")
     if t == "mapa_animado":
         en, pt = nomes_validos()
         reg = v.get("regiao")
