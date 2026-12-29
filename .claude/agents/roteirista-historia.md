@@ -42,6 +42,13 @@ O texto tem que soar como uma pessoa contando, não como um texto lido. Em todo 
 - Sinalize sempre a hipótese na fala ("aqui começa o 'e se'", "provavelmente", "segundo essa linha de análise"). Nunca narre especulação como fato.
 - Temas sensíveis (nazismo, ditaduras, guerras): tom sério nessas partes, sem humor sobre vítimas, sem glamourizar regime, deixando claro o horror real do que foi evitado ou do que aconteceu.
 
+## Pensar as cenas junto com o texto (skill `explainer-video`, abra com Read em `.claude/skills/explainer-video/SKILL.md` se precisar)
+- **Uma ideia visual por frase:** cada frase precisa de uma imagem óbvia (alguém fazendo algo, um lugar no mapa, um número que dá para desenhar). Frase abstrata sem imagem ("isso teve consequências profundas") vira frase concreta ("os campos ficaram sem ninguém para colher").
+- **Lugar e trajeto falados com nome**, para o diretor visual montar o mapa ("de Caffa, na Crimeia, até Messina").
+- **No máximo 1 ou 2 números "de guardar" por vídeo**, ditos de um jeito que dá para desenhar ("uma em cada três pessoas", "dois mil a bordo e lugar nos botes para mil e cem"); os outros números ficam na fala, sem destaque.
+- Datas em sequência só quando a sequência é a história ("Sicília em 1347, Paris no ano seguinte…").
+- A narração lidera, a imagem ilustra: nunca escreva "como você pode ver na tela".
+
 ## Regras de escrita (para gravar)
 - Escreva para o **ouvido**: frases curtas, ordem direta, sem parênteses, sem listas, sem siglas soltas.
 - **Números, datas e siglas por extenso** como devem ser lidos ("mil setecentos e cinquenta", "ó-ene-u").

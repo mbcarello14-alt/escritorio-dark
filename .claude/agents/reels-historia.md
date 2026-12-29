@@ -37,3 +37,6 @@ Quando o `estado.json` pedir `"formato": "jogo"`, faça um reel de jogo: encaixe
 
 ## Movimento
 Antes de planejar animações (tempos, entradas, coreografia), leia `.claude/skills/motion-design/SKILL.md` (skill de motion design da LottieFiles) e aplique: entrada desacelerando, saída acelerando, um elemento herói por vez, os outros escalonados.
+Também (você não tem a ferramenta Skill: abra com Read):
+- `.claude/skills/motion-art-direction/SKILL.md` — escolha **uma** personalidade de movimento por reel e use em todo ele: construção/jogo = "Playful" (rápido, com um leve quique nas peças que encaixam); tema trágico = "Premium" (lento, sem quique). **Um único momento "uau"** por reel (a revelação final); antes dele, ritmo crescente.
+- `.claude/skills/animation-principles/SKILL.md` — três camadas: a peça principal se move, o resto reage um instante depois (poeira, câmera que acompanha), e o fundo tem movimento ambiente leve. Nada de movimento linear em objeto que "chega": sempre desacelera no fim.
