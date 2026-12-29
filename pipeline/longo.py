@@ -267,7 +267,7 @@ def _clipe(img: Path, dur: float, saida: Path, k: int) -> Path:
     im.save(base, quality=92)
     n = max(1, round(dur * FPS))
     passo = 0.07 / n
-    z = f"1+{passo:.8f}*on" if k % 2 == 0 else f"1.07-{passo:.8f}*on"
+    z = f"1+{passo:.8f}*on"   # sempre aproximando devagar: alternar o sentido dava um tranco em cada corte
     filtro = f"zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={n}:s=1920x1080:fps={FPS},format=yuv420p"
     rodar(["ffmpeg", "-y", "-v", "error", "-i", str(base), "-vf", filtro, "-frames:v", str(n), "-c:v", "libx264",
            "-preset", "ultrafast", "-crf", "23", "-tune", "stillimage", "-r", str(FPS), str(saida)], timeout=3600)
