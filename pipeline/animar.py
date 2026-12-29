@@ -143,7 +143,7 @@ def eventos(cena: dict, dur: float) -> list[tuple[float, str, float]]:
     """(segundo, efeito, volume em dB) — os mesmos tempos que o cena.html usa."""
     ev = []
     m = cena.get("modelo")
-    if m in ("mapa", "contador", "linha_tempo"):
+    if m == "mapa":
         ev.append((0.0, "whoosh", -15))
     if m == "mapa":
         pops = [_entrada(c, i, 0.12, 0.09) for i, c in enumerate(cena.get("cidades", []))]
@@ -152,12 +152,9 @@ def eventos(cena: dict, dur: float) -> list[tuple[float, str, float]]:
             ev.append((x * dur, "pop", -17))
         for i, r in enumerate(cena.get("rotas", [])):
             ev.append((_entrada(r, i, 0.15, 0.15) * dur, "whoosh", -21))
-    elif m == "contador":
-        ev.append((0.12 * dur + min(4.0, max(1.0, 0.5 * dur)), "moeda", -9))
-    elif m == "linha_tempo":
-        ev.append((0.2 * dur, "pop", -14))
+    # sem "plim" no número nem "pop" na linha do tempo (Miguel, 28/12: soa artificial, cara de IA)
     ti = cena.get("titulo_inferior")
-    if ti and ti.get("titulo") and not ti.get("pequeno"):
+    if ti and ti.get("titulo") and not ti.get("pequeno") and not ti.get("mudo"):
         ev.append(((ti.get("em") if ti.get("em") is not None else 0.12) * dur, "impacto", -13))
     return [(t, n, v) for t, n, v in ev if t < dur - 0.2]
 

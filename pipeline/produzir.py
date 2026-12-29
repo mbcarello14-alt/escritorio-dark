@@ -77,6 +77,10 @@ def _visual(ctx: Contexto, cena: dict, idx: int, audio: Path, dur: float, bloco:
     t = v["tipo"]
     saida = tmp / f"cena_{idx:03d}.mp4"
     movimento = v.get("movimento") or "zoom_in"
+    if t in ("contador", "linha_tempo", "numero", "cartao", "lista", "comparacao", "citacao") \
+            and not ctx.branco and ctx.ultima_img:
+        # Miguel (21 e 28/12): nada de tela só com número ou texto — vira faixa discreta sobre a imagem
+        return _texto_sobre_imagem(ctx, v, idx, audio, dur, saida)
 
     if t in ("imagem", "ilustracao"):
         fixa = ctx.pasta / "imagens-fixas" / f"cena_{idx:03d}.jpg"   # imagem escolhida de uma versão anterior
@@ -208,7 +212,8 @@ def _texto_sobre_imagem(ctx: Contexto, v: dict, idx: int, audio: Path, dur: floa
     titulo, sub = (x.strip()[:70] for x in _texto_da_cena(v))
     mov = "zoom_out" if idx % 2 else "pan_direita"
     if ctx.animado and titulo:
-        vv = {"tipo": "imagem", "movimento": mov, "titulo_inferior": {"titulo": titulo, "subtitulo": sub, "em": 0.1}}
+        vv = {"tipo": "imagem", "movimento": mov, "titulo_inferior": {"titulo": titulo, "subtitulo": sub, "em": 0.1, "mudo": True},
+              "particulas": "poeira"}
         feito = ctx.animar(animar.cena_de(vv, ctx.ultima_img), audio, dur, saida)
         if feito:
             return feito

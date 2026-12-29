@@ -73,8 +73,8 @@ def validar(prod: dict, rigoroso: bool = True) -> list[str]:
     return erros
 
 
-ANIMADOS = ("cena_animada", "mapa_animado", "contador", "linha_tempo")
-TEXTO = ("cartao", "lista", "comparacao", "citacao", "numero")
+ANIMADOS = ("cena_animada", "mapa_animado")
+TEXTO = ("cartao", "lista", "comparacao", "citacao", "numero", "contador", "linha_tempo")
 
 
 def _erros_animacao(prod: dict) -> list[str]:
@@ -93,11 +93,11 @@ def _erros_animacao(prod: dict) -> list[str]:
     conta = lambda tipos: sum(v.get("tipo") in tipos for v in vis)
     erros = []
     if conta(ANIMADOS) < 0.6 * n:
-        erros.append(f"pouca animação: {conta(ANIMADOS)} de {n} cenas animadas (mínimo 60%: cena_animada, mapa_animado, contador, linha_tempo). Troque ilustrações com gente por cena_animada e lugares por mapa_animado")
+        erros.append(f"pouca animação: {conta(ANIMADOS)} de {n} cenas animadas (mínimo 60%: cena_animada e mapa_animado). Troque ilustrações com gente por cena_animada e lugares por mapa_animado")
     if conta(("cena_animada",)) < 0.4 * n:
         erros.append(f"poucos bonecos: {conta(('cena_animada',))} de {n} cenas são cena_animada (mínimo 40%)")
     if conta(TEXTO):
-        erros.append(f"{conta(TEXTO)} cena(s) de texto em tela cheia (cartao/lista/comparacao/citacao/numero): proibido nos canais ilustrados")
+        erros.append(f"{conta(TEXTO)} cena(s) de texto ou número em tela cheia (cartao/lista/comparacao/citacao/numero/contador/linha_tempo): proibido nos canais ilustrados")
     paradas = sum(v.get("tipo") in ("ilustracao", "imagem") and not any(v.get(k) for k in ("particulas", "neblina", "luzes", "impacto"))
                   for v in vis)
     if paradas:
