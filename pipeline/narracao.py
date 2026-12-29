@@ -129,6 +129,18 @@ def problemas(palavras: list[dict], roteiro: str, cfg: dict) -> list[str]:
     return erros
 
 
+def _duracao_suspeita(wav: Path, texto: str) -> list[str]:
+    """A voz repetiu uma frase? O Whisper pode não ver, mas a duração vê: ~2,6 palavras por segundo."""
+    import subprocess
+    try:
+        dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(wav)],
+                                   capture_output=True, text=True).stdout.strip())
+    except ValueError:
+        return []
+    esperado = max(2.0, len(texto.split()) / 2.6)
+    return [f"áudio de {dur:.1f}s para ~{esperado:.0f}s de texto (frase repetida?)"] if dur > 1.7 * esperado + 1.5 else []
+
+
 TOM_CURTO_EN = "Brazilian Portuguese. Natural, warm and lively young narrator. Read exactly the transcript and nothing else."
 
 
@@ -146,7 +158,7 @@ def gerar_conferido(texto: str, cfg: dict, wav: Path, tom: str, tmp: Path | None
             log.warning("Gemini indisponível (%s)", e)
             break
         aparar_fora_do_roteiro(wav, texto)          # só sobra antes/depois: cortar aí é seguro
-        erros = problemas(transcrever(wav), texto, cfg)
+        erros = problemas(transcrever(wav), texto, cfg) + _duracao_suspeita(wav, texto)
         if not erros:
             if k:
                 log.info("narração aprovada na tentativa %d", k + 1)
