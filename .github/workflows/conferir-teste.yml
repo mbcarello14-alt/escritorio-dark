@@ -30,9 +30,7 @@ jobs:
           ffmpeg -v error -y -pattern_type glob -i '/tmp/q*.jpg' -vf tile=3x6 $D/folha.jpg
           ffmpeg -v error -y -i "$V" -af ebur128 -f null - 2>&1 | grep -E "I:|LRA:" | tail -2 >> $D/info.txt
           ffmpeg -v error -y -i "$V" -vn -ac 1 -ar 16000 /tmp/a.wav
-          pip install -q faster-whisper >/dev/null 2>&1 && python -c "
-          from faster_whisper import WhisperModel
-          m=WhisperModel('small',compute_type='int8'); s,_=m.transcribe('/tmp/a.wav',language='pt')
-          open('$D/transcricao.txt','w').write('\n'.join(f'{x.start:5.1f}-{x.end:5.1f} {x.text}' for x in s))" || echo "sem transcrição" > $D/transcricao.txt
+          pip install -q -r pipeline/requirements-producao.txt >/dev/null 2>&1 || pip install -q faster-whisper pyyaml numpy
+          python ferramentas/conferir_audio.py "$V" $D/transcricao.txt historia || true
           git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git add $D && git commit -qm "Conferência do teste" && git push -q
