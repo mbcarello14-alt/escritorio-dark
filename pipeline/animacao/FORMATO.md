@@ -50,7 +50,7 @@ Som: o motor não toca mais "pop", "cha-ching" nem plim. Só um sopro curto na e
 tempo, a batida grave da tarja grande e o `ambiente` que a cena pedir.
 
 ## `grafico` (skills `chart-animation` e `animated-infographic`)
-Desenhado **sobre a imagem da cena anterior** (escurecida e desfocada): o gráfico vive dentro do vídeo, nunca numa
+Desenhado **sobre uma imagem** (escurecida e desfocada): dê uma `cena` (em inglês, como numa ilustração) com o fundo que combina com o dado — ex.: praça vazia na peste, convés do navio — senão o motor usa a imagem da cena anterior: o gráfico vive dentro do vídeo, nunca numa
 tela chapada. O assunto ocupa o quadro, no máximo 6 palavras, o valor anima com curva.
 ```json
 { "tipo": "grafico", "grafico": "pictograma", "total": 30, "destaque": 10,
@@ -71,7 +71,7 @@ tela chapada. O assunto ocupa o quadro, no máximo 6 palavras, o valor anima com
   "eventos": [ { "ano": "1347", "texto": "Sicília", "em": 0.05 }, { "ano": "1348", "texto": "Paris e Londres", "em": 0.38 },
                { "ano": "1349", "texto": "Noruega", "em": 0.72 } ] }
 ```
-Sobre a imagem da cena: um traço dourado avança e cada marco acende quando a narração fala a data (`em`); o anterior
+Sobre uma imagem (mesma regra: `cena` própria, ex.: mapa antigo sobre a mesa; senão a cena anterior): um traço dourado avança e cada marco acende quando a narração fala a data (`em`); o anterior
 apaga um pouco. 2 a 6 eventos, texto de até 4 palavras. Conta junto com `grafico` no limite de 8%.
 
 ## `ambiente` (qualquer cena)

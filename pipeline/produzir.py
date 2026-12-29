@@ -136,8 +136,15 @@ def _visual(ctx: Contexto, cena: dict, idx: int, audio: Path, dur: float, bloco:
             return render.clipe_imagem(img, audio, dur, saida, movimento, None, textura=ctx.animado and not ctx.branco)
         quadro = cartoes.cartao(cfg, (v.get("titulo_inferior") or {}).get("titulo", ""), "")
     elif t in animar.MODELOS:
-        if t in ("grafico", "linha_tempo") and ctx.ultima_img and not v.get("imagem"):
-            v = {**v, "imagem": str(ctx.ultima_img.resolve())}   # gráfico e linha do tempo vivem dentro da cena
+        if t in ("grafico", "linha_tempo") and not v.get("imagem"):
+            # gráfico e linha do tempo vivem dentro da cena: fundo próprio (`cena`) ou a última imagem
+            fundo = None
+            if v.get("cena"):
+                origem = ctx.imagem(v["cena"], v.get("busca"))
+                fundo = cartoes.preparar_imagem(origem, tmp / f"cena_{idx:03d}.jpg", preencher=True) if origem else None
+            fundo = fundo or ctx.ultima_img
+            if fundo:
+                v = {**v, "imagem": str(fundo.resolve())}
         feito = ctx.animar(animar.cena_de(v), audio, dur, saida)
         if feito:
             return feito
@@ -308,6 +315,7 @@ def produzir(pasta: Path, sem_upload=False, motor_voz=None, sem_rede=False) -> d
         pedidos = [c["visual"].get("cena") for i, c in enumerate(todas, 1) if c["visual"]["tipo"] == "ilustracao"
                    and not (pasta / "imagens-fixas" / f"cena_{i:03d}.jpg").exists()]
         pedidos += [animar.descricao_cenario(c["visual"]) for c in todas if c["visual"]["tipo"] == "cena_animada"]
+        pedidos += [c["visual"]["cena"] for c in todas if c["visual"]["tipo"] in ("grafico", "linha_tempo") and c["visual"].get("cena")]
         ctx.ilustrador.pre_gerar(pedidos + [prod["thumbnail"].get("cena")])
         # trava: sem os desenhos, o vídeo não sobe — espera a cota de imagens voltar (o que já foi feito fica guardado)
         faltam = [d for d in pedidos if d and not ctx.ilustrador._destino(d).exists()]
