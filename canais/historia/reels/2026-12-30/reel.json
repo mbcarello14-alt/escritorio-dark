@@ -1,0 +1,195 @@
+{
+  "canal": "historia",
+  "formato": "construcao",
+  "titulo": "Tem nome de gente escondido nessa obra. Qual é? 🧱",
+  "descricao": "Passo a passo de uma obra erguida no alto de um morro: material levado de trem, pedestal de oito metros, concreto armado e triângulos de pedra-sabão. A obra: o Cristo Redentor, no Rio de Janeiro. Animação 3D em blocos, fora de escala nos detalhes.",
+  "hashtags": ["#historia", "#brasil", "#curiosidades"],
+  "legenda_reels": "Algumas voluntárias esconderam nomes queridos nas pedrinhas dessa obra. Adivinhou antes do fim? Comenta CRISTO! #historia #brasil #riodejaneiro #curiosidades",
+  "isca": "Comenta CRISTO",
+  "cenario": {"ceu": "#8fc9f0", "chao": "#5f9a63", "cidade": false, "arvores": 4, "nuvens": true, "sol": true},
+  "camera": {"pos": [-3, 6, 15], "olha": [0, 2, 0]},
+  "objetos": [
+    {"id": "morro1", "tipo": "cilindro", "pos": [0, 0, 0], "tam": [7, 0.6], "cor": "#3f7a48", "oculto": true},
+    {"id": "morro2", "tipo": "cilindro", "pos": [0, 0.6, 0], "tam": [5.2, 0.6], "cor": "#56925a", "oculto": true},
+    {"id": "mata1", "tipo": "arvore", "pos": [2.8, 0.6, 0.9], "escala": 0.4, "oculto": true},
+    {"id": "mata2", "tipo": "arvore", "pos": [-2.9, 0.6, -0.6], "escala": 0.45, "oculto": true},
+    {"id": "mata3", "tipo": "arvore", "pos": [2.2, 0.6, 2.2], "escala": 0.35, "oculto": true},
+
+    {"id": "d1", "tipo": "cubo", "pos": [-3.0, 0, 3.0], "tam": [0.55, 0.08, 0.3], "rot": 45, "cor": "#5a4030", "oculto": true},
+    {"id": "d2", "tipo": "cubo", "pos": [-2.65, 0.05, 2.65], "tam": [0.55, 0.08, 0.3], "rot": 45, "cor": "#5a4030", "oculto": true},
+    {"id": "d3", "tipo": "cubo", "pos": [-2.25, 0.6, 2.25], "tam": [0.55, 0.08, 0.3], "rot": 45, "cor": "#5a4030", "oculto": true},
+    {"id": "d4", "tipo": "cubo", "pos": [-1.9, 0.6, 1.9], "tam": [0.55, 0.08, 0.3], "rot": 45, "cor": "#5a4030", "oculto": true},
+    {"id": "d5", "tipo": "cubo", "pos": [-1.55, 1.2, 1.55], "tam": [0.55, 0.08, 0.3], "rot": 45, "cor": "#5a4030", "oculto": true},
+    {"id": "d6", "tipo": "cubo", "pos": [-1.2, 1.2, 1.2], "tam": [0.55, 0.08, 0.3], "rot": 45, "cor": "#5a4030", "oculto": true},
+    {"id": "vagao", "tipo": "cubo", "pos": [-3.0, 0.1, 3.0], "tam": [0.5, 0.45, 0.7], "rot": -45, "cor": "#c0392b", "oculto": true},
+    {"id": "carga", "tipo": "cubo", "pos": [-3.0, 0.55, 3.0], "tam": [0.32, 0.25, 0.45], "rot": -45, "cor": "#b9bec4", "oculto": true},
+    {"id": "op1", "tipo": "boneco", "pos": [1.5, 1.2, 1.3], "escala": 0.3, "cor": "#e0a030", "oculto": true},
+    {"id": "op2", "tipo": "boneco", "pos": [-1.7, 1.2, 0.4], "escala": 0.3, "cor": "#3a6ea5", "oculto": true},
+    {"id": "ano", "tipo": "texto", "texto": "TREM DE 1884", "pos": [0, 0.8], "tam": 0.85, "cor": "#ffffff", "oculto": true},
+
+    {"id": "degrau", "tipo": "cubo", "pos": [0, 1.2, 0], "tam": [1.7, 0.22, 1.4], "cor": "#6f665f", "oculto": true},
+    {"id": "pedestal", "tipo": "cubo", "pos": [0, 1.42, 0], "tam": [1.3, 0.98, 1.1], "cor": "#857a71", "oculto": true},
+    {"id": "porta", "tipo": "cubo", "pos": [0, 1.42, 0.57], "tam": [0.32, 0.55, 0.05], "cor": "#3b2a1a", "oculto": true},
+    {"id": "m_ped", "tipo": "numero", "valor": 0, "sufixo": " metros", "pos": [0, 0.8], "tam": 1.1, "cor": "#ffffff", "oculto": true},
+
+    {"id": "poste1", "tipo": "cilindro", "pos": [-0.8, 2.4, 0.55], "tam": [0.07, 3.9], "cor": "#c8935a", "oculto": true},
+    {"id": "poste2", "tipo": "cilindro", "pos": [0.8, 2.4, 0.55], "tam": [0.07, 3.9], "cor": "#c8935a", "oculto": true},
+    {"id": "poste3", "tipo": "cilindro", "pos": [-0.8, 2.4, -0.55], "tam": [0.07, 3.9], "cor": "#c8935a", "oculto": true},
+    {"id": "poste4", "tipo": "cilindro", "pos": [0.8, 2.4, -0.55], "tam": [0.07, 3.9], "cor": "#c8935a", "oculto": true},
+    {"id": "tabua1", "tipo": "cubo", "pos": [0, 3.5, 0.55], "tam": [1.7, 0.07, 0.07], "cor": "#c8935a", "oculto": true},
+    {"id": "tabua2", "tipo": "cubo", "pos": [0, 4.7, 0.55], "tam": [1.7, 0.07, 0.07], "cor": "#c8935a", "oculto": true},
+    {"id": "corpo1", "tipo": "cubo", "pos": [0, 2.4, 0], "tam": [0.95, 1.9, 0.65], "cor": "#80858c", "oculto": true},
+    {"id": "corpo2", "tipo": "cubo", "pos": [0, 4.3, 0], "tam": [0.82, 1.55, 0.55], "cor": "#8c9198", "oculto": true},
+
+    {"id": "braco_e", "tipo": "cubo", "pos": [-1.13, 5.15, 0], "tam": [1.45, 0.45, 0.42], "cor": "#80858c", "oculto": true},
+    {"id": "braco_d", "tipo": "cubo", "pos": [1.13, 5.15, 0], "tam": [1.45, 0.45, 0.42], "cor": "#80858c", "oculto": true},
+    {"id": "m_bra", "tipo": "numero", "valor": 0, "sufixo": " metros", "pos": [0, 0.8], "tam": 1.1, "cor": "#ffffff", "oculto": true},
+
+    {"id": "pano", "tipo": "cubo", "pos": [0.5, 1.2, 1.8], "tam": [2.0, 0.06, 0.9], "cor": "#f4ecd8", "oculto": true},
+    {"id": "t1", "tipo": "cone", "pos": [-0.2, 1.27, 1.65], "tam": [0.42, 0.1], "lados": 3, "cor": "#9fb89a", "oculto": true},
+    {"id": "t2", "tipo": "cone", "pos": [0.15, 1.27, 1.95], "tam": [0.42, 0.1], "lados": 3, "rot": 60, "cor": "#b4c7a8", "oculto": true},
+    {"id": "t3", "tipo": "cone", "pos": [0.5, 1.27, 1.65], "tam": [0.42, 0.1], "lados": 3, "cor": "#8fa98c", "oculto": true},
+    {"id": "t4", "tipo": "cone", "pos": [0.85, 1.27, 1.95], "tam": [0.42, 0.1], "lados": 3, "rot": 60, "cor": "#9fb89a", "oculto": true},
+    {"id": "t5", "tipo": "cone", "pos": [1.2, 1.27, 1.65], "tam": [0.42, 0.1], "lados": 3, "cor": "#b4c7a8", "oculto": true},
+    {"id": "v1", "tipo": "boneco", "pos": [-0.9, 1.2, 1.9], "escala": 0.34, "cor": "#b5557a", "calca": "#7a3b55", "oculto": true},
+    {"id": "v2", "tipo": "boneco", "pos": [1.85, 1.2, 1.7], "escala": 0.34, "cor": "#6d597a", "calca": "#4a3b55", "oculto": true},
+    {"id": "nomes", "tipo": "texto", "texto": "NOMES NO VERSO", "pos": [0, 0.8], "tam": 0.85, "cor": "#FFD166", "oculto": true},
+
+    {"id": "cabeca", "tipo": "esfera", "pos": [0, 5.85, 0.02], "tam": 0.7, "cor": "#d8dcc8", "oculto": true},
+    {"id": "mao_e", "tipo": "cubo", "pos": [-1.99, 5.18, 0], "tam": [0.28, 0.34, 0.24], "cor": "#d8dcc8", "oculto": true},
+    {"id": "mao_d", "tipo": "cubo", "pos": [1.99, 5.18, 0], "tam": [0.28, 0.34, 0.24], "cor": "#d8dcc8", "oculto": true},
+    {"id": "inaug", "tipo": "texto", "texto": "1931", "pos": [0, 0.8], "tam": 1.4, "cor": "#FFD166", "oculto": true}
+  ],
+  "falas": [
+    {
+      "texto": "Primeiro, leve tudo morro acima num trem do tempo do imperador, até setecentos metros. Pronto, agora você tem um canteiro.",
+      "pronto": "um canteiro",
+      "acoes": [
+        {"t": 0.0, "acao": "orbitar", "centro": [0, 2, 0], "raio": 15, "altura": 7, "de": -18, "ate": 0, "dur": 7},
+        {"t": 0.0, "alvo": "morro1", "acao": "construir", "modo": "sobe", "dur": 0.8, "som": "whoosh"},
+        {"t": 0.3, "alvo": "morro2", "acao": "construir", "modo": "sobe", "dur": 0.8},
+        {"t": 0.8, "alvo": "d1", "acao": "construir", "modo": "cai", "som": "tic"},
+        {"t": 0.95, "alvo": "d2", "acao": "construir", "modo": "cai"},
+        {"t": 1.1, "alvo": "d3", "acao": "construir", "modo": "cai", "som": "tic"},
+        {"t": 1.25, "alvo": "d4", "acao": "construir", "modo": "cai"},
+        {"t": 1.4, "alvo": "d5", "acao": "construir", "modo": "cai", "som": "tic"},
+        {"t": 1.55, "alvo": "d6", "acao": "construir", "modo": "cai"},
+        {"t": 1.9, "alvo": "vagao", "acao": "aparecer", "som": "pop"},
+        {"t": 1.9, "alvo": "carga", "acao": "aparecer"},
+        {"t": 2.4, "alvo": "vagao", "acao": "mover", "para": [-2.25, 0.7, 2.25], "dur": 1.5, "som": "whoosh"},
+        {"t": 2.4, "alvo": "carga", "acao": "mover", "para": [-2.25, 1.15, 2.25], "dur": 1.5},
+        {"t": 2.8, "alvo": "ano", "acao": "aparecer", "som": "pop"},
+        {"t": 3.9, "alvo": "vagao", "acao": "mover", "para": [-1.3, 1.3, 1.3], "dur": 1.5},
+        {"t": 3.9, "alvo": "carga", "acao": "mover", "para": [-1.3, 1.75, 1.3], "dur": 1.5},
+        {"t": 4.6, "alvo": "mata1", "acao": "aparecer", "som": "pop"},
+        {"t": 4.9, "alvo": "mata2", "acao": "aparecer"},
+        {"t": 5.2, "alvo": "mata3", "acao": "aparecer", "som": "pop"},
+        {"t": 5.5, "alvo": "op1", "acao": "aparecer", "som": "pop"},
+        {"t": 5.9, "alvo": "op2", "acao": "aparecer"}
+      ]
+    },
+    {
+      "texto": "Agora levante um pedestal de oito metros, que hoje guarda uma capela. Pronto, agora você tem uma base.",
+      "pronto": "uma base",
+      "acoes": [
+        {"t": 0.0, "alvo": "ano", "acao": "sumir"},
+        {"t": 0.0, "alvo": "vagao", "acao": "sumir"},
+        {"t": 0.0, "alvo": "carga", "acao": "sumir"},
+        {"t": 0.0, "acao": "camera", "pos": [3, 5, 12], "olha": [0, 2.3, 0], "dur": 1.4},
+        {"t": 0.5, "alvo": "degrau", "acao": "construir", "modo": "cai", "som": "pop"},
+        {"t": 1.4, "alvo": "pedestal", "acao": "construir", "modo": "cresce", "dur": 1.4, "som": "whoosh"},
+        {"t": 1.8, "alvo": "m_ped", "acao": "aparecer", "som": "pop"},
+        {"t": 1.8, "alvo": "m_ped", "acao": "contar", "para": 8, "dur": 1.0},
+        {"t": 3.3, "alvo": "porta", "acao": "construir", "modo": "cresce", "som": "ding"},
+        {"t": 4.2, "alvo": "op1", "acao": "pular", "altura": 0.4, "som": "tic"},
+        {"t": 4.6, "alvo": "m_ped", "acao": "sumir"}
+      ]
+    },
+    {
+      "texto": "Em cima, suba um miolo de concreto armado, escolhido no lugar do aço. Pronto, agora você tem um esqueleto.",
+      "pronto": "um esqueleto",
+      "acoes": [
+        {"t": 0.0, "acao": "camera", "pos": [-4, 6.5, 14], "olha": [0, 3.5, 0], "dur": 1.6},
+        {"t": 0.3, "alvo": "poste3", "acao": "construir", "modo": "cresce", "som": "tic"},
+        {"t": 0.45, "alvo": "poste4", "acao": "construir", "modo": "cresce"},
+        {"t": 0.6, "alvo": "poste1", "acao": "construir", "modo": "cresce", "som": "tic"},
+        {"t": 0.75, "alvo": "poste2", "acao": "construir", "modo": "cresce"},
+        {"t": 1.5, "alvo": "corpo1", "acao": "construir", "modo": "cresce", "dur": 1.4, "som": "whoosh"},
+        {"t": 2.6, "alvo": "tabua1", "acao": "construir", "modo": "cresce", "som": "pop"},
+        {"t": 3.2, "alvo": "corpo2", "acao": "construir", "modo": "cresce", "dur": 1.4, "som": "whoosh"},
+        {"t": 4.4, "alvo": "tabua2", "acao": "construir", "modo": "cresce", "som": "pop"}
+      ]
+    },
+    {
+      "texto": "Agora estique os lados: vinte e oito metros de ponta a ponta. Pronto, agora você tem dois braços.",
+      "pronto": "dois braços",
+      "acoes": [
+        {"t": 0.0, "acao": "camera", "pos": [0, 6, 16], "olha": [0, 4.3, 0], "dur": 1.2},
+        {"t": 0.7, "alvo": "braco_e", "acao": "construir", "modo": "cai", "som": "pop"},
+        {"t": 1.3, "alvo": "braco_d", "acao": "construir", "modo": "cai", "som": "boom"},
+        {"t": 1.8, "acao": "tremer", "forca": 0.25},
+        {"t": 2.0, "alvo": "m_bra", "acao": "aparecer", "som": "pop"},
+        {"t": 2.0, "alvo": "m_bra", "acao": "contar", "para": 28, "dur": 1.3},
+        {"t": 3.6, "alvo": "op2", "acao": "acenar"},
+        {"t": 4.5, "alvo": "m_bra", "acao": "sumir"}
+      ]
+    },
+    {
+      "texto": "Cole triângulos de pedra-sabão em panos. Voluntárias ajudaram, e algumas escreveram nomes queridos no verso. Pronto, agora você tem uma pele.",
+      "pronto": "uma pele de pedra",
+      "acoes": [
+        {"t": 0.0, "acao": "camera", "pos": [1.5, 6, 11], "olha": [0.2, 2, 1], "dur": 1.2},
+        {"t": 0.1, "alvo": "pano", "acao": "construir", "modo": "cresce", "som": "whoosh"},
+        {"t": 0.4, "alvo": "v1", "acao": "aparecer", "som": "pop"},
+        {"t": 0.6, "alvo": "v2", "acao": "aparecer"},
+        {"t": 0.9, "alvo": "t1", "acao": "construir", "modo": "cai", "som": "tic"},
+        {"t": 1.2, "alvo": "t2", "acao": "construir", "modo": "cai"},
+        {"t": 1.5, "alvo": "t3", "acao": "construir", "modo": "cai", "som": "tic"},
+        {"t": 1.8, "alvo": "t4", "acao": "construir", "modo": "cai"},
+        {"t": 2.1, "alvo": "t5", "acao": "construir", "modo": "cai", "som": "tic"},
+        {"t": 3.3, "alvo": "nomes", "acao": "aparecer", "som": "pop"},
+        {"t": 3.6, "alvo": "v1", "acao": "pular", "altura": 0.4},
+        {"t": 4.6, "acao": "camera", "pos": [-2, 6, 15.5], "olha": [0, 3.8, 0], "dur": 1.3},
+        {"t": 5.0, "alvo": "nomes", "acao": "sumir"},
+        {"t": 5.2, "alvo": "corpo1", "acao": "cor", "cor": "#d8dcc8", "som": "whoosh"},
+        {"t": 5.6, "alvo": "corpo2", "acao": "cor", "cor": "#d8dcc8", "som": "pop"},
+        {"t": 6.0, "alvo": "braco_e", "acao": "cor", "cor": "#d8dcc8"},
+        {"t": 6.2, "alvo": "braco_d", "acao": "cor", "cor": "#d8dcc8", "som": "ding"}
+      ]
+    },
+    {
+      "texto": "Por último, ponha cabeça e mãos, moldadas por um escultor francês.",
+      "acoes": [
+        {"t": 0.0, "alvo": "pano", "acao": "sumir"},
+        {"t": 0.0, "alvo": "t1", "acao": "sumir"},
+        {"t": 0.05, "alvo": "t2", "acao": "sumir"},
+        {"t": 0.1, "alvo": "t3", "acao": "sumir"},
+        {"t": 0.15, "alvo": "t4", "acao": "sumir"},
+        {"t": 0.2, "alvo": "t5", "acao": "sumir"},
+        {"t": 0.0, "acao": "camera", "pos": [0, 6.5, 13], "olha": [0, 4.8, 0], "dur": 1.0},
+        {"t": 0.7, "alvo": "cabeca", "acao": "construir", "modo": "cai", "som": "boom"},
+        {"t": 1.2, "acao": "tremer", "forca": 0.35},
+        {"t": 2.0, "alvo": "mao_e", "acao": "construir", "modo": "cai", "som": "pop"},
+        {"t": 2.5, "alvo": "mao_d", "acao": "construir", "modo": "cai", "som": "pop"}
+      ]
+    },
+    {
+      "texto": "Pronto, e assim você tem o Cristo Redentor, de mil novecentos e trinta e um. Qual nome você esconderia? Comenta CRISTO.",
+      "acoes": [
+        {"t": 0.0, "alvo": "tabua2", "acao": "sumir", "som": "whoosh"},
+        {"t": 0.1, "alvo": "tabua1", "acao": "sumir"},
+        {"t": 0.2, "alvo": "poste1", "acao": "sumir"},
+        {"t": 0.3, "alvo": "poste2", "acao": "sumir"},
+        {"t": 0.4, "alvo": "poste3", "acao": "sumir"},
+        {"t": 0.5, "alvo": "poste4", "acao": "sumir"},
+        {"t": 0.0, "acao": "camera", "pos": [-5, 7, 18], "olha": [0, 4.6, 0], "dur": 1.6},
+        {"t": 1.6, "alvo": "inaug", "acao": "aparecer", "som": "ding"},
+        {"t": 1.7, "acao": "orbitar", "centro": [0, 4.6, 0], "raio": 19, "altura": 7, "de": -15, "ate": 30, "dur": 7},
+        {"t": 2.6, "alvo": "v1", "acao": "pular", "altura": 0.5, "som": "pop"},
+        {"t": 3.0, "alvo": "v2", "acao": "acenar"},
+        {"t": 3.8, "alvo": "op1", "acao": "pular", "altura": 0.5, "som": "pop"},
+        {"t": 4.6, "alvo": "inaug", "acao": "sumir"}
+      ]
+    }
+  ]
+}
