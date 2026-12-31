@@ -1,0 +1,57 @@
+comando: /longo-plano canais/historia/longos/2026-12-30-grandes-navegacoes-a-vida-a-bordo-e-as-r
+🔧 Bash {"command": "cd /home/runner/work/escritorio-dark/escritorio-dark; d=canais/historia/longos/2026-12-30-grandes-navegacoes-a-vida-a-bordo-e-as-r; ls $d; cat $d/estado.json; grep -n -A30 '^longos' pipel
+❌ A variable in this command can't be checked before it runs
+🔧 Bash {"command": "cat canais/historia/longos/2026-12-30-grandes-navegacoes-a-vida-a-bordo-e-as-r/estado.json; ls canais/historia/longos canais/historia/longos/2026-12-30-grandes-navegacoes-a-vida-a-bordo-e
+🔧 Grep {"pattern": "^longos", "path": "pipeline/config/historia.yaml", "output_mode": "content", "-A": 30}
+🔧 Agent {"subagent_type": "roteirista-longo-historia", "description": "Planejar longo Grandes Navegações", "run_in_background": false, "prompt": "/longo-plano: faça SOMENTE a etapa 1 (planejamento) e escreva 
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-30-grandes-navegacoes-a-vida-a-bordo-e-as-r/estado.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/briefing.md"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/pipeline/config/historia.yaml"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/pipeline/longo.py"}
+🔧 WebSearch {"query": "vida a bordo naus portuguesas alimentação biscoito escorbuto grumetes Carreira da Índia", "mode": "standard"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos"}
+❌ EISDIR: illegal operation on a directory, read '/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos'
+🔧 WebFetch {"url": "https://en.wikipedia.org/wiki/Portuguese_India_Armadas", "prompt": "Details on life aboard: crew composition, food rations, water, wine, grumetes, pages, departure season, monsoon, route volt
+🔧 WebSearch {"query": "Jaime Rodrigues alimentação a bordo marinheiros biscoito ração diária vinho água navios portugueses grumetes pajens ampulheta", "mode": "standard"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/sugestoes.json"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/logs/20261231-014849-longoplano.log"}
+🔧 WebSearch {"query": "\"História para dormir\" Ouro & Império 2h30 para dormir", "mode": "standard"}
+🔧 Read {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/.git/index"}
+❌ File content (453.3KB) exceeds maximum allowed size (256KB). Use offset and limit parameters to read specific portions of the file, or search for specific content instead of reading the whole file. To read it anyway, up to what still fits in your context, call Read again with allow_large: true — only if you genuinely need all of it or the user asked for the whole file.
+🔧 WebSearch {"query": "caravela nau infante Dom Henrique Cabo Bojador Gil Eanes 1434 Bartolomeu Dias 1488 astrolábio quadrante balestilha museu de marinha", "mode": "standard"}
+🔧 WebSearch {"query": "Magellan expedition Pigafetta ate biscuit worms leather rats Pacific 18 survivors Victoria 1522 Royal Museums Greenwich", "mode": "standard"}
+🔧 WebSearch {"query": "Manila galleon Acapulco route Urdaneta 1565 tornaviagem 250 years Britannica", "mode": "standard"}
+🔧 WebSearch {"query": "ship's boys sand glass half hour watches songs 15th century Spanish ships Columbus life aboard hammock firebox meals", "mode": "standard"}
+🔧 WebFetch {"url": "https://run.unl.pt/bitstream/10362/162413/1/heritage-06-00109_1_.pdf", "prompt": "Facts about daily life aboard Portuguese ships: games, religion, music, clothing, sleeping, cooking, women, c
+🔧 WebSearch {"query": "Vasco da Gama primeira viagem 1497 Calecute 1499 Cabral 1500 carta de Pero Vaz de Caminha Bartolomeu Dias 1488 Cabo das Tormentas britannica", "mode": "standard"}
+🔧 WebSearch {"query": "Columbian exchange maize potato cassava chili spread Portuguese ships Africa Asia words Japan tempura Nanban 1543 Britannica", "mode": "standard"}
+🔧 WebSearch {"query": "portugueses no Japão 1543 Tanegashima palavras japonesas pan tempura Nanban britannica", "mode": "standard"}
+🔧 WebSearch {"query": "Columbus 1492 first voyage crew hammocks Taino hamaca sailors adopted Royal Museums Greenwich life at sea 16th century", "mode": "standard"}
+🔧 WebSearch {"query": "órfãs do rei Carreira da Índia mulheres a bordo naus jogos cartas teatro procissões a bordo história trágico-marítima", "mode": "standard"}
+🔧 WebSearch {"query": "Polynesian navigation stars swells wayfinding; Zheng He treasure voyages 1405-1433 britannica; monsoon Indian Ocean dhow Ahmad ibn Majid", "mode": "standard"}
+🔧 WebSearch {"query": "Cantino planisphere 1502 portolan chart Portuguese cartography Tordesillas 1494 370 leagues Unesco", "mode": "standard"}
+🔧 WebSearch {"query": "Treaty of Tordesillas 1494 370 leagues Cape Verde; Magellan Victoria 18 men returned September 1522 Britannica", "mode": "standard"}
+🔧 WebSearch {"query": "Carta de Pero Vaz de Caminha 1500 Porto Seguro relato Biblioteca Nacional Torre do Tombo Memória do Mundo UNESCO", "mode": "standard"}
+🔧 Write {"file_path": "/home/runner/work/escritorio-dark/escritorio-dark/canais/historia/longos/2026-12-30-grandes-navegacoes-a-vida-a-bordo-e-as-r/plano.json", "content": "{\n  \"titulo\": \"Grandes Navegaçõ
+🔧 Bash {"command": "python -m pipeline.longo validar canais/historia/longos/2026-12-30-grandes-navegacoes-a-vida-a-bordo-e-as-r; cat canais/historia/longos/2026-12-30-grandes-navegacoes-a-vida-a-bordo-e-as-r
+💬 O plano do vídeo longo sobre as Grandes Navegações está pronto em `canais/historia/longos/2026-12-30-grandes-navegacoes-a-vida-a-bordo-e-as-r/plano.json`. Os blocos ainda não foram escritos.
+
+- **Título:** "2h30 de Grandes Navegações para dormir: a vida a bordo e as rotas que mudaram o mundo". Está dentro do limite de 100 caracteres e não repete nenhum título dos outros longos.
+- **Capítulos:** são 15, o mesmo número de `longos.blocos` no config.
+- **Nicho:** é narrativa e curiosidades, sem nada de ENEM ou vestibular.
+- **Fio condutor:** abre com a ampulheta de meia hora na noite a bordo, pass
+
+=== resultado: success | turnos 6 | 124s | erro=False
+O plano do vídeo longo sobre as Grandes Navegações está pronto em `canais/historia/longos/2026-12-30-grandes-navegacoes-a-vida-a-bordo-e-as-r/plano.json`. Os blocos ainda não foram escritos.
+
+- **Título:** "2h30 de Grandes Navegações para dormir: a vida a bordo e as rotas que mudaram o mundo". Está dentro do limite de 100 caracteres e não repete nenhum título dos outros longos.
+- **Capítulos:** são 15, o mesmo número de `longos.blocos` no config.
+- **Nicho:** é narrativa e curiosidades, sem nada de ENEM ou vestibular.
+- **Fio condutor:** abre com a ampulheta de meia hora na noite a bordo, passa pelas rotas e pela vida na nau e termina com o navio entrando no porto.
+- **Validador:** `python -m pipeline.longo validar` retornou `OK`.
+
+**Para a escrita dos blocos e a checagem:**
+- **Capítulo 12:** as missas, ladainhas, jogos, leituras e encenações estão marcados "(confirmar em fonte)". O que não tiver fonte sai.
+- **Datas e detalhes:** parte veio do conhecimento do roteirista ou só de resumos de busca, e o `checador` precisa conferir. Isso vale sobretudo para Zheng He, os instrumentos de navegação, Vasco da Gama e a morte de Magalhães.
+- **Fontes:** a lista é um ponto de partida e tem muita Wikipédia. Vale reforçar com museus e universidades em cada bloco.
+codigo de saida: 0
