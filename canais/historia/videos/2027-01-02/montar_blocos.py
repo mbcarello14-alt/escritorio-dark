@@ -552,14 +552,14 @@ B.append([
     ("nos dois lados.", C("universidade", [P("cientista", .3, "pensa@.2", barba=True), P("cientista", .72, "pensa@.4", cabelo="castanho")])),
     ("machucar um planeta.", I("an angry cartoon medieval crowd with pitchforks uselessly shouting up at a calm smiling planet in the night sky", "medieval sky planet engraving", "poeira", mov="pan_esquerda")),
     ("tinha descido do céu.", C("cidade", [P("campones", .25, "olha@.2", "aponta@.6", "bravo@.5"), P("nobre", .6, "bravo@.6", prop="tocha"), P("mercador", .85, "assusta@.7")], part="brasas")),
-    (None, M("europa", paises=[pais("Alemanha", "vermelho", None, .2)], rot=[rt("sobre os vizinhos", 12, 54, em=.3), rt("sobre as próprias costas", 4, 47, em=.65)])),
+    (None, M("europa", paises=[pais("Germany", "vermelho", None, .2)], rot=[rt("sobre os vizinhos", 12, 54, em=.3), rt("sobre as próprias costas", 4, 47, em=.65)])),
 ])
 
 # 22 Os homens do chicote
 B.append([
     ("chegando na sua cidade em procissão.", C("praca_alema", [P("monge", .18, "entra<esquerda@0-.5"), P("monge", .42, "entra<esquerda@.15-.65"), P("monge", .66, "entra<esquerda@.3-.8")], "Terras alemãs", "1349", part="poeira", mov="pan_direita")),
     ("cidade seguinte.", A("flagellants 1349 Nuremberg Chronicle woodcut", "poeira", "A procissão", "Gravura antiga")),
-    ("e quarenta e nove.", M("europa", paises=[pais("Alemanha", "roxo", None, 0)], rotas=[rota((13.4, 52.5), (10, 50), "Estrasburgo", "Tournai", carga="caravana", dur=.8)], rot=[rt("flagelantes", 11, 54, em=.2)])),
+    ("e quarenta e nove.", M("europa", paises=[pais("Germany", "roxo", None, 0)], rotas=[rota((13.4, 52.5), (10, 50), "Estrasburgo", "Tournai", carga="caravana", dur=.8)], rot=[rt("flagelantes", 11, 54, em=.2)])),
     ("alguém precisa pagar.", C("praca_alema", [P("monge", .35, "aponta@.3", "fala@.1", fala=True, barba=True), P("campones", .72, "assusta@.6")])),
     ("ele perdoe todo mundo.", C("praca_alema", [P("monge", .2, "comemora@.3", "triste@0"), P("monge", .5, "triste@0", "senta@.4"), P("dama_1900", .82, "pensa@.6")], neb=True)),
     ("tentando negociar.", C("praca_alema", [P("monge", .3, "comemora@.2", "triste@0"), P("narrador", .72, "concorda@.5", fala=True)], mov="pan_esquerda")),
@@ -642,7 +642,7 @@ B.append([
 
 # 27 Perguntaram pro pólen
 B.append([
-    ("Quantos morreram?", M("europa", "Europa", "1347–1353", paises=[pais("França,Itália,Alemanha,Espanha,Reino Unido,Polônia", "cinza", None, .2)])),
+    ("Quantos morreram?", M("europa", "Europa", "1347–1353", paises=[pais("França,Itália,Germany,Espanha,Reino Unido,Polônia", "cinza", None, .2)])),
     ("é menos arrumada.", C("aldeia", [P("narrador", .5, "anda=0.55@0-.5", "nega@.6", fala=True)], "“Metade da Europa”?", None, True, part="folhas")),
     ("numa edição recente.", C("biblioteca", [P("cientista", .4, "segura@.2", "aponta@.6", prop="livro", cabelo="grisalho", barba=True, fala=True), P("estudante", .75, "surpreso@.7")], "≈ 60% a 65%", "Ole Benedictow", True)),
     ("cerca de um terço.", C("atelie", [P("cientista", .3, "nega@.3", fala=True), P("cientista", .72, "pensa@.5", cabelo="loiro")], "≈ 1/3 ou mais", "Outras estimativas", True)),
