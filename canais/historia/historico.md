@@ -229,3 +229,7 @@ Indicada pelos dados (sem comentário pendente); checar fontes antes.
 ## Ideias vindas da audiência (29/12)
 Indicada pelos dados (sem comentário pendente); checar fontes antes.
 - A noite anterior ao lançamento da Challenger (28/01/1986): os engenheiros avisaram, por que lançaram mesmo assim? Publicar perto do aniversário, com a pergunta no título.
+
+## Ideias vindas da audiência (31/12)
+Indicada pelos dados (sem comentário pendente); checar fontes antes.
+- Fim de um grande Estado contado a partir de um dia marcante, no molde do vídeo da União Soviética (254 views e 2 inscritos em 7 dias).
