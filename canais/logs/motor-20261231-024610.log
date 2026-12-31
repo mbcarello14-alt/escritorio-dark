@@ -1,0 +1,446 @@
+02:46:11 INFO ilustrações: higgsfield desligado (sem chave)
+02:46:30 INFO HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+02:46:30 INFO HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+02:46:31 INFO Processing audio with duration 00:52.402
+[0;93m2026-12-31 02:46:31.470639099 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+02:46:31 INFO VAD filter removed 00:00.000 of audio
+02:46:44 WARNING voz falou fora do roteiro em bloco_01.wav — aparando ('Directors Notes, Do Not Read Allowed. Narrem português do Brasil com sotaque bra…')
+02:46:44 INFO Processing audio with duration 00:35.442
+02:46:44 INFO VAD filter removed 00:00.000 of audio
+02:47:16 INFO narrador gemini (Charon): bloco 1/12
+02:47:34 INFO Processing audio with duration 01:09.412
+02:47:34 INFO VAD filter removed 00:00.000 of audio
+02:47:52 WARNING voz falou fora do roteiro em bloco_02.wav — aparando ('Na reem português do Brasil, consulta aqui brasileiro neutro, como um youtuber j…')
+02:47:52 INFO Processing audio with duration 00:54.132
+02:47:52 INFO VAD filter removed 00:00.000 of audio
+02:48:27 INFO narrador gemini (Charon): bloco 2/12
+02:48:27 WARNING Gemini TTS: cota do modelo gemini-3.8-flash-tts acabou — trocando de modelo
+02:48:53 INFO Processing audio with duration 01:16.760
+02:48:53 INFO VAD filter removed 00:00.000 of audio
+02:49:10 INFO Processing audio with duration 01:16.760
+02:49:10 INFO VAD filter removed 00:00.000 of audio
+02:49:49 INFO narrador gemini (Charon): bloco 3/12
+02:50:11 INFO Processing audio with duration 01:08.760
+02:50:11 INFO VAD filter removed 00:00.048 of audio
+02:50:27 INFO Processing audio with duration 01:08.760
+02:50:27 INFO VAD filter removed 00:00.048 of audio
+02:51:05 INFO narrador gemini (Charon): bloco 4/12
+02:51:29 WARNING Gemini TTS devolveu resposta sem áudio (gemini-3.1-flash-tts-preview, SAFETY) — tentando de novo
+02:52:00 INFO Processing audio with duration 01:15.400
+02:52:00 INFO VAD filter removed 00:00.016 of audio
+02:52:16 INFO Processing audio with duration 01:15.400
+02:52:16 INFO VAD filter removed 00:00.016 of audio
+02:52:54 INFO narrador gemini (Charon): bloco 5/12
+02:52:55 WARNING Gemini TTS: cota do modelo gemini-3.1-flash-tts-preview acabou — trocando de modelo
+02:53:19 INFO Processing audio with duration 01:01.971
+02:53:19 INFO VAD filter removed 00:00.000 of audio
+02:53:35 INFO Processing audio with duration 01:01.971
+02:53:35 INFO VAD filter removed 00:00.000 of audio
+02:54:14 INFO narrador gemini (Charon): bloco 6/12
+02:54:39 INFO Processing audio with duration 01:17.851
+02:54:39 INFO VAD filter removed 00:00.000 of audio
+02:54:57 INFO Processing audio with duration 01:17.851
+02:54:57 INFO VAD filter removed 00:00.000 of audio
+02:55:37 INFO narrador gemini (Charon): bloco 7/12
+02:55:37 WARNING Gemini TTS: cota do modelo gemini-2.5-flash-preview-tts acabou — trocando de modelo
+02:55:49 INFO Processing audio with duration 01:26.042
+02:55:49 INFO VAD filter removed 00:00.000 of audio
+02:56:11 INFO Processing audio with duration 01:26.042
+02:56:11 INFO VAD filter removed 00:00.000 of audio
+02:56:33 WARNING narração REPROVADA (tentativa 1): instrução lida: 'Faça a seguinte na ração, narre em português do Brasil com sotaque brasileiro ne'; palavras da instrução: brasileiro carismatico curtas dinamico explicando faca historia humor ironia jovem narre neutro; 47 de 230 palavras ouvidas não estão no roteiro — refazendo
+02:56:44 INFO Processing audio with duration 01:25.102
+02:56:44 INFO VAD filter removed 00:00.000 of audio
+02:57:04 INFO Processing audio with duration 01:25.102
+02:57:04 INFO VAD filter removed 00:00.000 of audio
+02:57:24 WARNING narração REPROVADA (tentativa 2): instrução lida: 'Directors Notes Do Not Read Loud, Brazilian Portuguese, Natural, Warm, and Livel'; palavras da instrução: directors notes read transcript; 39 de 213 palavras ouvidas não estão no roteiro — refazendo
+02:57:24 WARNING Gemini TTS: cota do modelo gemini-3.8-flash-lite-tts acabou — trocando de modelo
+02:57:24 WARNING Gemini TTS: cota do modelo gemini-2.5-pro-preview-tts acabou — trocando de modelo
+02:57:24 WARNING Gemini indisponível (Gemini TTS: todos os modelos de voz bateram a cota grátis do dia)
+02:57:24 WARNING voz [google] falhou: segredo GOOGLE_TTS_API_KEY não configurado
+02:57:24 WARNING motor google indisponível: Nenhum motor de voz funcionou: google: segredo GOOGLE_TTS_API_KEY não configurado
+02:57:25 INFO voz [edge] teste_edge.wav
+02:57:25 INFO narrador do vídeo: edge
+02:57:54 INFO voz [edge] bloco_08.wav
+02:57:54 WARNING narração com a voz reserva (edge) para não arriscar instrução lida
+02:58:16 INFO narrador edge (Charon): bloco 8/12
+02:58:16 WARNING Gemini indisponível (Gemini TTS: todos os modelos de voz bateram a cota grátis do dia)
+02:58:16 WARNING motor google indisponível: Nenhum motor de voz funcionou: 
+02:58:17 INFO voz [edge] teste_edge.wav
+02:58:17 INFO narrador do vídeo: edge
+02:58:45 INFO voz [edge] bloco_09.wav
+02:58:45 WARNING narração com a voz reserva (edge) para não arriscar instrução lida
+02:59:07 INFO narrador edge (Charon): bloco 9/12
+02:59:07 WARNING Gemini indisponível (Gemini TTS: todos os modelos de voz bateram a cota grátis do dia)
+02:59:07 WARNING motor google indisponível: Nenhum motor de voz funcionou: 
+02:59:07 INFO voz [edge] teste_edge.wav
+02:59:07 INFO narrador do vídeo: edge
+02:59:27 INFO voz [edge] bloco_10.wav
+02:59:27 WARNING narração com a voz reserva (edge) para não arriscar instrução lida
+02:59:49 INFO narrador edge (Charon): bloco 10/12
+02:59:49 WARNING Gemini indisponível (Gemini TTS: todos os modelos de voz bateram a cota grátis do dia)
+02:59:49 WARNING motor google indisponível: Nenhum motor de voz funcionou: 
+02:59:49 INFO voz [edge] teste_edge.wav
+02:59:49 INFO narrador do vídeo: edge
+03:00:05 INFO voz [edge] bloco_11.wav
+03:00:05 WARNING narração com a voz reserva (edge) para não arriscar instrução lida
+03:00:27 INFO narrador edge (Charon): bloco 11/12
+03:00:27 WARNING Gemini indisponível (Gemini TTS: todos os modelos de voz bateram a cota grátis do dia)
+03:00:27 WARNING motor google indisponível: Nenhum motor de voz funcionou: 
+03:00:27 INFO voz [edge] teste_edge.wav
+03:00:27 INFO narrador do vídeo: edge
+03:00:43 INFO voz [edge] bloco_12.wav
+03:00:43 WARNING narração com a voz reserva (edge) para não arriscar instrução lida
+03:01:05 INFO narrador edge (Charon): bloco 12/12
+03:01:05 INFO gerando 73 ilustrações…
+03:01:56 INFO ilustrações prontas: 73 geradas (73 pedidas)
+03:01:57 INFO Processing audio with duration 00:35.264
+03:01:57 INFO VAD filter removed 00:00.000 of audio
+03:02:08 INFO bloco 1: 35.3s, 110 palavras reconhecidas
+03:02:22 INFO cena 1 pronta (1.0s, total 1s)
+03:02:32 INFO cena 2 pronta (2.4s, total 3s)
+03:02:47 INFO cena 3 pronta (3.4s, total 7s)
+03:03:03 INFO cena 4 pronta (2.4s, total 9s)
+03:03:11 INFO cena 5 pronta (2.1s, total 11s)
+03:03:22 INFO cena 6 pronta (2.6s, total 14s)
+03:03:32 INFO cena 7 pronta (2.9s, total 17s)
+03:03:41 INFO cena 8 pronta (1.9s, total 19s)
+03:03:55 INFO cena 9 pronta (2.5s, total 21s)
+03:04:05 INFO cena 10 pronta (1.8s, total 23s)
+03:04:17 INFO cena 11 pronta (1.4s, total 24s)
+03:04:28 INFO cena 12 pronta (3.4s, total 28s)
+03:04:46 INFO cena 13 pronta (4.5s, total 32s)
+03:04:57 INFO cena 14 pronta (3.1s, total 36s)
+03:04:59 INFO Processing audio with duration 00:54.076
+03:04:59 INFO VAD filter removed 00:00.000 of audio
+03:05:15 INFO bloco 2: 54.1s, 166 palavras reconhecidas
+03:05:27 INFO cena 15 pronta (2.5s, total 38s)
+03:05:37 INFO cena 16 pronta (1.9s, total 40s)
+03:05:38 WARNING nenhuma imagem livre para 'Fasti Antiates Maiores Roman republican calendar fresco' — usando cartão
+03:05:40 INFO imagem 'Fasti Antiates Maiores Roman' ← openverse
+03:05:40 INFO imagem para 'Fasti Antiates Maiores Roman republican calendar fresco' achada buscando 'Fasti Antiates Maiores Roman'
+03:05:50 INFO cena 17 pronta (2.6s, total 43s)
+03:05:58 INFO cena 18 pronta (1.5s, total 44s)
+03:06:10 INFO cena 19 pronta (3.5s, total 48s)
+03:06:23 INFO cena 20 pronta (4.2s, total 52s)
+03:06:37 INFO cena 21 pronta (4.4s, total 56s)
+03:06:46 INFO cena 22 pronta (1.8s, total 58s)
+03:06:58 INFO cena 23 pronta (3.5s, total 62s)
+03:07:10 INFO cena 24 pronta (3.8s, total 65s)
+03:07:17 INFO cena 25 pronta (1.3s, total 67s)
+03:07:29 INFO cena 26 pronta (3.2s, total 70s)
+03:07:39 INFO cena 27 pronta (2.8s, total 73s)
+03:07:50 INFO cena 28 pronta (3.7s, total 76s)
+03:08:05 INFO cena 29 pronta (4.8s, total 81s)
+03:08:22 INFO cena 30 pronta (6.1s, total 87s)
+03:08:31 INFO cena 31 pronta (2.3s, total 90s)
+03:08:33 INFO Processing audio with duration 01:16.370
+03:08:33 INFO VAD filter removed 00:00.000 of audio
+03:08:51 INFO bloco 3: 76.4s, 192 palavras reconhecidas
+03:09:04 INFO cena 32 pronta (4.0s, total 93s)
+03:09:17 INFO cena 33 pronta (4.1s, total 98s)
+03:09:30 INFO cena 34 pronta (4.3s, total 102s)
+03:09:40 INFO cena 35 pronta (2.5s, total 104s)
+03:09:56 INFO cena 36 pronta (6.0s, total 110s)
+03:10:06 INFO cena 37 pronta (2.6s, total 113s)
+03:10:19 INFO cena 38 pronta (3.7s, total 117s)
+03:10:30 INFO cena 39 pronta (3.5s, total 120s)
+03:10:31 WARNING nenhuma imagem livre para 'Roman magistrates relief curule chair' — usando cartão
+03:10:32 WARNING nenhuma imagem livre para 'Roman magistrates relief curule' — usando cartão
+03:10:33 INFO imagem 'Roman magistrates relief' ← wikimedia
+03:10:33 INFO imagem para 'Roman magistrates relief curule chair' achada buscando 'Roman magistrates relief'
+03:10:46 INFO cena 40 pronta (3.2s, total 123s)
+03:11:03 INFO cena 41 pronta (3.8s, total 127s)
+03:11:15 INFO cena 42 pronta (3.5s, total 131s)
+03:11:31 INFO cena 43 pronta (5.7s, total 136s)
+03:11:44 INFO cena 44 pronta (4.1s, total 141s)
+03:11:57 INFO cena 45 pronta (4.7s, total 145s)
+03:12:07 INFO cena 46 pronta (2.7s, total 148s)
+03:12:23 INFO cena 47 pronta (5.5s, total 153s)
+03:12:33 INFO cena 48 pronta (3.1s, total 157s)
+03:12:43 INFO cena 49 pronta (2.7s, total 159s)
+03:12:58 INFO cena 50 pronta (4.6s, total 164s)
+03:13:06 INFO cena 51 pronta (2.1s, total 166s)
+03:13:08 INFO Processing audio with duration 01:08.534
+03:13:08 INFO VAD filter removed 00:00.000 of audio
+03:13:26 INFO bloco 4: 68.5s, 177 palavras reconhecidas
+03:13:39 INFO cena 52 pronta (3.0s, total 169s)
+03:13:47 INFO cena 53 pronta (1.5s, total 171s)
+03:14:01 INFO cena 54 pronta (4.5s, total 175s)
+03:14:18 INFO cena 55 pronta (5.2s, total 180s)
+03:14:29 INFO cena 56 pronta (3.3s, total 183s)
+03:14:40 INFO cena 57 pronta (3.0s, total 186s)
+03:14:50 INFO cena 58 pronta (2.8s, total 189s)
+03:14:59 INFO cena 59 pronta (1.8s, total 191s)
+03:15:06 INFO cena 60 pronta (1.3s, total 192s)
+03:15:08 INFO imagem 'Julius Caesar Tusculum bust' ← wikimedia
+03:15:18 INFO cena 61 pronta (2.7s, total 195s)
+03:15:27 INFO cena 62 pronta (1.9s, total 197s)
+03:15:39 INFO cena 63 pronta (3.9s, total 201s)
+03:15:48 INFO cena 64 pronta (2.0s, total 203s)
+03:16:17 INFO cena 65 pronta (3.1s, total 206s)
+03:16:51 INFO cena 66 pronta (5.9s, total 212s)
+03:17:06 INFO cena 67 pronta (4.3s, total 216s)
+03:17:15 INFO cena 68 pronta (2.5s, total 219s)
+03:17:28 INFO cena 69 pronta (4.0s, total 223s)
+03:17:40 INFO cena 70 pronta (4.1s, total 227s)
+03:17:50 INFO cena 71 pronta (2.5s, total 229s)
+03:18:00 INFO cena 72 pronta (2.3s, total 231s)
+03:18:10 INFO cena 73 pronta (3.1s, total 234s)
+03:18:12 INFO Processing audio with duration 01:15.275
+03:18:12 INFO VAD filter removed 00:00.000 of audio
+03:18:29 WARNING alinhamento fora de ordem — usando proporção de texto
+03:18:30 INFO bloco 5: 75.3s, 196 palavras reconhecidas
+03:18:43 INFO cena 74 pronta (2.7s, total 237s)
+03:18:57 INFO cena 75 pronta (2.3s, total 239s)
+03:19:16 INFO imagem 'Cicero marble bust Capitoline' ← openverse
+03:19:30 INFO cena 76 pronta (4.5s, total 244s)
+03:19:38 INFO cena 77 pronta (2.2s, total 246s)
+03:19:46 INFO cena 78 pronta (1.6s, total 248s)
+03:19:57 INFO cena 79 pronta (3.3s, total 251s)
+03:20:11 INFO cena 80 pronta (5.5s, total 257s)
+03:20:20 INFO cena 81 pronta (1.8s, total 258s)
+03:20:33 INFO cena 82 pronta (4.7s, total 263s)
+03:20:42 INFO cena 83 pronta (2.0s, total 265s)
+03:20:42 WARNING nenhuma imagem livre para 'ancient Roman papyrus letter' — usando cartão
+03:20:44 INFO imagem 'ancient Roman papyrus' ← wikimedia
+03:20:44 INFO imagem para 'ancient Roman papyrus letter' achada buscando 'ancient Roman papyrus'
+03:20:51 INFO cena 84 pronta (1.3s, total 266s)
+03:21:01 INFO cena 85 pronta (3.0s, total 269s)
+03:21:08 INFO cena 86 pronta (1.4s, total 271s)
+03:21:21 INFO cena 87 pronta (4.5s, total 275s)
+03:21:34 INFO cena 88 pronta (4.5s, total 280s)
+03:21:53 INFO cena 89 pronta (3.8s, total 284s)
+03:22:07 INFO cena 90 pronta (4.2s, total 288s)
+03:22:25 INFO cena 91 pronta (7.2s, total 295s)
+03:22:34 INFO cena 92 pronta (2.5s, total 298s)
+03:22:52 INFO cena 93 pronta (6.7s, total 304s)
+03:23:00 INFO cena 94 pronta (1.0s, total 305s)
+03:23:13 INFO cena 95 pronta (4.5s, total 310s)
+03:23:15 INFO Processing audio with duration 01:01.921
+03:23:15 INFO VAD filter removed 00:00.000 of audio
+03:23:32 INFO bloco 6: 61.9s, 178 palavras reconhecidas
+03:23:44 INFO cena 96 pronta (3.5s, total 313s)
+03:23:52 INFO cena 97 pronta (1.5s, total 315s)
+03:24:04 INFO cena 98 pronta (3.6s, total 318s)
+03:24:17 INFO cena 99 pronta (4.5s, total 323s)
+03:24:25 INFO cena 100 pronta (1.7s, total 325s)
+03:24:34 INFO cena 101 pronta (1.8s, total 326s)
+03:24:41 INFO cena 102 pronta (1.3s, total 328s)
+03:25:03 INFO cena 103 pronta (5.9s, total 334s)
+03:25:18 INFO cena 104 pronta (5.5s, total 339s)
+03:25:27 INFO cena 105 pronta (2.8s, total 342s)
+03:25:38 INFO cena 106 pronta (3.0s, total 345s)
+03:25:47 INFO cena 107 pronta (2.6s, total 347s)
+03:26:02 INFO cena 108 pronta (5.1s, total 353s)
+03:26:09 INFO cena 109 pronta (1.3s, total 354s)
+03:26:19 INFO cena 110 pronta (3.0s, total 357s)
+03:26:35 INFO cena 111 pronta (5.7s, total 363s)
+03:26:47 INFO cena 112 pronta (4.3s, total 367s)
+03:26:54 INFO cena 113 pronta (1.2s, total 368s)
+03:27:08 INFO cena 114 pronta (3.7s, total 372s)
+03:27:10 INFO Processing audio with duration 01:17.766
+03:27:10 INFO VAD filter removed 00:00.000 of audio
+03:27:29 INFO bloco 7: 77.8s, 215 palavras reconhecidas
+03:27:37 INFO cena 115 pronta (1.8s, total 374s)
+03:27:38 INFO imagem 'Julius Caesar denarius coin 44 BC' ← wikimedia
+03:27:48 INFO cena 116 pronta (2.1s, total 376s)
+03:27:56 INFO cena 117 pronta (1.9s, total 378s)
+03:28:13 INFO cena 118 pronta (6.3s, total 384s)
+03:28:24 INFO cena 119 pronta (2.7s, total 387s)
+03:28:34 INFO cena 120 pronta (2.8s, total 389s)
+03:28:45 INFO cena 121 pronta (3.1s, total 392s)
+03:29:04 INFO cena 122 pronta (3.6s, total 396s)
+03:29:14 INFO cena 123 pronta (2.8s, total 399s)
+03:29:28 INFO cena 124 pronta (5.0s, total 404s)
+03:29:45 INFO cena 125 pronta (3.9s, total 408s)
+03:30:02 INFO cena 126 pronta (6.1s, total 414s)
+03:30:19 INFO cena 127 pronta (6.4s, total 420s)
+03:30:34 INFO cena 128 pronta (5.5s, total 426s)
+03:30:47 INFO cena 129 pronta (4.2s, total 430s)
+03:30:56 INFO cena 130 pronta (2.7s, total 433s)
+03:31:05 INFO cena 131 pronta (2.0s, total 435s)
+03:31:14 INFO cena 132 pronta (2.6s, total 437s)
+03:31:31 INFO cena 133 pronta (5.5s, total 443s)
+03:31:39 INFO cena 134 pronta (1.5s, total 444s)
+03:32:02 INFO cena 135 pronta (5.1s, total 450s)
+03:32:04 INFO Processing audio with duration 01:24.944
+03:32:04 INFO VAD filter removed 00:00.000 of audio
+03:32:24 INFO bloco 8: 84.9s, 195 palavras reconhecidas
+03:32:37 INFO cena 136 pronta (2.6s, total 452s)
+03:32:56 INFO cena 137 pronta (7.5s, total 460s)
+03:33:09 INFO cena 138 pronta (4.4s, total 464s)
+03:33:18 INFO cena 139 pronta (2.7s, total 467s)
+03:33:44 INFO cena 140 pronta (6.3s, total 473s)
+03:33:58 INFO cena 141 pronta (4.3s, total 477s)
+03:34:01 INFO imagem 'Triumphs of Caesar Mantegna painting' ← wikimedia
+03:34:11 INFO cena 142 pronta (2.4s, total 480s)
+03:34:25 INFO cena 143 pronta (5.0s, total 485s)
+03:34:41 INFO cena 144 pronta (6.2s, total 491s)
+03:34:49 INFO cena 145 pronta (2.0s, total 493s)
+03:34:59 INFO cena 146 pronta (2.6s, total 495s)
+03:35:10 INFO cena 147 pronta (3.1s, total 499s)
+03:35:30 INFO cena 148 pronta (5.0s, total 504s)
+03:35:36 INFO cena 149 pronta (1.2s, total 505s)
+03:35:49 INFO cena 150 pronta (4.4s, total 509s)
+03:36:02 INFO cena 151 pronta (4.2s, total 513s)
+03:36:16 INFO cena 152 pronta (4.5s, total 518s)
+03:36:29 INFO cena 153 pronta (2.3s, total 520s)
+03:36:30 WARNING nenhuma imagem livre para 'medieval manuscript Macrobius Saturnalia page' — usando cartão
+03:36:31 WARNING nenhuma imagem livre para 'medieval manuscript Macrobius Saturnalia' — usando cartão
+03:36:32 INFO imagem 'medieval manuscript Macrobius' ← wikimedia
+03:36:32 INFO imagem para 'medieval manuscript Macrobius Saturnalia page' achada buscando 'medieval manuscript Macrobius'
+03:36:47 INFO cena 154 pronta (5.4s, total 526s)
+03:36:59 INFO cena 155 pronta (3.6s, total 529s)
+03:37:14 INFO cena 156 pronta (5.3s, total 535s)
+03:37:16 INFO Processing audio with duration 01:28.480
+03:37:16 INFO VAD filter removed 00:00.000 of audio
+03:37:38 INFO bloco 9: 88.5s, 218 palavras reconhecidas
+03:37:49 INFO cena 157 pronta (3.1s, total 538s)
+03:37:58 INFO cena 158 pronta (2.1s, total 540s)
+03:38:15 INFO cena 159 pronta (6.2s, total 546s)
+03:38:28 INFO cena 160 pronta (4.6s, total 551s)
+03:38:43 INFO cena 161 pronta (5.2s, total 556s)
+03:39:02 INFO cena 162 pronta (4.5s, total 560s)
+03:39:16 INFO cena 163 pronta (4.9s, total 565s)
+03:39:29 INFO cena 164 pronta (4.2s, total 569s)
+03:39:47 INFO cena 165 pronta (6.7s, total 576s)
+03:39:57 INFO cena 166 pronta (2.8s, total 579s)
+03:39:58 WARNING nenhuma imagem livre para 'Canopus Decree stele' — usando cartão
+03:39:59 INFO imagem 'Canopus Decree' ← openverse
+03:39:59 INFO imagem para 'Canopus Decree stele' achada buscando 'Canopus Decree'
+03:40:17 INFO cena 167 pronta (5.4s, total 584s)
+03:40:25 INFO cena 168 pronta (1.6s, total 586s)
+03:40:37 INFO cena 169 pronta (4.3s, total 590s)
+03:40:50 INFO cena 170 pronta (3.4s, total 594s)
+03:41:02 INFO cena 171 pronta (3.5s, total 597s)
+03:41:23 INFO cena 172 pronta (4.6s, total 602s)
+03:41:33 INFO cena 173 pronta (2.7s, total 604s)
+03:41:48 INFO cena 174 pronta (5.3s, total 610s)
+03:41:49 WARNING busca Lyra constellation Hevelius engraving falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Lyra+constellation+Hevelius+engraving&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+03:41:49 WARNING nenhuma imagem livre para 'Lyra constellation Hevelius engraving' — usando cartão
+03:41:49 WARNING busca Lyra constellation Hevelius falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Lyra+constellation+Hevelius&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+03:41:49 WARNING nenhuma imagem livre para 'Lyra constellation Hevelius' — usando cartão
+03:41:51 INFO imagem 'Lyra constellation' ← wikimedia
+03:41:51 INFO imagem para 'Lyra constellation Hevelius engraving' achada buscando 'Lyra constellation'
+03:42:05 INFO cena 175 pronta (4.3s, total 614s)
+03:42:15 INFO cena 176 pronta (2.9s, total 617s)
+03:42:31 INFO cena 177 pronta (5.9s, total 623s)
+03:42:33 INFO Processing audio with duration 01:06.129
+03:42:33 INFO VAD filter removed 00:00.000 of audio
+03:42:49 INFO bloco 10: 66.1s, 156 palavras reconhecidas
+03:43:05 INFO cena 178 pronta (3.9s, total 627s)
+03:43:18 INFO cena 179 pronta (2.3s, total 629s)
+03:43:33 INFO cena 180 pronta (5.4s, total 635s)
+03:43:51 INFO cena 181 pronta (6.2s, total 641s)
+03:44:06 INFO cena 182 pronta (5.1s, total 646s)
+03:44:19 INFO cena 183 pronta (4.3s, total 650s)
+03:44:33 INFO cena 184 pronta (4.7s, total 655s)
+03:44:50 INFO cena 185 pronta (6.4s, total 661s)
+03:45:05 INFO cena 186 pronta (5.5s, total 667s)
+03:45:19 INFO cena 187 pronta (3.4s, total 670s)
+03:45:30 INFO cena 188 pronta (3.3s, total 674s)
+03:45:31 WARNING busca Fasti Praenestini Roman calendar inscription falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Fasti+Praenestini+Roman+calendar+inscription&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+03:45:31 WARNING nenhuma imagem livre para 'Fasti Praenestini Roman calendar inscription' — usando cartão
+03:45:31 WARNING busca Fasti Praenestini Roman calendar falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Fasti+Praenestini+Roman+calendar&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+03:45:31 WARNING nenhuma imagem livre para 'Fasti Praenestini Roman calendar' — usando cartão
+03:45:31 WARNING busca Fasti Praenestini Roman falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Fasti+Praenestini+Roman&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+03:45:31 WARNING nenhuma imagem livre para 'Fasti Praenestini Roman' — usando cartão
+03:45:32 WARNING busca Fasti Praenestini falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Fasti+Praenestini&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+03:45:32 WARNING nenhuma imagem livre para 'Fasti Praenestini' — usando cartão
+03:45:32 WARNING busca calendar inscription falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=calendar+inscription&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+03:45:32 WARNING nenhuma imagem livre para 'calendar inscription' — usando cartão
+03:45:49 INFO cena 189 pronta (5.1s, total 679s)
+03:46:05 INFO cena 190 pronta (5.4s, total 684s)
+03:46:17 INFO cena 191 pronta (3.6s, total 688s)
+03:46:27 INFO cena 192 pronta (1.4s, total 689s)
+03:46:29 INFO Processing audio with duration 01:20.281
+03:46:29 INFO VAD filter removed 00:00.000 of audio
+03:46:46 INFO bloco 11: 80.3s, 190 palavras reconhecidas
+03:46:58 INFO cena 193 pronta (3.5s, total 693s)
+03:47:11 INFO cena 194 pronta (4.1s, total 697s)
+03:47:20 INFO cena 195 pronta (2.5s, total 699s)
+03:47:32 INFO cena 196 pronta (3.9s, total 703s)
+03:47:43 INFO cena 197 pronta (3.3s, total 706s)
+03:47:52 INFO cena 198 pronta (2.5s, total 709s)
+03:48:12 INFO cena 199 pronta (7.9s, total 717s)
+03:48:32 INFO cena 200 pronta (7.7s, total 724s)
+03:48:41 INFO cena 201 pronta (2.3s, total 727s)
+03:48:54 INFO cena 202 pronta (4.6s, total 731s)
+03:49:03 INFO cena 203 pronta (2.0s, total 733s)
+03:49:18 INFO cena 204 pronta (4.8s, total 738s)
+03:49:18 WARNING busca Augustus of Prima Porta statue falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Augustus+of+Prima+Porta+statue&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+03:49:18 WARNING nenhuma imagem livre para 'Augustus of Prima Porta statue' — usando cartão
+03:49:20 INFO imagem 'Augustus Prima Porta statue' ← wikimedia
+03:49:20 INFO imagem para 'Augustus of Prima Porta statue' achada buscando 'Augustus Prima Porta statue'
+03:49:36 INFO cena 205 pronta (6.3s, total 744s)
+03:49:48 INFO cena 206 pronta (3.6s, total 748s)
+03:50:01 INFO cena 207 pronta (4.2s, total 752s)
+03:50:13 INFO cena 208 pronta (3.9s, total 756s)
+03:50:23 INFO cena 209 pronta (2.6s, total 759s)
+03:50:34 INFO cena 210 pronta (3.4s, total 762s)
+03:50:47 INFO cena 211 pronta (4.2s, total 766s)
+03:50:59 INFO cena 212 pronta (3.2s, total 769s)
+03:51:01 INFO Processing audio with duration 01:12.461
+03:51:01 INFO VAD filter removed 00:00.000 of audio
+03:51:17 INFO bloco 12: 72.5s, 192 palavras reconhecidas
+03:51:30 INFO cena 213 pronta (2.4s, total 772s)
+03:51:41 INFO cena 214 pronta (3.9s, total 776s)
+03:52:05 INFO cena 215 pronta (8.2s, total 784s)
+03:52:21 INFO cena 216 pronta (6.3s, total 790s)
+03:52:39 INFO cena 217 pronta (4.5s, total 795s)
+03:52:40 WARNING busca Inter gravissimas 1582 Gregorian calendar papal bull falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Inter+gravissimas+1582+Gregorian+calendar+papal+bull&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+03:52:40 WARNING nenhuma imagem livre para 'Inter gravissimas 1582 Gregorian calendar papal bull' — usando cartão
+03:52:41 WARNING busca Inter gravissimas 1582 Gregorian falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Inter+gravissimas+1582+Gregorian&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+03:52:41 WARNING nenhuma imagem livre para 'Inter gravissimas 1582 Gregorian' — usando cartão
+03:52:41 WARNING busca Inter gravissimas 1582 falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Inter+gravissimas+1582&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+03:52:41 WARNING nenhuma imagem livre para 'Inter gravissimas 1582' — usando cartão
+03:52:41 WARNING busca Inter gravissimas falhou em openverse: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Inter+gravissimas&license=cc0%2Cpdm%2Cby%2Cby-sa&size=large&page_size=12
+03:52:41 WARNING nenhuma imagem livre para 'Inter gravissimas' — usando cartão
+03:52:43 INFO imagem 'papal bull' ← wikimedia
+03:52:43 INFO imagem para 'Inter gravissimas 1582 Gregorian calendar papal bull' achada buscando 'papal bull'
+03:53:04 INFO cena 218 pronta (7.7s, total 802s)
+03:53:18 INFO cena 219 pronta (5.2s, total 808s)
+03:53:44 INFO cena 220 pronta (7.1s, total 815s)
+03:53:45 INFO imagem 'Julius Caesar marble bust Vatican' ← wikimedia
+03:53:55 INFO cena 221 pronta (3.1s, total 818s)
+03:54:13 INFO cena 222 pronta (5.3s, total 823s)
+03:54:33 INFO cena 223 pronta (5.2s, total 828s)
+03:54:51 INFO cena 224 pronta (6.7s, total 835s)
+03:55:09 INFO cena 225 pronta (6.9s, total 842s)
+03:55:13 INFO sem trilha em musica/misterio — vídeo sai só com narração
+03:55:21 INFO upload 3%
+03:55:21 INFO upload 7%
+03:55:22 INFO upload 11%
+03:55:22 INFO upload 15%
+03:55:22 INFO upload 19%
+03:55:23 INFO upload 23%
+03:55:23 INFO upload 27%
+03:55:23 INFO upload 31%
+03:55:24 INFO upload 35%
+03:55:24 INFO upload 39%
+03:55:25 INFO upload 43%
+03:55:25 INFO upload 47%
+03:55:25 INFO upload 51%
+03:55:26 INFO upload 55%
+03:55:26 INFO upload 59%
+03:55:26 INFO upload 63%
+03:55:27 INFO upload 67%
+03:55:27 INFO upload 71%
+03:55:27 INFO upload 75%
+03:55:28 INFO upload 79%
+03:55:28 INFO upload 83%
+03:55:28 INFO upload 87%
+03:55:29 INFO upload 91%
+03:55:29 INFO upload 95%
+03:55:30 INFO upload 99%
+03:55:30 INFO vídeo enviado: https://youtu.be/yu8AAywrSpw (agendado para 2027-01-01T21:00:00Z)
+03:55:34 INFO na playlist 'Antiguidade'
+03:55:34 WARNING Encountered 403 Forbidden with reason "forbidden"
+03:55:34 WARNING comentário inicial não publicado (403) — sai quando o vídeo estiver público
+03:56:37 INFO corte 1 pronto (28s)
+03:58:04 INFO corte 2 pronto (39s)
+03:59:47 INFO corte 3 pronto (49s)
+03:59:49 INFO Short agendado: https://youtube.com/shorts/M12bA4dULDc (2027-01-02T15:00:00Z)
+03:59:54 INFO Short agendado: https://youtube.com/shorts/oVcBgb65XQQ (2027-01-03T15:00:00Z)
+03:59:59 INFO Short agendado: https://youtube.com/shorts/HcYhXm5p2Uc (2027-01-04T15:00:00Z)
+04:00:02 INFO PRONTO: /home/runner/work/escritorio-dark/escritorio-dark/canais/historia/videos/2027-01-01/saida/video.mp4 (14.0 min) → https://youtu.be/yu8AAywrSpw
