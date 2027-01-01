@@ -233,3 +233,7 @@ Indicada pelos dados (sem comentário pendente); checar fontes antes.
 ## Ideias vindas da audiência (31/12)
 Indicada pelos dados (sem comentário pendente); checar fontes antes.
 - Fim de um grande Estado contado a partir de um dia marcante, no molde do vídeo da União Soviética (254 views e 2 inscritos em 7 dias).
+
+## Ideias vindas da audiência (01/01/2027)
+Indicada pelos dados (sem comentário pendente); checar fontes antes.
+- Os Cem Dias de Napoleão: como um exilado retomou a França e terminou em Waterloo, aproveitando a alta recente do longo da Rússia (273 views em 7 dias).
