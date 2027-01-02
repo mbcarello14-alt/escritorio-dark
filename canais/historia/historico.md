@@ -237,3 +237,7 @@ Indicada pelos dados (sem comentário pendente); checar fontes antes.
 ## Ideias vindas da audiência (01/01/2027)
 Indicada pelos dados (sem comentário pendente); checar fontes antes.
 - Os Cem Dias de Napoleão: como um exilado retomou a França e terminou em Waterloo, aproveitando a alta recente do longo da Rússia (273 views em 7 dias).
+
+## Ideias vindas da audiência (02/01/2027)
+Indicada pelos dados (sem comentário pendente); checar fontes antes.
+- Revolução Iraniana de 1979: por que o exército abandonou o xá? Publicar perto do aniversário (janeiro e fevereiro), no molde de queda de regime de Cuba e da URSS.
